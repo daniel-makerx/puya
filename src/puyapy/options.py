@@ -1,5 +1,5 @@
 import typing
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from pathlib import Path
 
 import attrs
@@ -11,6 +11,7 @@ from puya.options import PuyaOptions
 @attrs.frozen(kw_only=True)
 class PuyaPyOptions(PuyaOptions):
     paths: Sequence[Path] = attrs.field(default=(), repr=lambda p: str(list(map(str, p))))
+    sources: Mapping[Path, str] = attrs.field(factory=dict)
     resource_encoding: typing.Literal["index", "value"] = "value"
     output_awst: bool = False
     output_awst_json: bool = False
