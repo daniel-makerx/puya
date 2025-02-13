@@ -10,6 +10,7 @@ from puya.compile import awst_to_teal
 from puya.errors import PuyaExitError, log_exceptions
 from puya.log import get_logger, logging_context
 from puya.options import PuyaOptions
+from puya.parse import DictSourceProvider
 from puya.service import AnalyseParams
 from puya.utils import pushd
 from tests import VCS_ROOT
@@ -60,6 +61,6 @@ def test_reti(reti_analyse_params: AnalyseParams) -> None:
             log_ctx,
             options,
             compilation_set,
-            {},
+            DictSourceProvider(),
             awst,
         )
