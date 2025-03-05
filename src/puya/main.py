@@ -11,6 +11,7 @@ from puya.awst import (
 from puya.compile import awst_to_teal
 from puya.errors import log_exceptions
 from puya.options import PuyaOptions
+from puya.parse import DictSourceProvider
 from puya.program_refs import ContractReference, LogicSigReference
 
 logger = log.get_logger(__name__)
@@ -42,6 +43,6 @@ def main(*, options_json: str, awst_json: str, source_annotations_json: str | No
                     logger.error(f"compilation target {target_id!r} not found in AWST")
                 case other:
                     logger.error(f"unexpected compilation target type: {type(other).__name__}")
-        awst_to_teal(log_ctx, options, compilation_set, sources_by_path, awst)
+        awst_to_teal(log_ctx, options, compilation_set, source_provider, awst)
     # note: needs to be outside the with block
     log_ctx.exit_if_errors()
