@@ -12,8 +12,7 @@ from puya.ir.models import BytesConstant, Op, Register, Subroutine, Undefined, V
 from puya.ir.register_context import IRRegisterContext
 from puya.ir.types_ import AVMBytesEncoding, IRType, wtype_to_ir_type
 from puya.log import LogLevel, logging_context
-from puya.options import PuyaOptions
-from puya.parse import DictSourceProvider, SourceLocation
+from puya.parse import SourceLocation
 
 
 def _encoding_name(wtype: wtypes.WType) -> str:

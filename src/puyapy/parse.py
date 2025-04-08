@@ -5,7 +5,6 @@ import re
 import shutil
 import subprocess
 import sysconfig
-import typing
 from collections.abc import Mapping, Sequence, Set
 from functools import cached_property
 from importlib import metadata
@@ -23,7 +22,7 @@ from mypy.util import hash_digest
 from packaging import version
 
 from puya import log
-from puya.parse import SourceLocation
+from puya.parse import DictSourceProvider, SourceLocation, SourceProvider
 from puya.utils import make_path_relative_to_cwd
 
 logger = log.get_logger(__name__)
@@ -54,18 +53,6 @@ class SourceModule:
     lines: Sequence[str] | None
     discovery_mechanism: SourceDiscoveryMechanism
     is_typeshed_file: bool
-
-
-class SourceProvider(typing.Protocol):
-    def get_source(self, path: Path) -> Sequence[str] | None: ...
-
-
-class DictSourceProvider:
-    def __init__(self, sources_by_path: Mapping[Path, Sequence[str] | None]):
-        self._sources_by_path = sources_by_path
-
-    def get_source(self, path: Path) -> Sequence[str] | None:
-        return self._sources_by_path.get(path)
 
 
 @attrs.frozen

@@ -28,7 +28,8 @@ def main(*, options_json: str, awst_json: str, source_annotations_json: str | No
         sources_by_path = {}
         if source_annotations_json:
             sources_by_path = serialize.source_annotations_from_json(source_annotations_json)
-        log_ctx.sources_by_path = sources_by_path
+        source_provider = DictSourceProvider(sources_by_path)
+        log_ctx.source_provider = source_provider
         awst = serialize.awst_from_json(awst_json)
         options = json_converter.loads(options_json, PuyaOptionsWithCompilationSet)
         compilation_set = dict[ContractReference | LogicSigReference, Path]()

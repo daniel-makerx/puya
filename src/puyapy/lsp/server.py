@@ -85,7 +85,7 @@ class PuyaPyLanguageServer(LanguageServer):
 
     def _get_source_code_data(self, uri: str, range_: types.Range) -> object:
         document = self.workspace.get_text_document(uri)
-        lines = document.lines[range_.start.line : range_.end.line + 1]
+        lines = list(document.lines[range_.start.line : range_.end.line + 1])
         # do end_column first in case line == end_line
         lines[-1] = lines[-1][: range_.end.character]
         lines[0] = lines[0][range_.start.character :]
@@ -138,7 +138,7 @@ class PuyaPyLanguageServer(LanguageServer):
                 # attempt to continue with any modules that don't have errors
                 parse_result = self._filter_parse_results(log_ctx, parse_result)
             with _time_it("awst building"):
-                awst, compilation_targets = transform_ast(parse_result)
+                awst, compilation_targets = transform_ast(parse_result, puyapy_options)
             # if no errors, then attempt to lower further
             if not log_ctx.num_errors:
                 awst_lookup = {n.id: n for n in awst}
