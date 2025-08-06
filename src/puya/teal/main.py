@@ -22,6 +22,7 @@ def mir_to_teal(
         main=main,
         subroutines=subroutines,
     )
+    logger.stopwatch.lap("TEAL build")
     maybe_output_intermediate_teal(context, teal, qualifier="lowered")
     optimize_teal_program(context, teal)
     return teal

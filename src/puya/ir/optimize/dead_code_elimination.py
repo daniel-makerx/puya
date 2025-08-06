@@ -233,7 +233,7 @@ def remove_unused_variables(_context: CompileContext, subroutine: models.Subrout
             block.phis.remove(op)
             logger.debug(f"Removing unused variable {register.local_id}")
             modified += 1
-
+    logger.stopwatch.lap("IR optimize removed_unused_variables remove phis")
     for (block, ass), registers in assignments.items():
         if registers.symmetric_difference(ass.targets):
             pass  # some registers still used
@@ -259,6 +259,7 @@ def remove_unused_variables(_context: CompileContext, subroutine: models.Subrout
             logger.debug(
                 f"Not removing unused assignment since source is not marked as pure: {ass}"
             )
+    logger.stopwatch.lap("IR optimize removed_unused_variables remove assignments")
     return modified > 0
 
 

@@ -92,7 +92,7 @@ def assemble_bytecode_and_debug_info(
                 )
                 pc_ops[pc] = avm_op
                 pc += op_size
-
+    logger.stopwatch.lap("Bytecode build sizes + debug")
     # all pc values, including pc after final op
     pcs = [*pc_ops, pc]
     # second pass assembles final byte code
@@ -109,7 +109,7 @@ def assemble_bytecode_and_debug_info(
 
         op_kind = _get_op_kind(avm_op)
         op_stats[op_kind].append(len(op_bytes))
-
+    logger.stopwatch.lap("Bytecode assemble")
     return models.AssembledProgram(
         bytecode=b"".join(bytecode),
         debug_info=build_debug_info(ctx, pc_ops, pc_events),

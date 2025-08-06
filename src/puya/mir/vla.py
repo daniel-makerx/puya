@@ -1,12 +1,16 @@
 import itertools
+import time
 import typing
 from collections.abc import Sequence, Set
 from functools import cached_property
 
 import attrs
 
+from puya import log
 from puya.mir import models
 from puya.utils import StableSet
+
+logger = log.get_logger(__name__)
 
 
 @attrs.define(kw_only=True)
@@ -85,7 +89,10 @@ class VariableLifetimeAnalysis:
 
     @cached_property
     def _op_lifetimes(self) -> dict[models.BaseOp, _OpLifetime]:
+        start = time.time()
         data = self._op_lifetimes_factory()
+        last = time.time()
+        logger.stopwatch.add_lap("MIR VLA lifetimes factory", last - start)
         changed = list(data.values())
         while changed:
             orig_changed = changed
@@ -106,4 +113,5 @@ class VariableLifetimeAnalysis:
                     n.live_in = live_in
                     n.live_out = live_out
                     changed.extend(n.predecessors)
+        logger.stopwatch.add_lap("MIR VLA calculation", time.time() - last)
         return data

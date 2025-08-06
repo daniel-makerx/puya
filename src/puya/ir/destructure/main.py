@@ -16,11 +16,20 @@ def destructure_ssa(context: ArtifactCompileContext, program: models.Program) ->
     for subroutine in program.all_subroutines:
         logger.debug(f"Performing SSA IR destructuring for {subroutine.id}")
         convert_to_cssa(subroutine)
+        logger.stopwatch.lap("IR destructuring convert to cssa")
         subroutine.validate_with_ssa()
+        logger.stopwatch.lap("IR destructuring validate")
         destructure_cssa(subroutine)
+        logger.stopwatch.lap("IR destructuring cssa")
         coalesce_locals(subroutine, context.options.locals_coalescing_strategy)
+        logger.stopwatch.lap("IR destructuring coalesce locals")
         sequentialize_parallel_copies(subroutine)
+        logger.stopwatch.lap("IR destructuring sequentialize par copies")
         post_ssa_optimizer(subroutine, context.options.optimization_level)
+        logger.stopwatch.lap("IR destructuring post ssa optimizer")
         attrs.validate(subroutine)
+        logger.stopwatch.lap("IR destructuring attrs validate")
+
     if context.options.output_destructured_ir:
         render_program(context, program, qualifier="destructured")
+    logger.stopwatch.lap("IR destructuring")
