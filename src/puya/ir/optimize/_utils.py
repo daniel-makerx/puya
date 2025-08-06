@@ -1,7 +1,7 @@
+import functools
+import inspect
 import typing
 from collections.abc import Sequence
-
-import attrs
 
 from puya.errors import InternalError
 from puya.ir import models
@@ -25,44 +25,64 @@ def get_definition(
     return None
 
 
-class _HighLevelOpError(Exception):
+class _HasOpError(Exception):
     pass
 
 
-@attrs.define
-class HasHighLevelOps(IRTraverser):
+class HasOpsOfType(IRTraverser):
     @classmethod
-    def check(cls, body: Sequence[models.BasicBlock]) -> bool:
+    @functools.cache
+    def _get_visitor(cls, types: tuple[type[models.IRVisitable], ...]) -> typing.Self:
+        visitor = cls()
+        type_names = {t.__name__: True for t in types}
+
+        def raise_has_op_error(_value: models.IRVisitable) -> None:
+            raise _HasOpError
+
+        # replace visitation methods for supplied types
+        # with an implementation that just raises
+        for member_name in dir(visitor):
+            if not member_name.startswith("visit_"):
+                continue
+            method = getattr(visitor, member_name)
+
+            fullspec = inspect.getfullargspec(method)
+            try:
+                _self, ir_arg = fullspec.args
+            except ValueError:
+                continue
+            annotation = fullspec.annotations[ir_arg].rsplit(".")[-1]
+            if type_names.pop(annotation, None):
+                setattr(visitor, member_name, raise_has_op_error)
+        if type_names:
+            raise InternalError(f"could not find visitor methods for: {','.join(type_names)}")
+        return visitor
+
+    @classmethod
+    def check(
+        cls, types: tuple[type[models.IRVisitable], ...], body: Sequence[models.BasicBlock]
+    ) -> bool:
+        visitor = cls._get_visitor(types)
+
         try:
-            HasHighLevelOps().visit_all_blocks(body)
-        except _HighLevelOpError:
+            for block in body:
+                for op in block.ops:
+                    op.accept(visitor)
+        except _HasOpError:
             return True
         return False
 
-    @typing.override
-    def visit_box_read(self, read: models.BoxRead) -> None:
-        raise _HighLevelOpError
 
-    @typing.override
-    def visit_box_write(self, write: models.BoxWrite) -> None:
-        raise _HighLevelOpError
-
-    @typing.override
-    def visit_array_length(self, length: models.ArrayLength) -> None:
-        raise _HighLevelOpError
-
-    @typing.override
-    def visit_extract_value(self, read: models.ExtractValue) -> None:
-        raise _HighLevelOpError
-
-    @typing.override
-    def visit_replace_value(self, write: models.ReplaceValue) -> None:
-        raise _HighLevelOpError
-
-    @typing.override
-    def visit_bytes_encode(self, encode: models.BytesEncode) -> None:
-        raise _HighLevelOpError
-
-    @typing.override
-    def visit_decode_bytes(self, decode: models.DecodeBytes) -> None:
-        raise _HighLevelOpError
+def has_high_level_ops(body: Sequence[models.BasicBlock]) -> bool:
+    return HasOpsOfType.check(
+        (
+            models.BoxRead,
+            models.BoxWrite,
+            models.ArrayLength,
+            models.ExtractValue,
+            models.ReplaceValue,
+            models.BytesEncode,
+            models.DecodeBytes,
+        ),
+        body,
+    )

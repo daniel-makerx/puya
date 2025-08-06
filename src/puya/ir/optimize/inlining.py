@@ -10,7 +10,7 @@ from puya import log
 from puya.ir import models
 from puya.ir._utils import deep_copy
 from puya.ir.optimize._call_graph import CallGraph
-from puya.ir.optimize._utils import HasHighLevelOps
+from puya.ir.optimize._utils import has_high_level_ops
 from puya.ir.optimize.context import IROptimizationContext
 from puya.ir.optimize.intrinsic_simplification import COMPILE_TIME_CONSTANT_OPS
 from puya.ir.visitor import IRTraverser, NoOpIRVisitor
@@ -90,7 +90,7 @@ def analyse_subroutines_for_inlining(
         return
     for sub in program.subroutines:
         if sub.inline is None and sub.id not in skip_routable_ids:
-            if HasHighLevelOps.check(sub.body):
+            if has_high_level_ops(sub.body):
                 continue
             complexity = sum(
                 len(b.phis) + len(b.ops) + len(not_none(b.terminator).targets()) for b in sub.body

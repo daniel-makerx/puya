@@ -3,10 +3,13 @@ import attrs
 from puya.context import CompileContext
 from puya.ir import models
 from puya.ir.avm_ops import AVMOp
+from puya.ir.optimize._utils import HasOpsOfType
 from puya.ir.visitor_mutator import IRMutator
 
 
 def inner_txn_field_replacer(_context: CompileContext, subroutine: models.Subroutine) -> bool:
+    if not HasOpsOfType.check((models.InnerTransactionField,), subroutine.body):
+        return False
     modified = IntrinsicFieldReplacer.apply(to=subroutine)
     return modified > 0
 

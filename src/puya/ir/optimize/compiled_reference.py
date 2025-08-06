@@ -18,6 +18,7 @@ from puya.compilation_artifacts import TemplateValue
 from puya.context import ArtifactCompileContext
 from puya.errors import CodeError, InternalError
 from puya.ir import models as ir
+from puya.ir.optimize._utils import HasOpsOfType
 from puya.ir.types_ import AVMBytesEncoding
 from puya.ir.visitor_mutator import IRMutator
 from puya.program_refs import ProgramKind
@@ -35,6 +36,10 @@ logger = log.get_logger(__name__)
 def replace_compiled_references(
     context: ArtifactCompileContext, subroutine: ir.Subroutine
 ) -> bool:
+    if not HasOpsOfType.check(
+        (ir.CompiledContractReference, ir.CompiledLogicSigReference), subroutine.body
+    ):
+        return False
     replacer = CompiledReferenceReplacer(context)
     for block in subroutine.body:
         replacer.visit_block(block)
