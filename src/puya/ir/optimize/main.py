@@ -46,6 +46,8 @@ class SubroutineOptimization:
     min_level: int
 
     def can_optimize(self, options: PuyaOptions) -> bool:
+        if self.id in options.enabled_optimizations:
+            return True
         return (options.optimization_level >= self.min_level) and (
             self.id not in options.disabled_optimizations
         )
