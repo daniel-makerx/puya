@@ -5,12 +5,15 @@ from functools import cached_property
 
 import attrs
 
+from puya import log
 from puya.avm import AVMType
 from puya.awst import wtypes
 from puya.awst.visitors import WTypeVisitor
 from puya.errors import CodeError, InternalError
 from puya.parse import SourceLocation
 from puya.utils import bits_to_bytes, round_bits_to_nearest_bytes
+
+logger = log.get_logger(__name__)
 
 
 @attrs.frozen(str=False)

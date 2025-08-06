@@ -231,7 +231,6 @@ def remove_unused_variables(_context: CompileContext, subroutine: models.Subrout
             block.phis.remove(op)
             logger.debug(f"Removing unused variable {register.local_id}")
             modified += 1
-
     for (block, ass), registers in assignments.items():
         if registers.symmetric_difference(ass.targets):
             pass  # some registers still used

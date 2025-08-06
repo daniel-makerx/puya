@@ -6,6 +6,7 @@ from functools import cached_property
 
 import attrs
 
+from puya import log
 from puya.avm import AVMType
 from puya.awst import (
     nodes as awst_nodes,
@@ -15,6 +16,8 @@ from puya.awst.nodes import BytesEncoding
 from puya.errors import CodeError, InternalError
 from puya.ir.encodings import Encoding, wtype_to_encoding
 from puya.parse import SourceLocation
+
+logger = log.get_logger(__name__)
 
 
 @enum.unique

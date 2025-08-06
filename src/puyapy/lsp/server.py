@@ -1,22 +1,22 @@
 import asyncio
-import contextlib
+import shutil
 import sys
-import time
 import typing
-from collections.abc import Iterator, Sequence
+from collections.abc import Sequence
 from pathlib import Path
 
 import attrs
 from lsprotocol import types
 from lsprotocol.types import DiagnosticSeverity
+from pygls.client import JsonRPCClient
 from pygls.lsp.server import LanguageServer
 
-from puya.compile import awst_to_teal
-from puya.errors import log_exceptions
+from puya.awst.serialize import get_converter
+from puya.errors import PuyaExitError, log_exceptions
 from puya.log import Log, LoggingContext, LogLevel, get_logger, logging_context
 from puya.parse import SourceLocation
+from puya.service import AnalyseResult, PuyaProtocol
 from puyapy.awst_build.main import transform_ast
-from puyapy.compile import determine_out_dir
 from puyapy.lsp import constants
 from puyapy.options import PuyaPyOptions
 from puyapy.parse import ParseResult, get_python_executable, parse_python
@@ -26,26 +26,33 @@ logger = get_logger(__name__)
 _DEBOUNCE_INTERVAL = 0.6
 
 
+class _HasTextDocument(typing.Protocol):
+    @property
+    def text_document(self) -> types.VersionedTextDocumentIdentifier: ...
+
+
 class PuyaPyLanguageServer(LanguageServer):
     def __init__(self, name: str, version: str) -> None:
         super().__init__(name, version=version)
         logger.info(f"{name} - {version}")
         logger.debug(f"Server location: {__file__}")
+        self.puya_service: JsonRPCClient | None = None
         self.diagnostics = dict[str, tuple[int | None, list[types.Diagnostic]]]()
         self.analysis_prefix: Path | None = None
         self.python_executable: str | None = None
         self.current_refresh_token = object()
 
-    def parse_all(self) -> None:
+    async def parse_all(self) -> None:
         # get all sources tracked by the workspace
         options = PuyaPyOptions(
-            log_level=LogLevel.warning,
+            log_level=LogLevel.info,
             paths=self._discover_algopy_paths(Path(self.workspace.root_path)),
             # don't need optimization for analysis
             optimization_level=0,
         )
-        logs = self._parse_and_log(options, self.python_executable)
+        await self._parse_and_log(options, self.python_executable)
 
+    def _update_diagnostics(self, logs: Sequence[Log]) -> None:
         # need to include existing documents in diagnostics in case all errors are cleared
         diagnostics: dict[str, tuple[int | None, list[types.Diagnostic]]] = {
             uri: (self.workspace.get_text_document(uri).version, []) for uri in self.diagnostics
@@ -118,46 +125,43 @@ class PuyaPyLanguageServer(LanguageServer):
         assert isinstance(source, str)
         return source.splitlines()
 
-    def _parse_and_log(
+    async def _parse_and_log(
         self, puyapy_options: PuyaPyOptions, python_executable: str | None
-    ) -> Sequence[Log]:
+    ) -> None:
         with logging_context() as log_ctx, log_exceptions():
-            with _time_it("mypy parsing"):
+            parse_result = None
+            with logge_time_it("mypy parsing"):
                 try:
                     parse_result = parse_python(
                         puyapy_options.paths,
                         python_executable=python_executable,
                         source_provider=self,
                     )
+                except PuyaExitError:
+                    pass
                 except Exception as ex:
                     logger.debug(f"internal mypy error: {ex}")
-                    return log_ctx.logs
+            if parse_result:
                 log_ctx.source_provider = parse_result.source_provider
-            if log_ctx.num_errors:
-                # if there were type checking errors
-                # attempt to continue with any modules that don't have errors
-                parse_result = self._filter_parse_results(log_ctx, parse_result)
-            with _time_it("awst building"):
-                awst, compilation_targets = transform_ast(parse_result, puyapy_options)
-            # if no errors, then attempt to lower further
-            if not log_ctx.num_errors:
-                awst_lookup = {n.id: n for n in awst}
-                compilation_set = {
-                    target_id: determine_out_dir(loc.file.parent, puyapy_options)
-                    for target_id, loc in (
-                        (t, awst_lookup[t].source_location) for t in compilation_targets
-                    )
-                    if loc.file
-                }
-                with _time_it("teal compilation"):
-                    awst_to_teal(
-                        log_ctx,
-                        puyapy_options,
-                        compilation_set,
-                        parse_result.source_provider,
-                        awst,
-                    )
-        return log_ctx.logs
+                if log_ctx.num_errors:
+                    # if there were type checking errors
+                    # attempt to continue with any modules that don't have errors
+                    parse_result = self._filter_parse_results(log_ctx, parse_result)
+                with _time_it("awst building"):
+                    awst, compilation_targets = transform_ast(parse_result, puyapy_options)
+        # publish front end diagnostics
+        self._update_diagnostics(log_ctx.logs)
+        self._publish_diagnostics()
+        # if no errors, then attempt to lower further and extend diagnostics with any
+        # further results
+        if log_ctx.num_errors or not self.puya_service:
+            return
+        with _time_it("teal compilation"):
+            assert self.puya_service, "expected puya service to be initialized"
+            response = await self.puya_service.protocol.send_request_async("analyse", awst)
+            assert isinstance(response, AnalyseResult)
+        self._update_diagnostics((*log_ctx.logs, *response.logs))
+        self._publish_diagnostics()
 
     def _discover_algopy_paths(self, root_path: Path) -> list[Path]:
         """Discover all algopy paths in the workspace"""
@@ -176,39 +180,39 @@ class PuyaPyLanguageServer(LanguageServer):
                 algopy_paths.append(path)
         return algopy_paths
 
+    def _publish_diagnostics(self) -> None:
+        # currently publishes for all documents,
+        # ideally only publishes for documents that have changes
+        for uri, (doc_version, diagnostics) in self.diagnostics.items():
+            self.text_document_publish_diagnostics(
+                types.PublishDiagnosticsParams(
+                    uri=uri,
+                    version=doc_version,
+                    diagnostics=diagnostics,
+                )
+            )
+
+    async def queue_diagnostics(self) -> None:
+        token = self._current_refresh_token = object()
+        await asyncio.sleep(_DEBOUNCE_INTERVAL)
+        # if no other refreshes have been received then proceed to update diagnostics
+        if self._current_refresh_token is token:
+            # note: this runs on the main thread and will block
+            #       further messages until it is complete.
+            #       currently this is desirable to provide a consistent state
+            await self._refresh_diagnostics()
+
+    async def _refresh_diagnostics(self) -> None:
+        """Refresh all diagnostics when a document changes"""
+        with _time_it("parsing workspace"):
+            await self.parse_all()
+
 
 server = PuyaPyLanguageServer(constants.NAME, version=constants.VERSION)
 
 
-class _HasTextDocument(typing.Protocol):
-    @property
-    def text_document(self) -> types.VersionedTextDocumentIdentifier: ...
-
-
 async def _queue_diagnostics(ls: PuyaPyLanguageServer, _params: _HasTextDocument) -> None:
-    token = ls.current_refresh_token = object()
-    await asyncio.sleep(_DEBOUNCE_INTERVAL)
-    # if no other refreshes have been received then proceed to update diagnostics
-    if ls.current_refresh_token is token:
-        # note: this runs on the main thread and will block further messages until it is complete
-        #       currently this desirable to provide a consistent state
-        _refresh_diagnostics(ls)
-
-
-def _refresh_diagnostics(ls: PuyaPyLanguageServer) -> None:
-    """Refresh all diagnostics when a document changes"""
-    with _time_it("parsing workspace"):
-        ls.parse_all()
-
-    # currently publishes for all documents, ideally only publishes for documents that have changes
-    for uri, (doc_version, diagnostics) in ls.diagnostics.items():
-        ls.text_document_publish_diagnostics(
-            types.PublishDiagnosticsParams(
-                uri=uri,
-                version=doc_version,
-                diagnostics=diagnostics,
-            )
-        )
+    await ls.queue_diagnostics()
 
 
 server.feature(types.TEXT_DOCUMENT_DID_SAVE)(_queue_diagnostics)
@@ -217,7 +221,7 @@ server.feature(types.TEXT_DOCUMENT_DID_CHANGE)(_queue_diagnostics)
 
 
 @server.feature(types.INITIALIZE)
-def _initialization(ls: PuyaPyLanguageServer, params: types.InitializeParams) -> None:
+async def _initialization(ls: PuyaPyLanguageServer, params: types.InitializeParams) -> None:
     options = params.initialization_options
     if options and isinstance(options, dict):
         analysis_prefix = options.get("analysisPrefix")
@@ -232,6 +236,7 @@ def _initialization(ls: PuyaPyLanguageServer, params: types.InitializeParams) ->
             )
         )
     ls.analysis_prefix = Path(analysis_prefix)
+    ls.puya_service = await _puya_service()
 
     # the following is to work around a deadlock issue in mypy.modulefinder.get_search_dirs
     # when mixing async code and mypy on windows.
@@ -303,9 +308,11 @@ def _map_severity(log_level: LogLevel) -> DiagnosticSeverity:
     return DiagnosticSeverity.Information
 
 
-@contextlib.contextmanager
-def _time_it(name: str) -> Iterator[None]:
-    start = time.perf_counter()
-    yield
-    duration = time.perf_counter() - start
-    logger.info(f"{name} took {duration:.3f}s")
+async def _puya_service() -> JsonRPCClient:
+    # Find the puya executable path
+    puya_path = shutil.which("puya")
+    assert puya_path is not None, "could not find puya executable"
+    client = JsonRPCClient(PuyaProtocol, get_converter)
+    # start the server
+    await client.start_io(puya_path, "serve")
+    return client
