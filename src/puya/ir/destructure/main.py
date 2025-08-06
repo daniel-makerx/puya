@@ -22,5 +22,7 @@ def destructure_ssa(context: ArtifactCompileContext, program: models.Program) ->
         sequentialize_parallel_copies(subroutine)
         post_ssa_optimizer(subroutine, context.options.optimization_level)
         attrs.validate(subroutine)
+
     if context.options.output_destructured_ir:
         render_program(context, program, qualifier="destructured")
+    logger.stopwatch.lap("IR destructuring")
