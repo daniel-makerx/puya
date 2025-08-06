@@ -31,7 +31,6 @@ def constant_replacer(_context: CompileContext, subroutine: models.Subroutine) -
                 constants[register] = work_list[register] = const_val
             const_read.accept(replacer)
         modified += replacer.modified
-
     phi_replace = {
         phi.register: phi_constant
         for block in subroutine.body
