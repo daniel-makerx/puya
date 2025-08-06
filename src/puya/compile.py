@@ -58,19 +58,21 @@ def awst_to_teal(
     write: bool = True,
 ) -> list[CompilationArtifact]:
     validate_awst(awst)
+    logger.stopwatch.lap("Validate AWST")
     log_ctx.exit_if_errors()
     context = CompileContext(
         options=options,
         compilation_set=compilation_set,
         source_provider=source_provider,
     )
-    log_ctx.exit_if_errors()
     ir = list(awst_to_ir(context, awst))
+    logger.stopwatch.lap("AWST to IR")
     log_ctx.exit_if_errors()
     teal = list(_ir_to_teal(log_ctx, context, ir))
     log_ctx.exit_if_errors()
     if write:
         _write_artifacts(context, teal)
+        logger.stopwatch.lap("Write artifacts")
     return teal
 
 
@@ -287,6 +289,7 @@ def _compile_program(
 ) -> _CompiledProgram:
     assembled = assemble_program(context, ref, program)
     teal_src = emit_teal(context, program)
+    logger.stopwatch.lap("TEAL to bytecode")
     return _CompiledProgram(
         teal=program,
         teal_src=teal_src,

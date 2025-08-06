@@ -3,10 +3,9 @@ import logging
 import os
 import signal
 import sys
-import time
 import types
 import typing
-from collections.abc import Callable
+from collections.abc import Callable, Mapping, Sequence
 from importlib.metadata import version
 from pathlib import Path
 
@@ -18,7 +17,7 @@ from puya.awst.nodes import AWST
 from puya.awst.serialize import get_converter
 from puya.compile import awst_to_teal
 from puya.errors import PuyaExitError, log_exceptions
-from puya.log import Log, LogLevel, logging_context
+from puya.log import Log, logging_context
 from puya.options import PuyaOptions
 from puya.parse import DictSourceProvider
 
@@ -41,7 +40,8 @@ class AnalyseParams:
 class AnalyseResult:
     """Result of the analyse method."""
 
-    logs: list[Log]
+    logs: Sequence[Log]
+    timings: Mapping[str, float]
 
 
 @attrs.frozen(kw_only=True)
@@ -133,22 +133,9 @@ def create_server(thread_count: int = 2) -> PuyaServer:
     @server.thread()  # Thread decorator is necessary for concurrent handling
     def analyse(params: AnalyseParams) -> AnalyseResult:
         """Analyzes Python code to produce TEAL."""
-        message_id = id(params)
-        logger.debug(f"Starting analysis: {message_id}")
-
-        start_time = time.time()
         options = PuyaOptions(optimization_level=0)
 
         # Initialize with default error result
-        result = AnalyseResult(
-            logs=[
-                Log(
-                    level=LogLevel.error,
-                    message="Analysis did not complete properly",
-                    location=None,
-                )
-            ],
-        )
 
         with (
             logging_context() as log_ctx,
@@ -164,16 +151,8 @@ def create_server(thread_count: int = 2) -> PuyaServer:
                 params.awst,
             )
 
-            elapsed = time.time() - start_time
-            log_ctx.logs.append(
-                Log(
-                    level=LogLevel.info,
-                    message=f"Analysis completed in {elapsed:.2f}s",
-                    location=None,
-                )
-            )
-            result = AnalyseResult(logs=log_ctx.logs)
-
+        timings = log_ctx.stopwatch.stop()
+        result = AnalyseResult(logs=log_ctx.logs, timings=timings)
         return result
 
     return server
