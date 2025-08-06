@@ -18,6 +18,7 @@ class _OpLifetime:
     used: StableSet[ops.Register] = attrs.field(on_setattr=attrs.setters.frozen)
     defined: StableSet[ops.Register] = attrs.field(on_setattr=attrs.setters.frozen)
     successors: Sequence[IrOp] = attrs.field(on_setattr=attrs.setters.frozen)
+    predecessors: list[IrOp] = attrs.field(factory=list, on_setattr=attrs.setters.frozen)
 
     live_in: StableSet[ops.Register] = attrs.field(factory=StableSet)
     live_out: StableSet[ops.Register] = attrs.field(factory=StableSet)
@@ -78,6 +79,11 @@ class VariableLifetimeAnalysis:
                     defined=defined,
                     successors=successors,
                 )
+        for block in self.subroutine.body:
+            for op in block.all_ops:
+                op_lifetime = result[op]
+                for s in op_lifetime.successors:
+                    result[s].predecessors.append(op)
         return result
 
     def get_live_out_variables(self, op: IrOp) -> Set[ops.Register]:
@@ -90,17 +96,19 @@ class VariableLifetimeAnalysis:
         return analysis
 
     def _analyze(self) -> None:
-        changes = True
-        while changes:
-            changes = False
-            for n in self._op_lifetimes.values():
+        op_lifetimes = self._op_lifetimes
+        changed = list(op_lifetimes.values())
+        while changed:
+            orig_changed = changed
+            changed = []
+            for n in orig_changed:
                 # For OUT, find out the union of previous variables
                 # in the IN set for each succeeding node of n.
 
                 # out[n] = U s ∈ succ[n] in[s]
                 live_out = StableSet[ops.Register]()
                 for s in n.successors:
-                    live_out |= self._op_lifetimes[s].live_in
+                    live_out |= op_lifetimes[s].live_in
 
                 # in[n] = use[n] U (out[n] - def [n])
                 live_in = n.used | (live_out - n.defined)
@@ -108,4 +116,4 @@ class VariableLifetimeAnalysis:
                 if not (live_in == n.live_in and live_out == n.live_out):
                     n.live_in = live_in
                     n.live_out = live_out
-                    changes = True
+                    changed.extend(op_lifetimes[p] for p in n.predecessors)
