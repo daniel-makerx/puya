@@ -24,4 +24,5 @@ def mir_to_teal(
     )
     maybe_output_intermediate_teal(context, teal, qualifier="lowered")
     optimize_teal_program(context, teal)
+    logger.stopwatch.lap("MIR to Teal")
     return teal

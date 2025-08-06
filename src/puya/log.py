@@ -6,9 +6,10 @@ import logging
 import os.path
 import platform
 import sys
+import time
 import types
 import typing
-from collections import Counter
+from collections import Counter, defaultdict
 from collections.abc import Iterator, Mapping, Sequence
 from contextvars import ContextVar
 from enum import IntEnum, StrEnum, auto
@@ -54,8 +55,36 @@ class Log:
 
 
 @attrs.define
+class Stopwatch:
+    _started: float = attrs.field(factory=time.time, init=False)
+    _last: float = attrs.field(init=False)
+    _laps: defaultdict[str, float] = attrs.field(factory=lambda: defaultdict(float), init=False)
+
+    @_last.default
+    def _last_factory(self) -> float:
+        return self._started
+
+    def stop(self) -> dict[str, float]:
+        result = dict(self._laps)
+        result["Start"] = self._started
+        result["End"] = time.time()
+        return result
+
+    def reset(self) -> None:
+        self._laps.clear()
+        self._last = self._started = time.time()
+
+    def lap(self, name: str) -> float:
+        last = self._last
+        self._last = time.time()
+        self._laps[name] += self._last - last
+        return self._last
+
+
+@attrs.define
 class LoggingContext:
     logs: list[Log] = attrs.field(factory=list)
+    stopwatch: Stopwatch = attrs.field(factory=Stopwatch)
     sources_by_path: Mapping[Path, Sequence[str] | None] | None = None
 
     def _log_level_counts(self) -> Mapping[LogLevel, int]:
@@ -331,6 +360,10 @@ def configure_logging(
 class _Logger:
     def __init__(self, name: str, initial_values: dict[str, typing.Any]):
         self._logger = structlog.get_logger(name, **initial_values)
+
+    @property
+    def stopwatch(self) -> Stopwatch:
+        return _current_ctx.get().stopwatch
 
     def debug(
         self,

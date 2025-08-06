@@ -24,6 +24,7 @@ def program_ir_to_mir(context: ArtifactCompileContext, program_ir: ir.Program) -
     mir_subroutines = [
         _lower_subroutine_to_mir(ctx, ir_sub, is_main=False) for ir_sub in program_ir.subroutines
     ]
+    logger.stopwatch.lap("MIR build")
     match program_ir.slot_allocation.strategy:
         case SlotAllocationStrategy.none:
             mir_allocation = None

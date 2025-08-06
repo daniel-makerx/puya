@@ -53,6 +53,7 @@ def coalesce_registers(
      - The "live-out" of this local does not intersect the local set
     """
     vla = VariableLifetimeAnalysis.analyze(sub)
+    logger.stopwatch.lap("IR destructuring coalesce locals VLA")
 
     # TODO: this uses a basic definition of interference by looking at live-ranges,
     #       a better option is to continue with https://inria.hal.science/inria-00349925v1/document

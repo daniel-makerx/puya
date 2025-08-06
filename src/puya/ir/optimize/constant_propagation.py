@@ -30,6 +30,7 @@ def constant_replacer(_context: CompileContext, subroutine: models.Subroutine) -
                     for read_reg in collector.used_registers:
                         ssa_reads[read_reg].append(op)
 
+    logger.stopwatch.lap("IR optimize constant_replacer collect registers")
     modified = 0
     work_list = constants.copy()
     while work_list:
@@ -41,7 +42,7 @@ def constant_replacer(_context: CompileContext, subroutine: models.Subroutine) -
                 constants[register] = work_list[register] = const_val
             const_read.accept(replacer)
         modified += replacer.modified
-
+    logger.stopwatch.lap("IR optimize constant_replacer replace registers")
     phi_replace = {
         phi.register: phi_constant
         for block in subroutine.body
@@ -50,6 +51,7 @@ def constant_replacer(_context: CompileContext, subroutine: models.Subroutine) -
     }
     if phi_replace:
         modified += ConstantRegisterReplacer.apply(phi_replace, to=subroutine)
+    logger.stopwatch.lap("IR optimize constant_replacer replace phis")
     return modified > 0
 
 
