@@ -8,7 +8,7 @@ from pathlib import Path
 import pytest
 from pygls.client import JsonRPCClient
 
-from puya.awst.serialize import get_converter
+from puya.awst.serialize import awst_from_json, get_converter
 from puya.compile import awst_to_teal
 from puya.errors import PuyaExitError, log_exceptions
 from puya.log import LogLevel, logging_context
@@ -43,12 +43,16 @@ def analyse_params(tmp_path: Path) -> AnalyseParams:
     # Generate AWST for testing
     awst_cache_examples = get_awst_cache(EXAMPLES_DIR)
     awst_cache_test_cases = get_awst_cache(TEST_CASES_DIR)
-    awst = [*awst_cache_examples.module_awst, *awst_cache_test_cases.module_awst]
+    akita_path = Path.home() / "Downloads" / "module.awst.json"
+    akita_awst = awst_from_json(akita_path.read_text("utf8"))
+    awst = [*awst_cache_examples.module_awst, *awst_cache_test_cases.module_awst, *akita_awst]
     compilation_set_ids = (
         *awst_cache_examples.compilation_set,
         *awst_cache_test_cases.compilation_set,
+        "smart_contracts/arc58/account/contract.algo.ts::AbstractedAccount",
     )
     compilation_set = {str(key): tmp_path / key for key in compilation_set_ids}
+    compilation_set[compilation_set_ids[-1]] = Path(__file__).parent.parent / "akita_out"
     return AnalyseParams(
         awst=awst,
         compilation_set=compilation_set,
