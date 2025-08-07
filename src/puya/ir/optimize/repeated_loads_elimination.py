@@ -135,39 +135,48 @@ class _StateTrackingVisitor(NoOpIRVisitor[None]):
 
     @typing.override
     def visit_assignment(self, op: models.Assignment) -> None:
-        match op.source:
-            # SLOTS
-            case models.ReadSlot(slot=slot):
-                self._cached_read(op, _StateType.slot, key=(slot,))
+        src = op.source
+        # SLOTS
+        if isinstance(src, models.ReadSlot):
+            slot = src.slot
+            self._cached_read(op, _StateType.slot, key=(slot,))
+        elif isinstance(src, models.BoxRead):
+            self._cached_read(op, _StateType.box, key=("rw", src.key))
+        elif isinstance(src, models.Intrinsic):
             # GLOBAL STATE
-            case models.Intrinsic(
-                op=AVMOp.app_global_get_ex, args=[models.UInt64Constant(value=0), key]
-            ):
-                self._cached_read(op, _StateType.app_global, key=(key,))
-            case models.Intrinsic(op=AVMOp.app_global_get, args=[key]):
+            avm_op = src.op
+            if avm_op is AVMOp.app_global_get_ex:
+                idx, key = src.args
+                if isinstance(idx, models.UInt64Constant) and idx.value == 0:
+                    self._cached_read(op, _StateType.app_global, key=(key,))
+            elif avm_op is AVMOp.app_global_get:
+                (key,) = src.args
                 self._cached_read(
                     op, _StateType.app_global, key=(key,), allow_truncated_reads=True
                 )
             # LOCAL STATE
-            case models.Intrinsic(
-                op=AVMOp.app_local_get_ex, args=[account, models.UInt64Constant(value=0), key]
-            ):
-                self._cached_read(op, _StateType.app_local, key=(account, key))
-            case models.Intrinsic(op=AVMOp.app_local_get, args=[account, key]):
+            elif avm_op is AVMOp.app_local_get_ex:
+                account, idx, key = src.args
+                if isinstance(idx, models.UInt64Constant) and idx.value == 0:
+                    self._cached_read(op, _StateType.app_local, key=(account, key))
+            elif avm_op is AVMOp.app_local_get:
+                account, key = src.args
                 self._cached_read(
                     op, _StateType.app_local, key=(account, key), allow_truncated_reads=True
                 )
             # BOX
-            case models.Intrinsic(op=AVMOp.box_get, args=[key]) | models.BoxRead(key=key):
+            elif avm_op is AVMOp.box_get:
+                (key,) = src.args
                 self._cached_read(op, _StateType.box, key=("rw", key))
-            case models.Intrinsic(op=AVMOp.box_len, args=[key]):
+            elif avm_op is AVMOp.box_len:
+                (key,) = src.args
                 self._cached_read(op, _StateType.box, key=("len", key))
-            case models.Intrinsic(op=AVMOp.box_extract, args=[key, offset, length]):
+            elif avm_op is AVMOp.box_extract:
+                key, offset, length = src.args
                 self._cached_read(op, _StateType.box, key=("extract", key, offset, length))
-            # OTHER
-            case other_source:
-                # visit in case invalidations need to occur
-                other_source.accept(self)
+        # OTHER
+        # visit in case invalidations need to occur
+        src.accept(self)
 
     def visit_box_write(self, write: models.BoxWrite) -> None:
         self._handle_write(
