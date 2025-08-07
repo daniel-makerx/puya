@@ -104,6 +104,75 @@ class MutatingRegisterContext(IRMutator, IRRegisterContext):
     def add_op(self, op: ir.Op) -> None:
         self.current_block_ops.append(op)
 
+    # region performance overrides
+    def visit_compiled_contract_reference(
+        self, const: ir.CompiledContractReference
+    ) -> ir.CompiledContractReference:
+        return const
+
+    def visit_compiled_logicsig_reference(
+        self, const: ir.CompiledLogicSigReference
+    ) -> ir.CompiledLogicSigReference:
+        return const
+
+    def visit_read_slot(self, read: ir.ReadSlot) -> ir.ReadSlot:
+        return read
+
+    def visit_write_slot(self, write: ir.WriteSlot) -> ir.WriteSlot:
+        return write
+
+    def visit_box_read(self, read: ir.BoxRead) -> ir.ValueProvider:
+        return read
+
+    def visit_bytes_encode(self, encode: ir.BytesEncode) -> ir.ValueProvider:
+        return encode
+
+    def visit_decode_bytes(self, decode: ir.DecodeBytes) -> ir.ValueProvider:
+        return decode
+
+    def visit_phi(self, phi: ir.Phi) -> ir.Phi | None:
+        return phi
+
+    def visit_phi_argument(self, arg: ir.PhiArgument) -> ir.PhiArgument:
+        return arg
+
+    def visit_intrinsic_op(self, intrinsic: ir.Intrinsic) -> ir.Intrinsic | None:
+        return intrinsic
+
+    def visit_inner_transaction_field(
+        self, field: ir.InnerTransactionField
+    ) -> ir.InnerTransactionField | ir.Intrinsic:
+        return field
+
+    def visit_invoke_subroutine(self, callsub: ir.InvokeSubroutine) -> ir.InvokeSubroutine:
+        return callsub
+
+    def visit_conditional_branch(self, branch: ir.ConditionalBranch) -> ir.ControlOp:
+        return branch
+
+    def visit_goto_nth(self, goto_nth: ir.GotoNth) -> ir.ControlOp:
+        return goto_nth
+
+    def visit_goto(self, goto: ir.Goto) -> ir.ControlOp:
+        return goto
+
+    def visit_switch(self, switch: ir.Switch) -> ir.ControlOp:
+        return switch
+
+    def visit_subroutine_return(self, retsub: ir.SubroutineReturn) -> ir.ControlOp:
+        return retsub
+
+    def visit_program_exit(self, exit_: ir.ProgramExit) -> ir.ControlOp:
+        return exit_
+
+    def visit_fail(self, fail: ir.Fail) -> ir.ControlOp:
+        return fail
+
+    def visit_value_tuple(self, tup: ir.ValueTuple) -> ir.ValueTuple:
+        return tup
+
+    # endregion
+
 
 @attrs.define
 class _VersionGatherer(IRTraverser):
