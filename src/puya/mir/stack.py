@@ -217,6 +217,7 @@ class Stack(MIRVisitor[None]):
         self._apply_lstack_effects(intrinsic)
 
     def _apply_lstack_effects(self, op: models.BaseOp) -> None:
-        assert len(self._l_stack) >= op.consumes, f"l-stack too small for {op}"
-        start = len(self._l_stack) - op.consumes
-        self._l_stack[start:] = op.produces
+        if op.consumes:
+            self._l_stack[-op.consumes :] = op.produces
+        elif op.produces:
+            self._l_stack.extend(op.produces)
