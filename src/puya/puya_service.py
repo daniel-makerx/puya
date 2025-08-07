@@ -129,6 +129,10 @@ def create_server(thread_count: int = 2) -> PuyaServer:
     """Create and configure a server with thread pooling."""
     server = PuyaServer(max_workers=thread_count)
 
+    @server.feature("shutdown")
+    def shutdown(ls: PuyaServer, _params: object) -> None:
+        ls.shutdown()  # type: ignore[no-untyped-call]
+
     @server.feature("analyse")
     @server.thread()  # Thread decorator is necessary for concurrent handling
     def analyse(params: AnalyseParams) -> AnalyseResult:
