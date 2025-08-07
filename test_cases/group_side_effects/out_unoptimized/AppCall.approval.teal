@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    pushbytes ""
 
 main_block@0:
 
@@ -31,8 +32,10 @@ main_after_if_else@10:
     // group_side_effects/other.py:4
     // class AppCall(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.group_side_effects.other.AppCall.__puya_arc4_router__@11:
+    dup
     return
 
 main_some_value_route@3:
@@ -53,6 +56,7 @@ main_some_value_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.group_side_effects.other.AppCall.__puya_arc4_router__@11
 
 main_bare_routing@6:
@@ -78,6 +82,7 @@ main_block@12:
 
 main_after_inlined_test_cases.group_side_effects.other.AppCall.__algopy_default_create@13:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.group_side_effects.other.AppCall.__puya_arc4_router__@11
 
 

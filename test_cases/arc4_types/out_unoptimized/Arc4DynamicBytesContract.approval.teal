@@ -6,7 +6,7 @@ main:
     intcblock 0 1 2 3
     bytecblock 0x0304 0x03 0x33 0x02 0x00020304 0x616263
     intc_0 // 0
-    dup
+    dupn 2
     pushbytes ""
     dupn 3
 
@@ -97,7 +97,7 @@ main_after_for@4:
     bytec_0 // 0x0304
     concat
     dup
-    bury 11
+    bury 12
     // arc4_types/dynamic_bytes.py:22
     // assert dynamic_bytes2.native == b"\x03\x04"
     dup
@@ -130,7 +130,7 @@ main_for_header@5:
 main_for_body@6:
     // arc4_types/dynamic_bytes.py:25
     // for uint8_item in dynamic_bytes2:
-    dig 9
+    dig 10
     dup
     len
     swap
@@ -159,7 +159,7 @@ main_for_footer@7:
 main_after_for@8:
     // arc4_types/dynamic_bytes.py:28
     // dynamic_bytes3 = DynamicBytes(dynamic_bytes2.native)
-    dig 9
+    dig 10
     extract 2 0
     dup
     len
@@ -168,7 +168,7 @@ main_after_for@8:
     swap
     concat
     dup
-    bury 10
+    bury 11
     // arc4_types/dynamic_bytes.py:29
     // assert dynamic_bytes3.native == b"\x03\x04"
     dup
@@ -201,7 +201,7 @@ main_for_header@9:
 main_for_body@10:
     // arc4_types/dynamic_bytes.py:32
     // for uint8_item in dynamic_bytes3:
-    dig 8
+    dig 9
     dup
     len
     swap
@@ -248,7 +248,7 @@ main_after_for@12:
     intc_2 // 2
     uncover 2
     substring3
-    dig 9
+    dig 10
     swap
     concat // on error: max array length exceeded
     dup
@@ -319,8 +319,12 @@ main_ternary_true@13:
     extract 6 2
     pushbytes 0x32
     concat
+    bury 9
 
 main_ternary_merge@15:
+    // arc4_types/dynamic_bytes.py:44
+    // dynamic_bytes = DynamicBytes(b"2" if Txn.num_app_args else b"3")
+    dig 8
     // arc4_types/dynamic_bytes.py:45
     // assert dynamic_bytes.native == b"3"
     extract 2 0
@@ -341,4 +345,5 @@ main_ternary_false@14:
     extract 6 2
     bytec_2 // 0x33
     concat
+    bury 9
     b main_ternary_merge@15

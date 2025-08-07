@@ -214,7 +214,6 @@ create_block@0:
     // self.store_option_counts(option_counts.copy())
     frame_dig -3
     callsub store_option_counts
-    pop
     retsub
 
 
@@ -332,7 +331,6 @@ close_block@0:
     intc_0 // 0
     bytec 7 // "close_time"
     app_global_get_ex
-    bury 1
     !
     assert // Already closed
     // voting/voting.py:114
@@ -508,22 +506,22 @@ close_block@0:
 close_for_header@1:
     // voting/voting.py:132
     // for question_index, question_options in uenumerate(self.option_counts):
+    frame_dig 10
     frame_dig 9
-    frame_dig 8
     <
     bz close_after_for@14
 
 close_for_body@2:
     // voting/voting.py:132
     // for question_index, question_options in uenumerate(self.option_counts):
-    frame_dig 7
+    frame_dig 8
     dup
     len
     swap
     intc_2 // 2
     uncover 2
     substring3
-    frame_dig 9
+    frame_dig 10
     dup
     cover 2
     intc_1 // 1
@@ -535,14 +533,14 @@ close_for_body@2:
     // if question_index > 0:
     intc_0 // 0
     >
-    frame_dig 5
+    frame_dig 6
     frame_bury 0
     bz close_after_if_else@4
 
 close_if_body@3:
     // voting/voting.py:134
     // note += ","
-    frame_dig 5
+    frame_dig 6
     pushbytes ","
     concat
     frame_bury 0
@@ -550,13 +548,13 @@ close_if_body@3:
 close_after_if_else@4:
     frame_dig 0
     dup
-    frame_bury 5
+    frame_bury 6
     // voting/voting.py:135
     // if question_options > 0:
     frame_dig 1
     pushbytes 0x00
     b>
-    frame_dig 6
+    frame_dig 7
     frame_bury 2
     swap
     frame_bury 0
@@ -565,10 +563,10 @@ close_after_if_else@4:
 close_if_body@5:
     // voting/voting.py:136
     // note += "["
-    frame_dig 5
+    frame_dig 6
     pushbytes "["
     concat
-    frame_bury 5
+    frame_bury 6
     // voting/voting.py:137
     // for option_index in urange(question_options.native):
     frame_dig 1
@@ -593,14 +591,14 @@ close_for_body@7:
     frame_dig 3
     intc_0 // 0
     >
-    frame_dig 5
+    frame_dig 6
     frame_bury 0
     bz close_after_if_else@9
 
 close_if_body@8:
     // voting/voting.py:139
     // note += ","
-    frame_dig 5
+    frame_dig 6
     pushbytes ","
     concat
     frame_bury 0
@@ -609,7 +607,7 @@ close_after_if_else@9:
     frame_dig 0
     // voting/voting.py:140
     // votes_for_option = self.get_vote_from_box(current_index)
-    frame_dig 6
+    frame_dig 7
     dup
     cover 2
     callsub get_vote_from_box
@@ -617,12 +615,12 @@ close_after_if_else@9:
     // note += itoa(votes_for_option)
     callsub itoa
     concat
-    frame_bury 5
+    frame_bury 6
     // voting/voting.py:142
     // current_index += 1
     intc_1 // 1
     +
-    frame_bury 6
+    frame_bury 7
 
 close_for_footer@10:
     // voting/voting.py:137
@@ -636,30 +634,30 @@ close_for_footer@10:
 close_after_for@11:
     // voting/voting.py:143
     // note += "]"
-    frame_dig 5
+    frame_dig 6
     pushbytes "]"
     concat
-    frame_dig 6
+    frame_dig 7
     frame_bury 2
     frame_bury 0
 
 close_after_if_else@12:
     frame_dig 2
-    frame_bury 6
+    frame_bury 7
     frame_dig 0
-    frame_bury 5
+    frame_bury 6
 
 close_for_footer@13:
-    frame_dig 9
+    frame_dig 10
     intc_1 // 1
     +
-    frame_bury 9
+    frame_bury 10
     b close_for_header@1
 
 close_after_for@14:
     // voting/voting.py:144
     // note += "]}}"
-    frame_dig 5
+    frame_dig 6
     pushbytes "]}}"
     concat
     // voting/voting.py:146-156
@@ -1023,6 +1021,7 @@ voting_open:
     // def voting_open(self) -> bool:
     proto 0 1
     bytec_0 // ""
+    dupn 2
 
 voting_open_block@0:
     // voting/voting.py:208
@@ -1043,7 +1042,8 @@ voting_open_and_contd@1:
     intc_0 // 0
     bytec 7 // "close_time"
     app_global_get_ex
-    bury 1
+    swap
+    frame_bury 0
     bnz voting_open_bool_false@5
 
 voting_open_and_contd@2:
@@ -1055,7 +1055,7 @@ voting_open_and_contd@2:
     assert // check self.start_time exists
     global LatestTimestamp
     dup
-    frame_bury 0
+    frame_bury 2
     <=
     bz voting_open_bool_false@5
 
@@ -1066,12 +1066,13 @@ voting_open_and_contd@3:
     bytec 12 // "end_time"
     app_global_get_ex
     assert // check self.end_time exists
-    frame_dig 0
+    frame_dig 2
     >=
     bz voting_open_bool_false@5
 
 voting_open_bool_true@4:
     intc_1 // 1
+    frame_bury 1
 
 voting_open_bool_merge@6:
     // voting/voting.py:207-211
@@ -1080,16 +1081,22 @@ voting_open_bool_merge@6:
     //     and not self.close_time
     //     and self.start_time <= Global.latest_timestamp <= self.end_time
     // )
-    swap
+    frame_dig 1
+    frame_bury 0
     retsub
 
 voting_open_bool_false@5:
     intc_0 // 0
+    frame_bury 1
     b voting_open_bool_merge@6
 
 
 // examples.voting.voting.VotingRoundApp.already_voted() -> uint64:
 already_voted:
+    // voting/voting.py:213-214
+    // @subroutine
+    // def already_voted(self) -> bool:
+    proto 0 1
 
 already_voted_block@0:
     // voting/voting.py:215
@@ -1099,7 +1106,7 @@ already_voted_block@0:
     swap
     concat
     box_len
-    bury 1
+    swap
     retsub
 
 
@@ -1274,6 +1281,8 @@ increment_vote_in_box_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_0 // ""
 
 approval_program_block@0:
 
@@ -1305,8 +1314,11 @@ approval_program_after_if_else@11:
     // voting/voting.py:49
     // class VotingRoundApp(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_examples.voting.voting.VotingRoundApp.__puya_arc4_router__@12:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_vote_route@7:
@@ -1340,6 +1352,7 @@ approval_program_vote_route@7:
     uncover 2
     callsub vote
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.voting.voting.VotingRoundApp.__puya_arc4_router__@12
 
 approval_program_get_preconditions_route@6:
@@ -1365,6 +1378,7 @@ approval_program_get_preconditions_route@6:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.voting.voting.VotingRoundApp.__puya_arc4_router__@12
 
 approval_program_close_route@5:
@@ -1380,6 +1394,7 @@ approval_program_close_route@5:
     assert // can only call when not creating
     callsub close
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.voting.voting.VotingRoundApp.__puya_arc4_router__@12
 
 approval_program_bootstrap_route@4:
@@ -1407,6 +1422,7 @@ approval_program_bootstrap_route@4:
     // @arc4.abimethod
     callsub bootstrap
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.voting.voting.VotingRoundApp.__puya_arc4_router__@12
 
 approval_program_create_route@3:
@@ -1449,6 +1465,7 @@ approval_program_create_route@3:
     uncover 7
     callsub create
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.voting.voting.VotingRoundApp.__puya_arc4_router__@12
 
 approval_program_bare_routing@10:

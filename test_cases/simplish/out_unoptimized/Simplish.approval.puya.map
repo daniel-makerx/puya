@@ -245,10 +245,10 @@
     "75": {
       "op": "len",
       "defined_out": [
-        "radix#0"
+        "tmp%0#0"
       ],
       "stack_out": [
-        "radix#0"
+        "tmp%0#0"
       ]
     },
     "76": {
@@ -681,7 +681,7 @@
       ],
       "op": "txn OnCompletion",
       "defined_out": [
-        "oca#0"
+        "tmp%2#0"
       ],
       "stack_out": [
         "msg#0",
@@ -690,11 +690,15 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "oca#0"
+        "tmp%2#0"
       ]
     },
     "135": {
       "op": "dup",
+      "defined_out": [
+        "oca#0",
+        "oca#0 (copy)"
+      ],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -703,7 +707,7 @@
         "oca#0",
         "result#0",
         "oca#0",
-        "oca#0"
+        "oca#0 (copy)"
       ]
     },
     "136": {
@@ -725,7 +729,7 @@
       "op": "txn Sender",
       "defined_out": [
         "oca#0",
-        "sender#0"
+        "tmp%3#0"
       ],
       "stack_out": [
         "msg#0",
@@ -735,14 +739,13 @@
         "oca#0",
         "result#0",
         "oca#0",
-        "sender#0"
+        "tmp%3#0"
       ]
     },
     "140": {
       "op": "frame_bury 1",
       "defined_out": [
-        "oca#0",
-        "sender#0"
+        "oca#0"
       ],
       "stack_out": [
         "msg#0",
@@ -758,8 +761,7 @@
       "op": "pushint 4 // UpdateApplication",
       "defined_out": [
         "UpdateApplication",
-        "oca#0",
-        "sender#0"
+        "oca#0"
       ],
       "stack_out": [
         "msg#0",
@@ -776,7 +778,6 @@
       "op": "==",
       "defined_out": [
         "oca#0",
-        "sender#0",
         "tmp%4#0"
       ],
       "stack_out": [
@@ -1488,7 +1489,7 @@
       ],
       "op": "txn NumAppArgs",
       "defined_out": [
-        "num_app_args#0"
+        "tmp%17#0"
       ],
       "stack_out": [
         "msg#0",
@@ -1497,11 +1498,15 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "num_app_args#0"
+        "tmp%17#0"
       ]
     },
     "257": {
       "op": "dup",
+      "defined_out": [
+        "num_app_args#0",
+        "num_app_args#0 (copy)"
+      ],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -1510,7 +1515,7 @@
         "oca#0",
         "result#0",
         "num_app_args#0",
-        "num_app_args#0"
+        "num_app_args#0 (copy)"
       ]
     },
     "258": {
@@ -1630,8 +1635,20 @@
     },
     "273": {
       "op": "swap",
-      "defined_out": [
+      "stack_out": [
         "msg#0",
+        "sender#0",
+        "asset_balance#0",
+        "num_app_args#0",
+        "oca#0",
+        "result#0",
+        "tmp%21#0",
+        "tmp%20#0"
+      ]
+    },
+    "274": {
+      "op": "frame_bury 0",
+      "defined_out": [
         "num_app_args#0",
         "tmp%21#0"
       ],
@@ -1642,33 +1659,13 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "tmp%21#0",
-        "msg#0"
-      ]
-    },
-    "274": {
-      "op": "frame_bury 0",
-      "defined_out": [
-        "msg#0",
-        "num_app_args#0",
-        "result#0"
-      ],
-      "stack_out": [
-        "msg#0",
-        "sender#0",
-        "asset_balance#0",
-        "num_app_args#0",
-        "oca#0",
-        "result#0",
-        "result#0"
+        "tmp%21#0"
       ]
     },
     "276": {
       "op": "frame_bury 5",
       "defined_out": [
-        "msg#0",
-        "num_app_args#0",
-        "result#0"
+        "num_app_args#0"
       ],
       "stack_out": [
         "msg#0",
@@ -1869,11 +1866,6 @@
     },
     "301": {
       "op": "swap",
-      "defined_out": [
-        "asset_balance#0",
-        "sender#0",
-        "tmp%25#0"
-      ],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -1882,13 +1874,12 @@
         "oca#0",
         "result#0",
         "tmp%25#0",
-        "asset_balance#0"
+        "tmp%24#0"
       ]
     },
     "302": {
       "op": "frame_bury 2",
       "defined_out": [
-        "asset_balance#0",
         "asset_exists#0",
         "sender#0"
       ],
@@ -1925,7 +1916,7 @@
       ],
       "op": "pushbytes 0x596f7520646f206e6f74206861766520616e79206f6620746865206173736574",
       "defined_out": [
-        "msg#0"
+        "0x596f7520646f206e6f74206861766520616e79206f6620746865206173736574"
       ],
       "stack_out": [
         "msg#0",
@@ -1934,14 +1925,12 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "msg#0"
+        "0x596f7520646f206e6f74206861766520616e79206f6620746865206173736574"
       ]
     },
     "341": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "msg#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -1963,7 +1952,7 @@
       ],
       "op": "intc_1 // 1",
       "defined_out": [
-        "result#0"
+        "1"
       ],
       "stack_out": [
         "msg#0",
@@ -1972,14 +1961,12 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "result#0"
+        "1"
       ]
     },
     "344": {
       "op": "frame_bury 5",
-      "defined_out": [
-        "result#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -2077,7 +2064,7 @@
       "op": "concat",
       "defined_out": [
         "asset_balance#0",
-        "msg#0"
+        "tmp%27#0"
       ],
       "stack_out": [
         "msg#0",
@@ -2086,14 +2073,13 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "msg#0"
+        "tmp%27#0"
       ]
     },
     "382": {
       "op": "frame_bury 0",
       "defined_out": [
-        "asset_balance#0",
-        "msg#0"
+        "asset_balance#0"
       ],
       "stack_out": [
         "msg#0",
@@ -2119,7 +2105,7 @@
       ],
       "op": "pushbytes 0x6e6f7420656e6f756768206170702061726773206f7220666f726569676e20617373657473",
       "defined_out": [
-        "msg#0"
+        "0x6e6f7420656e6f756768206170702061726773206f7220666f726569676e20617373657473"
       ],
       "stack_out": [
         "msg#0",
@@ -2128,14 +2114,12 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "msg#0"
+        "0x6e6f7420656e6f756768206170702061726773206f7220666f726569676e20617373657473"
       ]
     },
     "426": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "msg#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -2147,10 +2131,6 @@
     },
     "428": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "msg#0",
-        "result#0"
-      ],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -2158,15 +2138,12 @@
         "num_app_args#0",
         "oca#0",
         "result#0",
-        "result#0"
+        "0"
       ]
     },
     "429": {
       "op": "frame_bury 5",
-      "defined_out": [
-        "msg#0",
-        "result#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "msg#0",
         "sender#0",
@@ -2250,9 +2227,7 @@
     },
     "446": {
       "op": "btoi",
-      "defined_out": [
-        "radius#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "result#0",
         "radius#0"
@@ -2260,10 +2235,7 @@
     },
     "447": {
       "op": "intc_1 // 1",
-      "defined_out": [
-        "radius#0",
-        "status#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "result#0",
         "radius#0",
@@ -2273,9 +2245,7 @@
     "448": {
       "op": "frame_dig -2",
       "defined_out": [
-        "method_name#0 (copy)",
-        "radius#0",
-        "status#0"
+        "method_name#0 (copy)"
       ],
       "stack_out": [
         "result#0",
@@ -2288,9 +2258,7 @@
       "op": "pushbytes 0x636972636c655f61726561",
       "defined_out": [
         "0x636972636c655f61726561",
-        "method_name#0 (copy)",
-        "radius#0",
-        "status#0"
+        "method_name#0 (copy)"
       ],
       "stack_out": [
         "result#0",
@@ -2303,8 +2271,6 @@
     "463": {
       "op": "==",
       "defined_out": [
-        "radius#0",
-        "status#0",
         "tmp%3#0"
       ],
       "stack_out": [
@@ -2359,20 +2325,19 @@
       "op": "callsub itoa",
       "defined_out": [
         "radius#0",
-        "result#0"
+        "tmp%5#0"
       ],
       "stack_out": [
         "result#0",
         "radius#0",
         "status#0",
-        "result#0"
+        "tmp%5#0"
       ]
     },
     "475": {
       "op": "frame_bury 0",
       "defined_out": [
-        "radius#0",
-        "result#0"
+        "radius#0"
       ],
       "stack_out": [
         "result#0",
@@ -2511,20 +2476,19 @@
       "op": "callsub itoa",
       "defined_out": [
         "radius#0",
-        "result#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "result#0",
         "radius#0",
         "status#0",
-        "result#0"
+        "tmp%8#0"
       ]
     },
     "522": {
       "op": "frame_bury 0",
       "defined_out": [
-        "radius#0",
-        "result#0"
+        "radius#0"
       ],
       "stack_out": [
         "result#0",
@@ -2666,8 +2630,8 @@
       "op": "callsub circle_circumference",
       "defined_out": [
         "area#0",
-        "circumference#0",
-        "radius#0"
+        "radius#0",
+        "tmp%11#0"
       ],
       "stack_out": [
         "result#0",
@@ -2675,11 +2639,16 @@
         "status#0",
         "area#0",
         "radius#0",
-        "circumference#0"
+        "tmp%11#0"
       ]
     },
     "559": {
       "op": "cover 2",
+      "defined_out": [
+        "area#0",
+        "circumference#0",
+        "radius#0"
+      ],
       "stack_out": [
         "result#0",
         "radius#0",
@@ -2897,20 +2866,19 @@
       "op": "concat",
       "defined_out": [
         "radius#0",
-        "result#0"
+        "tmp%19#0"
       ],
       "stack_out": [
         "result#0",
         "radius#0",
         "status#0",
-        "result#0"
+        "tmp%19#0"
       ]
     },
     "646": {
       "op": "frame_bury 0",
       "defined_out": [
-        "radius#0",
-        "result#0"
+        "radius#0"
       ],
       "stack_out": [
         "result#0",
@@ -2936,20 +2904,18 @@
       ],
       "op": "intc_0 // 0",
       "defined_out": [
-        "status#0"
+        "0"
       ],
       "stack_out": [
         "result#0",
         "radius#0",
         "status#0",
-        "status#0"
+        "0"
       ]
     },
     "652": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "status#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "result#0",
         "radius#0",
@@ -2959,22 +2925,18 @@
     "654": {
       "op": "pushbytes 0x756e6b6e6f776e206d6574686f64206e616d65",
       "defined_out": [
-        "result#0",
-        "status#0"
+        "0x756e6b6e6f776e206d6574686f64206e616d65"
       ],
       "stack_out": [
         "result#0",
         "radius#0",
         "status#0",
-        "result#0"
+        "0x756e6b6e6f776e206d6574686f64206e616d65"
       ]
     },
     "675": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "result#0",
-        "status#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "result#0",
         "radius#0",

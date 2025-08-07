@@ -5,6 +5,7 @@
 main:
     intcblock 0 6 2 1
     bytecblock 0x151f7c75 "s1" 0x 0x6231 0x0000000000000001 0x9bf81913 0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002 0x16e03919 "log 1" "s" 0x62 0x02 0x01 0xb4b4334e "echo: tuple" 0x0000000000000002 0x00 "echo: s1" "s2" 0x33 "echo: s2" 0x636f6e76657274656431 0x34 0x0000000000000003 0x576f726c6431 0x576f726c6432 0x576f726c6433 0x576f726c6434 0x4a444c77 0x2659e818 0xa9fb6cf1 0xd8cc363b 0x03 0xab271ce4 0xb862ee19 0xd6c2ac7f 0x48142d5e "test1" "echo: test1" "test2" "echo: test2" "test3" "echo: test3" "test4" "echo: test4" "test5" "echo: test5" "typed + ignore" "echo: typed + ignore" "untyped + ignore" "echo: untyped + ignore" "tuple" "untyped" "echo: untyped" 0x000000000000000b 0x6563686f3a206231 0x6563686f3a2033 "s1b" "s2b" 0x3362 "echo: s2b" 0x000000000000002a 0xddd07185 "log 2"
+    bytec_2 // ""
 
 main_block@0:
 
@@ -50,8 +51,10 @@ main_after_if_else@28:
     // typed_abi_call/typed_c2c.py:24
     // class Greeter(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29:
+    dup
     return
 
 main_test_resource_encoding_route@21:
@@ -75,6 +78,7 @@ main_test_resource_encoding_route@21:
     // @arc4.abimethod()
     callsub test_resource_encoding
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_arc4_struct_route@20:
@@ -96,6 +100,7 @@ main_test_arc4_struct_route@20:
     // @arc4.abimethod()
     callsub test_arc4_struct
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_named_tuples_route@19:
@@ -117,6 +122,7 @@ main_test_named_tuples_route@19:
     // @arc4.abimethod()
     callsub test_named_tuples
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_no_args_route@18:
@@ -138,6 +144,7 @@ main_test_no_args_route@18:
     // @arc4.abimethod()
     callsub test_no_args
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_nested_tuples_route@17:
@@ -159,6 +166,7 @@ main_test_nested_tuples_route@17:
     // @arc4.abimethod()
     callsub test_nested_tuples
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_native_tuple_method_ref_route@16:
@@ -180,6 +188,7 @@ main_test_native_tuple_method_ref_route@16:
     // @arc4.abimethod()
     callsub test_native_tuple_method_ref
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_native_tuple_route@15:
@@ -201,6 +210,7 @@ main_test_native_tuple_route@15:
     // @arc4.abimethod()
     callsub test_native_tuple
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_native_biguint_route@14:
@@ -222,6 +232,7 @@ main_test_native_biguint_route@14:
     // @arc4.abimethod()
     callsub test_native_biguint
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_native_uint64_route@13:
@@ -243,6 +254,7 @@ main_test_native_uint64_route@13:
     // @arc4.abimethod()
     callsub test_native_uint64
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_native_bytes_route@12:
@@ -264,6 +276,7 @@ main_test_native_bytes_route@12:
     // @arc4.abimethod()
     callsub test_native_bytes
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_native_string_route@11:
@@ -285,6 +298,7 @@ main_test_native_string_route@11:
     // @arc4.abimethod()
     callsub test_native_string
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_account_to_address_route@10:
@@ -306,6 +320,7 @@ main_test_account_to_address_route@10:
     // @arc4.abimethod()
     callsub test_account_to_address
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_ref_types_route@9:
@@ -329,6 +344,7 @@ main_test_ref_types_route@9:
     // @arc4.abimethod()
     callsub test_ref_types
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_void_route@8:
@@ -350,6 +366,7 @@ main_test_void_route@8:
     // @arc4.abimethod()
     callsub test_void
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_15plus_args_route@7:
@@ -371,6 +388,7 @@ main_test_15plus_args_route@7:
     // @arc4.abimethod()
     callsub test_15plus_args
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_arg_conversion_route@6:
@@ -392,6 +410,7 @@ main_test_arg_conversion_route@6:
     // @arc4.abimethod()
     callsub test_arg_conversion
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_method_overload_route@5:
@@ -413,6 +432,7 @@ main_test_method_overload_route@5:
     // @arc4.abimethod()
     callsub test_method_overload
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_method_selector_kinds_route@4:
@@ -434,6 +454,7 @@ main_test_method_selector_kinds_route@4:
     // @arc4.abimethod()
     callsub test_method_selector_kinds
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_test_is_a_b_route@3:
@@ -462,6 +483,7 @@ main_test_is_a_b_route@3:
     uncover 2
     callsub test_is_a_b
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 main_bare_routing@24:
@@ -487,6 +509,7 @@ main_block@30:
 
 main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__algopy_default_create@31:
     intc_3 // 1
+    bury 1
     b main_after_inlined_test_cases.typed_abi_call.typed_c2c.Greeter.__puya_arc4_router__@29
 
 
@@ -4469,7 +4492,7 @@ test_arc4_struct_next_txn@1:
     swap
     // typed_abi_call/typed_c2c.py:381
     // assert result == log, "expected output to match input"
-    uncover 2
+    frame_dig 0
     dup
     cover 3
     ==

@@ -4,7 +4,7 @@
 // examples.amm.contract.ConstantProductAMM.__algopy_entrypoint_with_init() -> uint64:
 main:
     intcblock 0 1 1000 4 10000000000
-    bytecblock "asset_a" "asset_b" "pool_token" "governor" "ratio"
+    bytecblock "asset_a" "asset_b" "pool_token" "" "governor" "ratio"
 
 main_block@0:
     txn ApplicationID
@@ -31,8 +31,8 @@ tokens_to_mint:
     //     b_amount: UInt64,
     // ) -> UInt64:
     proto 5 1
-    pushbytes ""
-    dup
+    bytec_3 // ""
+    dupn 3
 
 tokens_to_mint_block@0:
     // amm/contract.py:334
@@ -52,8 +52,12 @@ tokens_to_mint_and_contd@1:
 
 tokens_to_mint_bool_true@2:
     intc_1 // 1
+    frame_bury 1
 
 tokens_to_mint_bool_merge@4:
+    // amm/contract.py:334
+    // is_initial_mint = a_balance == a_amount and b_balance == b_amount
+    frame_dig 1
     // amm/contract.py:335
     // if is_initial_mint:
     bz tokens_to_mint_after_if_else@6
@@ -76,6 +80,7 @@ tokens_to_mint_after_if_else@6:
     intc 4 // 10000000000
     frame_dig -5
     -
+    frame_bury 3
     // amm/contract.py:338
     // a_ratio = SCALE * a_amount // (a_balance - a_amount)
     intc_2 // 1000
@@ -97,7 +102,7 @@ tokens_to_mint_after_if_else@6:
     -
     /
     dup
-    frame_bury 1
+    frame_bury 2
     // amm/contract.py:340
     // if a_ratio < b_ratio:
     <
@@ -107,6 +112,7 @@ tokens_to_mint_if_body@7:
     // amm/contract.py:341
     // return a_ratio * issued // SCALE
     frame_dig 0
+    frame_dig 3
     *
     intc_2 // 1000
     /
@@ -116,7 +122,8 @@ tokens_to_mint_if_body@7:
 tokens_to_mint_else_body@8:
     // amm/contract.py:343
     // return b_ratio * issued // SCALE
-    frame_dig 1
+    frame_dig 2
+    frame_dig 3
     *
     intc_2 // 1000
     /
@@ -125,6 +132,7 @@ tokens_to_mint_else_body@8:
 
 tokens_to_mint_bool_false@3:
     intc_0 // 0
+    frame_bury 1
     b tokens_to_mint_bool_merge@4
 
 
@@ -251,7 +259,7 @@ __init___block@0:
     // # The current governor of this contract, allowed to do admin type actions
     // self.governor = Txn.sender
     txn Sender
-    bytec_3 // "governor"
+    bytec 4 // "governor"
     swap
     app_global_put
     // amm/contract.py:38-39
@@ -263,7 +271,7 @@ __init___block@0:
     // amm/contract.py:40-41
     // # The ratio between assets (A*Scale/B)
     // self.ratio = UInt64(0)
-    bytec 4 // "ratio"
+    bytec 5 // "ratio"
     intc_0 // 0
     app_global_put
     retsub
@@ -282,7 +290,7 @@ set_governor_block@0:
     callsub _check_is_governor
     // amm/contract.py:47
     // self.governor = new_governor
-    bytec_3 // "governor"
+    bytec 4 // "governor"
     frame_dig -1
     app_global_put
     retsub
@@ -721,8 +729,8 @@ swap:
     //     b_asset: Asset,
     // ) -> None:
     proto 3 0
-    pushbytes ""
-    dup
+    bytec_3 // ""
+    dupn 2
 
 swap_block@0:
     // amm/contract.py:226
@@ -806,6 +814,7 @@ swap_switch_case_1@2:
     // amm/contract.py:241
     // out_supply = self._current_b_balance()
     callsub _current_b_balance
+    frame_bury 2
     // amm/contract.py:242
     // out_asset = self.asset_b
     intc_0 // 0
@@ -824,7 +833,7 @@ swap_switch_case_next@4:
     //     in_amount=swap_xfer.asset_amount, in_supply=in_supply, out_supply=out_supply
     // )
     frame_dig 0
-    uncover 2
+    frame_dig 2
     callsub tokens_to_swap
     // amm/contract.py:249
     // assert to_swap > 0, "send amount too low"
@@ -851,6 +860,7 @@ swap_switch_case_0@1:
     // amm/contract.py:237
     // out_supply = self._current_a_balance()
     callsub _current_a_balance
+    frame_bury 2
     // amm/contract.py:238
     // out_asset = self.asset_a
     intc_0 // 0
@@ -894,7 +904,7 @@ _update_ratio_block@0:
     *
     swap
     /
-    bytec 4 // "ratio"
+    bytec 5 // "ratio"
     swap
     app_global_put
     retsub
@@ -908,7 +918,7 @@ _check_is_governor_block@0:
     // Txn.sender == self.governor
     txn Sender
     intc_0 // 0
-    bytec_3 // "governor"
+    bytec 4 // "governor"
     app_global_get_ex
     assert // check self.governor exists
     ==
@@ -1104,6 +1114,8 @@ _current_b_balance_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_3 // ""
 
 approval_program_block@0:
 
@@ -1135,8 +1147,11 @@ approval_program_after_if_else@16:
     // amm/contract.py:27
     // class ConstantProductAMM(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_swap_route@7:
@@ -1185,6 +1200,7 @@ approval_program_swap_route@7:
     uncover 2
     callsub swap
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17
 
 approval_program_burn_route@6:
@@ -1239,6 +1255,7 @@ approval_program_burn_route@6:
     uncover 3
     callsub burn
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17
 
 approval_program_mint_route@5:
@@ -1302,6 +1319,7 @@ approval_program_mint_route@5:
     uncover 4
     callsub mint
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17
 
 approval_program_bootstrap_route@4:
@@ -1343,6 +1361,7 @@ approval_program_bootstrap_route@4:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17
 
 approval_program_set_governor_route@3:
@@ -1363,6 +1382,7 @@ approval_program_set_governor_route@3:
     // @arc4.abimethod()
     callsub set_governor
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17
 
 approval_program_bare_routing@10:
@@ -1388,4 +1408,5 @@ approval_program_block@12:
 
 approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__algopy_default_create@13:
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17

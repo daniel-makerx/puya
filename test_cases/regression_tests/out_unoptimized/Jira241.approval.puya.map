@@ -3,7 +3,7 @@
   "sources": [
     "../jira_241.py"
   ],
-  "mappings": ";;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;AAKK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AALL;;;AAAA;AAAA;AAKK;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AAAA;AAAA;AACK;;;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AACA;;;;AAIA;;;",
+  "mappings": ";;;;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;;;;AAKK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AALL;;;AAAA;AAAA;AAKK;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AAAA;AAAA;AACK;;;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AACA;;;;AAIA;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -14,63 +14,80 @@
       "op": "intcblock 0 1"
     },
     "5": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "7": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "7": {
+    "9": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "8": {
+    "10": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "9": {
+    "11": {
       "op": "bz main_bare_routing@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "12": {
+    "14": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "15": {
+    "17": {
       "op": "pushbytes 0x1e3e4374 // method \"oh_no(bool)void\"",
       "defined_out": [
         "Method(oh_no(bool)void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(oh_no(bool)void)"
       ]
     },
-    "21": {
+    "23": {
       "op": "pushbytes 0xd7a938c9 // method \"oh_yes(bool)void\"",
       "defined_out": [
         "Method(oh_no(bool)void)",
@@ -78,356 +95,457 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(oh_no(bool)void)",
         "Method(oh_yes(bool)void)"
       ]
     },
-    "27": {
+    "29": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "Method(oh_no(bool)void)",
         "Method(oh_yes(bool)void)",
         "tmp%2#0"
       ]
     },
-    "29": {
+    "31": {
       "op": "match main_oh_no_route@3 main_oh_yes_route@4",
-      "stack_out": []
-    },
-    "35": {
-      "block": "main_after_if_else@11",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "36": {
+    "37": {
+      "block": "main_after_if_else@11",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ]
+    },
+    "38": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "40": {
       "block": "main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__@12",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "37": {
+    "41": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "42": {
       "block": "main_oh_yes_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "39": {
+    "44": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "NoOp"
       ]
     },
-    "40": {
+    "45": {
       "op": "==",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "41": {
+    "46": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "42": {
+    "47": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "44": {
+    "49": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0",
         "0"
       ]
     },
-    "45": {
+    "50": {
       "op": "!=",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "46": {
+    "51": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "47": {
+    "52": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(bool8)%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(bool8)%1#0"
       ]
     },
-    "50": {
+    "55": {
       "op": "intc_0 // 0",
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(bool8)%1#0",
         "0"
       ]
     },
-    "51": {
+    "56": {
       "op": "getbit",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "52": {
+    "57": {
       "callsub": "test_cases.regression_tests.jira_241.Jira241.oh_yes",
       "op": "callsub oh_yes",
-      "stack_out": []
-    },
-    "55": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "56": {
+    "60": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ]
+    },
+    "61": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "63": {
       "op": "b main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__@12"
     },
-    "59": {
+    "66": {
       "block": "main_oh_no_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "61": {
+    "68": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "62": {
+    "69": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "63": {
+    "70": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "64": {
+    "71": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "66": {
+    "73": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "67": {
+    "74": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "68": {
+    "75": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "69": {
+    "76": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(bool8)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(bool8)%0#0"
       ]
     },
-    "72": {
+    "79": {
       "op": "intc_0 // 0",
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(bool8)%0#0",
         "0"
       ]
     },
-    "73": {
+    "80": {
       "op": "getbit",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "74": {
+    "81": {
       "callsub": "test_cases.regression_tests.jira_241.Jira241.oh_no",
       "op": "callsub oh_no",
-      "stack_out": []
-    },
-    "77": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "78": {
+    "84": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ]
+    },
+    "85": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "87": {
       "op": "b main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__@12"
     },
-    "81": {
+    "90": {
       "block": "main_bare_routing@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "83": {
+    "92": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "0"
       ]
     },
-    "84": {
+    "93": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%13#0"
       ]
     },
-    "85": {
-      "op": "match main___algopy_default_create@8",
-      "stack_out": []
-    },
-    "89": {
-      "block": "main_switch_case_next@10",
-      "stack_in": [],
-      "op": "b main_after_if_else@11"
-    },
-    "92": {
-      "block": "main___algopy_default_create@8",
-      "stack_in": [],
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%14#0"
-      ],
-      "stack_out": [
-        "tmp%14#0"
-      ]
-    },
     "94": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%14#0"
-      ],
-      "stack_out": [
-        "tmp%14#0",
-        "0"
-      ]
-    },
-    "95": {
-      "op": "==",
-      "defined_out": [
-        "tmp%15#0"
-      ],
-      "stack_out": [
-        "tmp%15#0"
-      ]
-    },
-    "96": {
-      "error": "can only call when creating",
-      "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "97": {
-      "block": "main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__algopy_default_create@14",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
+      "op": "match main___algopy_default_create@8",
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "98": {
-      "op": "b main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__@12"
+      "block": "main_switch_case_next@10",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "b main_after_if_else@11"
     },
     "101": {
+      "block": "main___algopy_default_create@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%14#0"
+      ]
+    },
+    "103": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%14#0",
+        "0"
+      ]
+    },
+    "104": {
+      "op": "==",
+      "defined_out": [
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%15#0"
+      ]
+    },
+    "105": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "106": {
+      "block": "main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__algopy_default_create@14",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__%0#0"
+      ]
+    },
+    "107": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "109": {
+      "op": "b main_after_inlined_test_cases.regression_tests.jira_241.Jira241.__puya_arc4_router__@12"
+    },
+    "112": {
       "subroutine": "test_cases.regression_tests.jira_241.Jira241.oh_no",
       "params": {
         "wrong_size#0": "uint64"
@@ -436,13 +554,13 @@
       "stack_in": [],
       "op": "proto 1 0"
     },
-    "104": {
+    "115": {
       "block": "oh_no_block@0",
       "stack_in": [],
       "retsub": true,
       "op": "retsub"
     },
-    "105": {
+    "116": {
       "subroutine": "test_cases.regression_tests.jira_241.Jira241.oh_yes",
       "params": {
         "wrong_size#0": "uint64"
@@ -451,7 +569,7 @@
       "stack_in": [],
       "op": "proto 1 0"
     },
-    "108": {
+    "119": {
       "block": "oh_yes_block@0",
       "stack_in": [],
       "retsub": true,

@@ -3,7 +3,7 @@
   "sources": [
     "../jira_ak_752.py"
   ],
-  "mappings": ";;;;;;;AAWA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;AAAA;;;;AAAA;;AACK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AACK;;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;;;;;AAAA;AAAA;AAAA;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AACA;;;AAKY;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AACA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAiB;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAjB;AACA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAiB;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAjB;AAEG;;AAAA;;AAAA;AAAA;AAAA;AAAP",
+  "mappings": ";;;;;;;;;AAWA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;AAAA;;;;AAAA;;;;;AACK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AACK;;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;;;;;AAAA;AAAA;AAAA;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AACA;;;AAKY;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AACA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAiB;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAjB;AACA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAiB;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAM;;AAAN;AAAA;AAAA;AAAA;AAAjB;AAEG;;AAAA;;AAAA;AAAA;AAAA;AAAP",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -14,374 +14,474 @@
       "op": "intcblock 32 0 2 1"
     },
     "7": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "9": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "9": {
+    "11": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "10": {
+    "12": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "11": {
+    "13": {
       "op": "bz main_bare_routing@6",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "14": {
+    "16": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "17": {
+    "19": {
       "op": "pushbytes 0x49e82748 // method \"verify(byte[32][])byte[]\"",
       "defined_out": [
         "Method(verify(byte[32][])byte[])",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(verify(byte[32][])byte[])"
       ]
     },
-    "23": {
+    "25": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "Method(verify(byte[32][])byte[])",
         "tmp%2#0"
       ]
     },
-    "24": {
+    "26": {
       "op": "match main_verify_route@3",
-      "stack_out": []
-    },
-    "28": {
-      "block": "main_after_if_else@10",
-      "stack_in": [],
-      "op": "intc_1 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "29": {
+    "30": {
+      "block": "main_after_if_else@10",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 0",
+      "defined_out": [
+        "test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__%0#0"
+      ]
+    },
+    "31": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "33": {
       "block": "main_after_inlined_test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__@11",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "30": {
+    "34": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "35": {
       "block": "main_verify_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "32": {
+    "37": {
       "op": "intc_1 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "33": {
+    "38": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "34": {
+    "39": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "35": {
+    "40": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "37": {
+    "42": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "38": {
+    "43": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "39": {
+    "44": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "40": {
+    "45": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[32][])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+uint8[32][])%0#0"
       ]
     },
-    "43": {
+    "48": {
       "callsub": "test_cases.regression_tests.jira_ak_752.Verifier.verify",
       "op": "callsub verify",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "46": {
+    "51": {
       "op": "dup",
       "defined_out": [
         "tmp%7#0",
         "tmp%7#0 (copy)"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%7#0 (copy)"
       ]
     },
-    "47": {
+    "52": {
       "op": "len",
       "defined_out": [
         "aggregate%length%0#0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "aggregate%length%0#0"
       ]
     },
-    "48": {
+    "53": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "aggregate%as_bytes%0#0"
       ]
     },
-    "49": {
+    "54": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%0#0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "aggregate%length_uint16%0#0"
       ]
     },
-    "52": {
+    "57": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%length_uint16%0#0",
         "tmp%7#0"
       ]
     },
-    "53": {
+    "58": {
       "op": "concat",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "54": {
+    "59": {
       "op": "pushbytes 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "0x151f7c75"
       ]
     },
-    "60": {
+    "65": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%8#0"
       ]
     },
-    "61": {
+    "66": {
       "op": "concat",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "62": {
+    "67": {
       "op": "log",
-      "stack_out": []
-    },
-    "63": {
-      "op": "intc_3 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "64": {
+    "68": {
+      "op": "intc_3 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__%0#0"
+      ]
+    },
+    "69": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "71": {
       "op": "b main_after_inlined_test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__@11"
     },
-    "67": {
+    "74": {
       "block": "main_bare_routing@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "69": {
+    "76": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0",
         "0"
       ]
     },
-    "70": {
+    "77": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%10#0"
       ]
     },
-    "71": {
+    "78": {
       "op": "match main___algopy_default_create@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "75": {
+    "82": {
       "block": "main_switch_case_next@9",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b main_after_if_else@10"
     },
-    "78": {
+    "85": {
       "block": "main___algopy_default_create@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "80": {
+    "87": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "0"
       ]
     },
-    "81": {
+    "88": {
       "op": "==",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "82": {
+    "89": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "83": {
-      "block": "main_after_inlined_test_cases.regression_tests.jira_ak_752.Verifier.__algopy_default_create@13",
-      "stack_in": [],
-      "op": "intc_3 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "84": {
+    "90": {
+      "block": "main_after_inlined_test_cases.regression_tests.jira_ak_752.Verifier.__algopy_default_create@13",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_3 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__%0#0"
+      ]
+    },
+    "91": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "93": {
       "op": "b main_after_inlined_test_cases.regression_tests.jira_ak_752.Verifier.__puya_arc4_router__@11"
     },
-    "87": {
+    "96": {
       "subroutine": "test_cases.regression_tests.jira_ak_752.Verifier.verify",
       "params": {
         "proof#0": "bytes"
@@ -390,7 +490,7 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "90": {
+    "99": {
       "block": "verify_block@0",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -401,7 +501,7 @@
         "proof#0 (copy)"
       ]
     },
-    "92": {
+    "101": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%0#0"
@@ -410,14 +510,14 @@
         "aggregate%total_length%0#0"
       ]
     },
-    "93": {
+    "102": {
       "op": "frame_dig -1",
       "stack_out": [
         "aggregate%total_length%0#0",
         "proof#0 (copy)"
       ]
     },
-    "95": {
+    "104": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
@@ -430,7 +530,7 @@
         "2"
       ]
     },
-    "96": {
+    "105": {
       "op": "uncover 2",
       "stack_out": [
         "proof#0 (copy)",
@@ -438,7 +538,7 @@
         "aggregate%total_length%0#0"
       ]
     },
-    "98": {
+    "107": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%0#0"
@@ -447,7 +547,7 @@
         "aggregate%array_trimmed%0#0"
       ]
     },
-    "99": {
+    "108": {
       "op": "pushint 8 // 8",
       "defined_out": [
         "8",
@@ -458,7 +558,7 @@
         "8"
       ]
     },
-    "101": {
+    "110": {
       "op": "intc_0 // 32",
       "defined_out": [
         "32",
@@ -471,7 +571,7 @@
         "32"
       ]
     },
-    "102": {
+    "111": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%0#0",
@@ -482,7 +582,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "103": {
+    "112": {
       "op": "intc_0 // 32",
       "stack_out": [
         "aggregate%array_trimmed%0#0",
@@ -490,7 +590,7 @@
         "32"
       ]
     },
-    "104": {
+    "113": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -500,14 +600,14 @@
         "x#0"
       ]
     },
-    "105": {
+    "114": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
         "proof#0 (copy)"
       ]
     },
-    "107": {
+    "116": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%1#0",
@@ -518,7 +618,7 @@
         "aggregate%total_length%1#0"
       ]
     },
-    "108": {
+    "117": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -526,7 +626,7 @@
         "proof#0 (copy)"
       ]
     },
-    "110": {
+    "119": {
       "op": "intc_2 // 2",
       "stack_out": [
         "x#0",
@@ -535,7 +635,7 @@
         "2"
       ]
     },
-    "111": {
+    "120": {
       "op": "uncover 2",
       "stack_out": [
         "x#0",
@@ -544,7 +644,7 @@
         "aggregate%total_length%1#0"
       ]
     },
-    "113": {
+    "122": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%1#0",
@@ -555,7 +655,7 @@
         "aggregate%array_trimmed%1#0"
       ]
     },
-    "114": {
+    "123": {
       "op": "pushint 6 // 6",
       "defined_out": [
         "6",
@@ -568,7 +668,7 @@
         "6"
       ]
     },
-    "116": {
+    "125": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -577,7 +677,7 @@
         "32"
       ]
     },
-    "117": {
+    "126": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%1#0",
@@ -590,7 +690,7 @@
         "aggregate%bytes_offset%1#0"
       ]
     },
-    "118": {
+    "127": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -599,7 +699,7 @@
         "32"
       ]
     },
-    "119": {
+    "128": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -611,7 +711,7 @@
         "array_item%1#0"
       ]
     },
-    "120": {
+    "129": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -619,7 +719,7 @@
         "proof#0 (copy)"
       ]
     },
-    "122": {
+    "131": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%2#0",
@@ -632,7 +732,7 @@
         "aggregate%total_length%2#0"
       ]
     },
-    "123": {
+    "132": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -641,7 +741,7 @@
         "proof#0 (copy)"
       ]
     },
-    "125": {
+    "134": {
       "op": "intc_2 // 2",
       "stack_out": [
         "x#0",
@@ -651,7 +751,7 @@
         "2"
       ]
     },
-    "126": {
+    "135": {
       "op": "uncover 2",
       "stack_out": [
         "x#0",
@@ -661,7 +761,7 @@
         "aggregate%total_length%2#0"
       ]
     },
-    "128": {
+    "137": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%2#0",
@@ -674,7 +774,7 @@
         "aggregate%array_trimmed%2#0"
       ]
     },
-    "129": {
+    "138": {
       "op": "pushint 7 // 7",
       "defined_out": [
         "7",
@@ -689,7 +789,7 @@
         "7"
       ]
     },
-    "131": {
+    "140": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -699,7 +799,7 @@
         "32"
       ]
     },
-    "132": {
+    "141": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%2#0",
@@ -714,7 +814,7 @@
         "aggregate%bytes_offset%2#0"
       ]
     },
-    "133": {
+    "142": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -724,7 +824,7 @@
         "32"
       ]
     },
-    "134": {
+    "143": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -738,7 +838,7 @@
         "array_item%2#0"
       ]
     },
-    "135": {
+    "144": {
       "op": "concat",
       "defined_out": [
         "x#0",
@@ -749,7 +849,7 @@
         "y#0"
       ]
     },
-    "136": {
+    "145": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -757,7 +857,7 @@
         "proof#0 (copy)"
       ]
     },
-    "138": {
+    "147": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%3#0",
@@ -770,7 +870,7 @@
         "aggregate%total_length%3#0"
       ]
     },
-    "139": {
+    "148": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -779,7 +879,7 @@
         "proof#0 (copy)"
       ]
     },
-    "141": {
+    "150": {
       "op": "intc_2 // 2",
       "stack_out": [
         "x#0",
@@ -789,7 +889,7 @@
         "2"
       ]
     },
-    "142": {
+    "151": {
       "op": "uncover 2",
       "stack_out": [
         "x#0",
@@ -799,7 +899,7 @@
         "aggregate%total_length%3#0"
       ]
     },
-    "144": {
+    "153": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%3#0",
@@ -812,7 +912,7 @@
         "aggregate%array_trimmed%3#0"
       ]
     },
-    "145": {
+    "154": {
       "op": "pushint 7 // 7",
       "stack_out": [
         "x#0",
@@ -821,7 +921,7 @@
         "7"
       ]
     },
-    "147": {
+    "156": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -831,7 +931,7 @@
         "32"
       ]
     },
-    "148": {
+    "157": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%3#0",
@@ -846,7 +946,7 @@
         "aggregate%bytes_offset%3#0"
       ]
     },
-    "149": {
+    "158": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -856,7 +956,7 @@
         "32"
       ]
     },
-    "150": {
+    "159": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -870,7 +970,7 @@
         "array_item%3#0"
       ]
     },
-    "151": {
+    "160": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -879,7 +979,7 @@
         "proof#0 (copy)"
       ]
     },
-    "153": {
+    "162": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%4#0",
@@ -894,7 +994,7 @@
         "aggregate%total_length%4#0"
       ]
     },
-    "154": {
+    "163": {
       "op": "frame_dig -1",
       "stack_out": [
         "x#0",
@@ -904,7 +1004,7 @@
         "proof#0 (copy)"
       ]
     },
-    "156": {
+    "165": {
       "op": "intc_2 // 2",
       "stack_out": [
         "x#0",
@@ -915,7 +1015,7 @@
         "2"
       ]
     },
-    "157": {
+    "166": {
       "op": "uncover 2",
       "stack_out": [
         "x#0",
@@ -926,7 +1026,7 @@
         "aggregate%total_length%4#0"
       ]
     },
-    "159": {
+    "168": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%4#0",
@@ -941,7 +1041,7 @@
         "aggregate%array_trimmed%4#0"
       ]
     },
-    "160": {
+    "169": {
       "op": "pushint 8 // 8",
       "stack_out": [
         "x#0",
@@ -951,7 +1051,7 @@
         "8"
       ]
     },
-    "162": {
+    "171": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -962,7 +1062,7 @@
         "32"
       ]
     },
-    "163": {
+    "172": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%4#0",
@@ -979,7 +1079,7 @@
         "aggregate%bytes_offset%4#0"
       ]
     },
-    "164": {
+    "173": {
       "op": "intc_0 // 32",
       "stack_out": [
         "x#0",
@@ -990,7 +1090,7 @@
         "32"
       ]
     },
-    "165": {
+    "174": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -1006,7 +1106,7 @@
         "array_item%4#0"
       ]
     },
-    "166": {
+    "175": {
       "op": "concat",
       "defined_out": [
         "x#0",
@@ -1019,7 +1119,7 @@
         "z#0"
       ]
     },
-    "167": {
+    "176": {
       "op": "uncover 2",
       "stack_out": [
         "y#0",
@@ -1027,7 +1127,7 @@
         "x#0"
       ]
     },
-    "169": {
+    "178": {
       "op": "uncover 2",
       "stack_out": [
         "z#0",
@@ -1035,7 +1135,7 @@
         "y#0"
       ]
     },
-    "171": {
+    "180": {
       "op": "concat",
       "defined_out": [
         "tmp%2#0",
@@ -1046,14 +1146,14 @@
         "tmp%2#0"
       ]
     },
-    "172": {
+    "181": {
       "op": "swap",
       "stack_out": [
         "tmp%2#0",
         "z#0"
       ]
     },
-    "173": {
+    "182": {
       "op": "concat",
       "defined_out": [
         "tmp%3#0"
@@ -1062,7 +1162,7 @@
         "tmp%3#0"
       ]
     },
-    "174": {
+    "183": {
       "retsub": true,
       "op": "retsub"
     }

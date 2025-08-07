@@ -314,18 +314,23 @@
     "52": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%5#0",
         "tmp%6#0",
-        "tmp%7#0",
-        "tmp%8#0"
+        "tmp%7#0"
       ],
       "stack_out": [
         "tmp%6#0",
         "tmp%7#0",
-        "tmp%8#0"
+        "aggregate%as_Encoded(bool8)%5#0"
       ]
     },
     "53": {
       "op": "swap",
+      "defined_out": [
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%8#0",
@@ -365,20 +370,26 @@
     "57": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%6#0",
         "tmp%6#0",
         "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "tmp%6#0",
         "tmp%8#0",
         "tmp%7#0",
-        "tmp%9#0"
+        "aggregate%as_Encoded(bool8)%6#0"
       ]
     },
     "58": {
       "op": "cover 2",
+      "defined_out": [
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%9#0",
@@ -422,7 +433,7 @@
     "63": {
       "op": "setbit",
       "defined_out": [
-        "tmp%10#0",
+        "aggregate%as_Encoded(bool8)%7#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -433,11 +444,18 @@
         "tmp%9#0",
         "tmp%8#0",
         "tmp%7#0",
-        "tmp%10#0"
+        "aggregate%as_Encoded(bool8)%7#0"
       ]
     },
     "64": {
       "op": "cover 3",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%10#0",
@@ -485,8 +503,8 @@
     "69": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%8#0",
         "tmp%10#0",
-        "tmp%11#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -498,11 +516,19 @@
         "tmp%9#0",
         "tmp%8#0",
         "tmp%7#0",
-        "tmp%11#0"
+        "aggregate%as_Encoded(bool8)%8#0"
       ]
     },
     "70": {
       "op": "cover 4",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%11#0",
@@ -554,9 +580,9 @@
     "75": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%9#0",
         "tmp%10#0",
         "tmp%11#0",
-        "tmp%12#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -569,11 +595,20 @@
         "tmp%9#0",
         "tmp%8#0",
         "tmp%7#0",
-        "tmp%12#0"
+        "aggregate%as_Encoded(bool8)%9#0"
       ]
     },
     "76": {
       "op": "cover 5",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%12#0",
@@ -629,10 +664,10 @@
     "81": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%10#0",
         "tmp%10#0",
         "tmp%11#0",
         "tmp%12#0",
-        "tmp%13#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -646,11 +681,21 @@
         "tmp%9#0",
         "tmp%8#0",
         "tmp%7#0",
-        "tmp%13#0"
+        "aggregate%as_Encoded(bool8)%10#0"
       ]
     },
     "82": {
       "op": "cover 6",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%13#0",
@@ -710,11 +755,11 @@
     "87": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%11#0",
         "tmp%10#0",
         "tmp%11#0",
         "tmp%12#0",
         "tmp%13#0",
-        "tmp%14#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -729,11 +774,22 @@
         "tmp%9#0",
         "tmp%8#0",
         "tmp%7#0",
-        "tmp%14#0"
+        "aggregate%as_Encoded(bool8)%11#0"
       ]
     },
     "88": {
       "op": "cover 7",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "tmp%14#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%14#0",
@@ -875,13 +931,13 @@
     "97": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%13#0",
         "tmp%10#0",
         "tmp%11#0",
         "tmp%12#0",
         "tmp%13#0",
         "tmp%14#0",
         "tmp%15#0",
-        "tmp%16#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -898,11 +954,24 @@
         "tmp%8#0",
         "tmp%7#0",
         "tmp%15#0",
-        "tmp%16#0"
+        "aggregate%as_Encoded(bool8)%13#0"
       ]
     },
     "98": {
       "op": "swap",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%14#0",
@@ -974,6 +1043,7 @@
     "102": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%14#0",
         "tmp%10#0",
         "tmp%11#0",
         "tmp%12#0",
@@ -981,7 +1051,6 @@
         "tmp%14#0",
         "tmp%15#0",
         "tmp%16#0",
-        "tmp%17#0",
         "tmp%6#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -999,11 +1068,25 @@
         "tmp%7#0",
         "tmp%16#0",
         "tmp%15#0",
-        "tmp%17#0"
+        "aggregate%as_Encoded(bool8)%14#0"
       ]
     },
     "103": {
       "op": "cover 2",
+      "defined_out": [
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "tmp%14#0",
+        "tmp%15#0",
+        "tmp%16#0",
+        "tmp%17#0",
+        "tmp%6#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "tmp%6#0",
         "tmp%14#0",
@@ -2673,18 +2756,23 @@
     "262": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%19#0",
         "tmp%24#0",
-        "tmp%25#0",
-        "tmp%26#0"
+        "tmp%25#0"
       ],
       "stack_out": [
         "tmp%24#0",
         "tmp%25#0",
-        "tmp%26#0"
+        "aggregate%as_Encoded(bool8)%19#0"
       ]
     },
     "263": {
       "op": "swap",
+      "defined_out": [
+        "tmp%24#0",
+        "tmp%25#0",
+        "tmp%26#0"
+      ],
       "stack_out": [
         "tmp%24#0",
         "tmp%26#0",
@@ -2909,6 +2997,9 @@
     "295": {
       "callsub": "test_cases.arc4_types.bool.get_arr",
       "op": "callsub get_arr",
+      "defined_out": [
+        "dynamic_boolean_array#0"
+      ],
       "stack_out": [
         "dynamic_boolean_array#0"
       ]
@@ -3301,6 +3392,9 @@
     "337": {
       "callsub": "_puya_lib.arc4.dynamic_array_concat_bits",
       "op": "callsub dynamic_array_concat_bits",
+      "defined_out": [
+        "dynamic_boolean_array#0"
+      ],
       "stack_out": [
         "dynamic_boolean_array#0"
       ]
@@ -3664,13 +3758,13 @@
     "394": {
       "op": "extract_uint16",
       "defined_out": [
-        "array_length#0"
+        "tmp%0#0"
       ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
         "write_offset#0",
-        "array_length#0"
+        "tmp%0#0"
       ]
     },
     "395": {
@@ -3802,7 +3896,7 @@
       "defined_out": [
         "array_length#0",
         "new_array_length#0",
-        "result#0"
+        "tmp%4#0"
       ],
       "stack_out": [
         "read_offset#0",
@@ -3811,11 +3905,16 @@
         "array_length#0",
         "array_length#0",
         "new_array_length#0",
-        "result#0"
+        "tmp%4#0"
       ]
     },
     "410": {
       "op": "dup",
+      "defined_out": [
+        "array_length#0",
+        "new_array_length#0",
+        "result#0 (copy)"
+      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -3823,12 +3922,18 @@
         "array_length#0",
         "array_length#0",
         "new_array_length#0",
-        "result#0",
+        "result#0 (copy)",
         "result#0 (copy)"
       ]
     },
     "411": {
       "op": "cover 3",
+      "defined_out": [
+        "array_length#0",
+        "new_array_length#0",
+        "result#0",
+        "result#0 (copy)"
+      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -3837,7 +3942,7 @@
         "result#0",
         "array_length#0",
         "new_array_length#0",
-        "result#0"
+        "result#0 (copy)"
       ]
     },
     "413": {
@@ -3935,7 +4040,27 @@
       "op": "/",
       "defined_out": [
         "array_length#0",
+        "new_array_length#0",
+        "result#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "read_offset#0",
+        "write_end#0",
+        "write_offset#0",
+        "array_length#0",
+        "result#0",
+        "result#0",
+        "new_array_length#0",
+        "tmp%6#0"
+      ]
+    },
+    "422": {
+      "op": "dup",
+      "defined_out": [
+        "array_length#0",
         "current_bytes#0",
+        "current_bytes#0 (copy)",
         "new_array_length#0",
         "result#0"
       ],
@@ -3947,21 +4072,8 @@
         "result#0",
         "result#0",
         "new_array_length#0",
-        "current_bytes#0"
-      ]
-    },
-    "422": {
-      "op": "dup",
-      "stack_out": [
-        "read_offset#0",
-        "write_end#0",
-        "write_offset#0",
-        "array_length#0",
-        "result#0",
-        "result#0",
-        "new_array_length#0",
         "current_bytes#0",
-        "current_bytes#0"
+        "current_bytes#0 (copy)"
       ]
     },
     "423": {
@@ -4053,7 +4165,28 @@
       "defined_out": [
         "array_length#0",
         "current_bytes#0",
+        "result#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "read_offset#0",
+        "write_end#0",
+        "write_offset#0",
+        "array_length#0",
+        "result#0",
+        "current_bytes#0",
+        "result#0",
+        "current_bytes#0",
+        "tmp%8#0"
+      ]
+    },
+    "432": {
+      "op": "dup",
+      "defined_out": [
+        "array_length#0",
+        "current_bytes#0",
         "required_bytes#0",
+        "required_bytes#0 (copy)",
         "result#0"
       ],
       "stack_out": [
@@ -4065,22 +4198,8 @@
         "current_bytes#0",
         "result#0",
         "current_bytes#0",
-        "required_bytes#0"
-      ]
-    },
-    "432": {
-      "op": "dup",
-      "stack_out": [
-        "read_offset#0",
-        "write_end#0",
-        "write_offset#0",
-        "array_length#0",
-        "result#0",
-        "current_bytes#0",
-        "result#0",
-        "current_bytes#0",
         "required_bytes#0",
-        "required_bytes#0"
+        "required_bytes#0 (copy)"
       ]
     },
     "433": {
@@ -4111,7 +4230,6 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#0",
-        "result#7",
         "tmp%9#0"
       ],
       "stack_out": [
@@ -4265,8 +4383,7 @@
       "defined_out": [
         "current_bytes#0",
         "required_bytes#0",
-        "result#0",
-        "result#7"
+        "result#0"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4277,7 +4394,7 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#7",
-        "result#7"
+        "result#0"
       ]
     },
     "449": {
@@ -4285,8 +4402,7 @@
       "defined_out": [
         "current_bytes#0",
         "required_bytes#0",
-        "result#0",
-        "result#7"
+        "result#0"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4313,7 +4429,7 @@
       ],
       "op": "frame_dig 7",
       "defined_out": [
-        "result#0"
+        "result#7"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4324,13 +4440,13 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#7",
-        "result#0"
+        "result#7"
       ]
     },
     "453": {
       "op": "frame_bury 4",
       "defined_out": [
-        "result#0"
+        "result#7"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4345,10 +4461,6 @@
     },
     "455": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "read_offset#0",
-        "result#0"
-      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -4358,14 +4470,13 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#7",
-        "read_offset#0"
+        "0"
       ]
     },
     "456": {
       "op": "frame_bury 0",
       "defined_out": [
-        "read_offset#0",
-        "result#0"
+        "result#7"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4382,8 +4493,7 @@
       "op": "frame_dig 3",
       "defined_out": [
         "array_length#0",
-        "read_offset#0",
-        "result#0"
+        "result#7"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4402,8 +4512,7 @@
       "defined_out": [
         "16",
         "array_length#0",
-        "read_offset#0",
-        "result#0"
+        "result#7"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4422,9 +4531,8 @@
       "op": "+",
       "defined_out": [
         "array_length#0",
-        "read_offset#0",
-        "result#0",
-        "write_offset#0"
+        "result#7",
+        "tmp%13#0"
       ],
       "stack_out": [
         "read_offset#0",
@@ -4435,11 +4543,17 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#7",
-        "write_offset#0"
+        "tmp%13#0"
       ]
     },
     "463": {
       "op": "dup",
+      "defined_out": [
+        "array_length#0",
+        "result#7",
+        "write_offset#0",
+        "write_offset#0 (copy)"
+      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -4450,15 +4564,14 @@
         "required_bytes#0",
         "result#7",
         "write_offset#0",
-        "write_offset#0"
+        "write_offset#0 (copy)"
       ]
     },
     "464": {
       "op": "frame_bury 2",
       "defined_out": [
         "array_length#0",
-        "read_offset#0",
-        "result#0",
+        "result#7",
         "write_offset#0"
       ],
       "stack_out": [
@@ -4478,8 +4591,7 @@
       "defined_out": [
         "array_length#0",
         "new_items_count#0 (copy)",
-        "read_offset#0",
-        "result#0",
+        "result#7",
         "write_offset#0"
       ],
       "stack_out": [
@@ -4499,9 +4611,8 @@
       "op": "+",
       "defined_out": [
         "array_length#0",
-        "read_offset#0",
-        "result#0",
-        "write_end#0",
+        "result#7",
+        "tmp%14#0",
         "write_offset#0"
       ],
       "stack_out": [
@@ -4513,16 +4624,14 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#7",
-        "write_end#0"
+        "tmp%14#0"
       ]
     },
     "469": {
       "op": "frame_bury 1",
       "defined_out": [
         "array_length#0",
-        "read_offset#0",
-        "result#0",
-        "write_end#0",
+        "result#7",
         "write_offset#0"
       ],
       "stack_out": [
@@ -4825,6 +4934,12 @@
     },
     "496": {
       "op": "setbit",
+      "defined_out": [
+        "read_offset#0",
+        "result#0",
+        "tmp%17#0",
+        "write_offset#0"
+      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -4836,7 +4951,7 @@
         "result#7",
         "read_offset#0",
         "write_offset#0",
-        "result#0"
+        "tmp%17#0"
       ]
     },
     "497": {
@@ -4883,6 +4998,12 @@
     },
     "500": {
       "op": "+",
+      "defined_out": [
+        "read_offset#0",
+        "result#0",
+        "tmp%18#0",
+        "write_offset#0"
+      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -4893,7 +5014,7 @@
         "required_bytes#0",
         "result#7",
         "read_offset#0",
-        "write_offset#0"
+        "tmp%18#0"
       ]
     },
     "501": {
@@ -4938,6 +5059,12 @@
     },
     "505": {
       "op": "+",
+      "defined_out": [
+        "read_offset#0",
+        "result#0",
+        "tmp%19#0",
+        "write_offset#0"
+      ],
       "stack_out": [
         "read_offset#0",
         "write_end#0",
@@ -4947,7 +5074,7 @@
         "current_bytes#0",
         "required_bytes#0",
         "result#7",
-        "read_offset#0"
+        "tmp%19#0"
       ]
     },
     "506": {

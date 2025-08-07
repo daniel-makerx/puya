@@ -1197,13 +1197,8 @@ debug: Inserted test_after_if_else@20.ops[28]: 'l-store-copy tmp%31#0 0'
 debug: Replaced test_after_if_else@20.ops[30]: 'v-load tmp%31#0' with 'l-load tmp%31#0'
 debug: Inserted test_after_if_else@20.ops[4]: 'l-store-copy a#0 0'
 debug: Replaced test_after_if_else@20.ops[33]: 'v-load a#0' with 'l-load a#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_test_route@3 -> main_after_inlined_test_cases.debug.contract.DebugContract.__puya_arc4_router__@11: tmp%0#0
-debug: shared x-stack for main_after_if_else@10 -> main_after_inlined_test_cases.debug.contract.DebugContract.__puya_arc4_router__@11: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.debug.contract.DebugContract.__algopy_default_create@13 -> main_after_inlined_test_cases.debug.contract.DebugContract.__puya_arc4_router__@11: tmp%0#0
-debug: Found 1 edge set/s for test_cases.debug.contract.itoa
-debug: Found 12 edge set/s for test_cases.debug.contract.DebugContract.test
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: test_cases.debug.contract.itoa f-stack entry: []
 debug: test_cases.debug.contract.itoa f-stack on first store: ['radix#0']
 debug: test_cases.debug.contract.DebugContract.test f-stack entry: ['bee#0', 'cea#0', 'a#30', 'b#10']

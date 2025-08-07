@@ -668,11 +668,7 @@ debug: Inserted main_after_inlined_test_cases.inlining.contract.one@6.ops[15]: '
 debug: Replaced main_after_inlined_test_cases.inlining.contract.one@6.ops[17]: 'v-load tmp%5#0' with 'l-load tmp%5#0'
 debug: Inserted main_after_inlined_test_cases.inlining.contract.one@6.ops[1]: 'l-store-copy b#0 0'
 debug: Replaced main_after_inlined_test_cases.inlining.contract.one@6.ops[9]: 'v-load b#0' with 'l-load b#0'
-debug: Found 11 edge set/s for test_cases.inlining.contract.MyContract.approval_program
-debug: Allocated 2 variable/s to x-stack: tmp%1#0, tmp%2#0
-debug: shared x-stack for main_after_inlined_test_cases.inlining.contract.zero@12 -> main_after_inlined_test_cases.inlining.contract.one@4: tmp%1#0
-debug: shared x-stack for main_after_inlined_test_cases.inlining.contract.zero@10 -> main_after_inlined_test_cases.inlining.contract.one@6: tmp%2#0
-debug: test_cases.inlining.contract.MyContract.approval_program f-stack entry: ['a#0']
+debug: test_cases.inlining.contract.MyContract.approval_program f-stack entry: ['a#0', 'tmp%1#0', 'tmp%2#0']
 debug: test_cases.inlining.contract.MyContract.approval_program f-stack on first store: []
 inlining/contract.py:7 debug: optimizing TEAL subroutine ops test_cases.inlining.contract.MyContract.approval_program() -> uint64:
 inlining/contract.py:7 debug: optimizing TEAL subroutine blocks test_cases.inlining.contract.MyContract.approval_program() -> uint64:
@@ -863,11 +859,8 @@ debug: Inserted main_after_inlined_test_cases.inlining.contract.NeverReturns.__a
 debug: Replaced main_after_inlined_test_cases.inlining.contract.NeverReturns.__algopy_default_create@13.ops[3]: 'v-load test_cases.inlining.contract.NeverReturns.__puya_arc4_router__%0#0' with 'l-load test_cases.inlining.contract.NeverReturns.__puya_arc4_router__%0#0'
 debug: Inserted main_after_if_else@10.ops[1]: 'l-store-copy test_cases.inlining.contract.NeverReturns.__puya_arc4_router__%0#0 0'
 debug: Replaced main_after_if_else@10.ops[3]: 'v-load test_cases.inlining.contract.NeverReturns.__puya_arc4_router__%0#0' with 'l-load test_cases.inlining.contract.NeverReturns.__puya_arc4_router__%0#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_err_route@3 -> main_after_inlined_test_cases.inlining.contract.NeverReturns.__puya_arc4_router__@11: tmp%0#0
-debug: shared x-stack for main_after_if_else@10 -> main_after_inlined_test_cases.inlining.contract.NeverReturns.__puya_arc4_router__@11: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.inlining.contract.NeverReturns.__algopy_default_create@13 -> main_after_inlined_test_cases.inlining.contract.NeverReturns.__puya_arc4_router__@11: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops algopy.arc4.ARC4Contract.approval_program() -> uint64:
 inlining/contract.py:35 debug: optimizing TEAL subroutine ops test_cases.inlining.contract.NeverReturns.err() -> void:
 debug: optimizing TEAL subroutine blocks algopy.arc4.ARC4Contract.approval_program() -> uint64:

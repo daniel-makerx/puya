@@ -4,6 +4,8 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    bytecblock 0x
+    bytec_0 // ""
 
 main_block@0:
 
@@ -32,8 +34,10 @@ main_after_if_else@11:
     // reinterpret_cast/contract.py:4
     // class Contract(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.reinterpret_cast.contract.Contract.__puya_arc4_router__@12:
+    dup
     return
 
 main_test_bytes_to_biguint_route@4:
@@ -49,6 +53,7 @@ main_test_bytes_to_biguint_route@4:
     assert // can only call when not creating
     callsub test_bytes_to_biguint
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.reinterpret_cast.contract.Contract.__puya_arc4_router__@12
 
 main_bytes_to_bool_route@3:
@@ -72,6 +77,7 @@ main_bytes_to_bool_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.reinterpret_cast.contract.Contract.__puya_arc4_router__@12
 
 main_bare_routing@7:
@@ -97,6 +103,7 @@ main_block@13:
 
 main_after_inlined_test_cases.reinterpret_cast.contract.Contract.__algopy_default_create@14:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.reinterpret_cast.contract.Contract.__puya_arc4_router__@12
 
 
@@ -106,7 +113,7 @@ bytes_to_biguint:
 bytes_to_biguint_block@0:
     // reinterpret_cast/contract.py:16
     // return BigUInt.from_bytes(Bytes())
-    pushbytes 0x
+    bytec_0 // 0x
     retsub
 
 
@@ -116,7 +123,7 @@ bytes_to_bool:
 bytes_to_bool_block@0:
     // reinterpret_cast/contract.py:7
     // return bool(Bytes())
-    pushbytes 0x
+    bytec_0 // 0x
     len
     intc_0 // 0
     !=
@@ -130,7 +137,7 @@ test_bytes_to_biguint_block@0:
     // reinterpret_cast/contract.py:11
     // assert bytes_to_biguint()
     callsub bytes_to_biguint
-    pushbytes 0x
+    bytec_0 // 0x
     b!=
     assert
     retsub

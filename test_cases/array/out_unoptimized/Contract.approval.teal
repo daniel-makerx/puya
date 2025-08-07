@@ -7,6 +7,7 @@ main:
     bytecblock 0x 0x0000000000000000 0x0000000000000004
     pushbytes 0x7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
     store 0
+    bytec_0 // ""
 
 main_block@0:
 
@@ -45,8 +46,10 @@ main_after_if_else@21:
     // array/uint64.py:13
     // class Contract(arc4.ARC4Contract):
     intc_2 // 0
+    bury 1
 
 main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22:
+    dup
     return
 
 main_test_unobserved_write_route@14:
@@ -62,6 +65,7 @@ main_test_unobserved_write_route@14:
     assert // can only call when not creating
     callsub test_unobserved_write
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_quicksort_route@13:
@@ -77,6 +81,7 @@ main_test_quicksort_route@13:
     assert // can only call when not creating
     callsub test_quicksort
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_iteration_route@12:
@@ -92,6 +97,7 @@ main_test_iteration_route@12:
     assert // can only call when not creating
     callsub test_iteration
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_allocations_route@11:
@@ -113,6 +119,7 @@ main_test_allocations_route@11:
     // @arc4.abimethod()
     callsub test_allocations
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_assignment_maximum_cursage_route@10:
@@ -128,6 +135,7 @@ main_test_array_assignment_maximum_cursage_route@10:
     assert // can only call when not creating
     callsub test_array_assignment_maximum_cursage
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_evaluation_order_route@9:
@@ -143,6 +151,7 @@ main_test_array_evaluation_order_route@9:
     assert // can only call when not creating
     callsub test_array_evaluation_order
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_copy_and_extend_route@8:
@@ -158,6 +167,7 @@ main_test_array_copy_and_extend_route@8:
     assert // can only call when not creating
     callsub test_array_copy_and_extend
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_too_long_route@7:
@@ -173,6 +183,7 @@ main_test_array_too_long_route@7:
     assert // can only call when not creating
     callsub test_array_too_long
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_overhead_route@6:
@@ -188,6 +199,7 @@ main_overhead_route@6:
     assert // can only call when not creating
     callsub overhead
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_multiple_append_route@5:
@@ -203,6 +215,7 @@ main_test_array_multiple_append_route@5:
     assert // can only call when not creating
     callsub test_array_multiple_append
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_extend_route@4:
@@ -218,6 +231,7 @@ main_test_array_extend_route@4:
     assert // can only call when not creating
     callsub test_array_extend
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_test_array_route@3:
@@ -233,6 +247,7 @@ main_test_array_route@3:
     assert // can only call when not creating
     callsub test_array
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 main_bare_routing@17:
@@ -258,6 +273,7 @@ main_block@23:
 
 main_after_inlined_test_cases.array.uint64.Contract.__algopy_default_create@24:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.array.uint64.Contract.__puya_arc4_router__@22
 
 

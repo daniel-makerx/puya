@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    pushbytes ""
 
 main_block@0:
 
@@ -43,8 +44,10 @@ main_after_if_else@22:
     // arc4_conversions/contract.py:230
     // class CheckApp(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23:
+    dup
     return
 
 main_check_static_bytes_route@15:
@@ -65,6 +68,7 @@ main_check_static_bytes_route@15:
     // @arc4.abimethod
     callsub check_static_bytes
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_static_array_dyn_struct_route@14:
@@ -87,6 +91,7 @@ main_check_static_array_dyn_struct_route@14:
     // @arc4.abimethod
     callsub check_static_array_dyn_struct
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_dyn_array_dyn_struct_route@13:
@@ -109,6 +114,7 @@ main_check_dyn_array_dyn_struct_route@13:
     // @arc4.abimethod
     callsub check_dyn_array_dyn_struct
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_static_array_struct_route@12:
@@ -131,6 +137,7 @@ main_check_static_array_struct_route@12:
     // @arc4.abimethod
     callsub check_static_array_struct
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_dyn_array_struct_route@11:
@@ -153,6 +160,7 @@ main_check_dyn_array_struct_route@11:
     // @arc4.abimethod
     callsub check_dyn_array_struct
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_static_array_uin64_3_route@10:
@@ -175,6 +183,7 @@ main_check_static_array_uin64_3_route@10:
     // @arc4.abimethod
     callsub check_static_array_uin64_3
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_dyn_array_uin64_route@9:
@@ -197,6 +206,7 @@ main_check_dyn_array_uin64_route@9:
     // @arc4.abimethod
     callsub check_dyn_array_uin64
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_bool_route@8:
@@ -219,6 +229,7 @@ main_check_bool_route@8:
     // @arc4.abimethod
     callsub check_bool
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_biguint_route@7:
@@ -241,6 +252,7 @@ main_check_biguint_route@7:
     // @arc4.abimethod
     callsub check_biguint
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_string_route@6:
@@ -263,6 +275,7 @@ main_check_string_route@6:
     // @arc4.abimethod
     callsub check_string
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_dynamic_bytes_route@5:
@@ -285,6 +298,7 @@ main_check_dynamic_bytes_route@5:
     // @arc4.abimethod
     callsub check_dynamic_bytes
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_check_uint64_route@4:
@@ -307,6 +321,7 @@ main_check_uint64_route@4:
     // @arc4.abimethod
     callsub check_uint64
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_delete_application_route@3:
@@ -322,6 +337,7 @@ main_delete_application_route@3:
     assert // can only call when not creating
     callsub delete_application
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 main_bare_routing@18:
@@ -347,6 +363,7 @@ main_block@24:
 
 main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__algopy_default_create@25:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.CheckApp.__puya_arc4_router__@23
 
 

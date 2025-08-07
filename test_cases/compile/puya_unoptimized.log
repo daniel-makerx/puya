@@ -1581,14 +1581,8 @@ debug: Inserted approval_program_after_inlined_test_cases.compile.apps.HelloBase
 debug: Replaced approval_program_after_inlined_test_cases.compile.apps.HelloBase.__algopy_default_create@11.ops[3]: 'v-load test_cases.compile.apps.HelloBase.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloBase.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@14.ops[1]: 'l-store-copy test_cases.compile.apps.HelloBase.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@14.ops[3]: 'v-load test_cases.compile.apps.HelloBase.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloBase.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.compile.apps.HelloBase.__algopy_entrypoint_with_init
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_delete_route@3 -> approval_program_after_inlined_test_cases.compile.apps.HelloBase.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for approval_program_greet_route@4 -> approval_program_after_inlined_test_cases.compile.apps.HelloBase.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for approval_program_update@8 -> approval_program_after_inlined_test_cases.compile.apps.HelloBase.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_test_cases.compile.apps.HelloBase.__algopy_default_create@11 -> approval_program_after_inlined_test_cases.compile.apps.HelloBase.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@14 -> approval_program_after_inlined_test_cases.compile.apps.HelloBase.__puya_arc4_router__@15: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloBase.__algopy_entrypoint_with_init() -> uint64:
 compile/apps.py:21 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloBase.__init__() -> void:
 compile/apps.py:24 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloBase.delete() -> void:
@@ -1890,12 +1884,8 @@ debug: Inserted get_big_bytes_length_block@0.ops[1]: 'l-store-copy tmp%0#0 0'
 debug: Replaced get_big_bytes_length_block@0.ops[3]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
 debug: Inserted get_big_bytes_length_block@0.ops[5]: 'l-store-copy tmp%1#0 0'
 debug: Replaced get_big_bytes_length_block@0.ops[7]: 'v-load tmp%1#0' with 'l-load tmp%1#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_get_big_bytes_length_route@3 -> main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for main_delete_route@4 -> main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for main_after_if_else@11 -> main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.compile.apps.LargeProgram.__algopy_default_create@14 -> main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops algopy.arc4.ARC4Contract.approval_program() -> uint64:
 compile/apps.py:47 debug: optimizing TEAL subroutine ops test_cases.compile.apps.get_big_bytes() -> bytes:
 compile/apps.py:38 debug: optimizing TEAL subroutine ops test_cases.compile.apps.LargeProgram.get_big_bytes_length() -> uint64:
@@ -2263,14 +2253,8 @@ debug: Inserted approval_program_update@9.ops[12]: 'l-store-copy test_cases.comp
 debug: Replaced approval_program_update@9.ops[14]: 'v-load test_cases.compile.apps.Hello.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.Hello.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@12.ops[1]: 'l-store-copy test_cases.compile.apps.Hello.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@12.ops[3]: 'v-load test_cases.compile.apps.Hello.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.Hello.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.compile.apps.Hello.__algopy_entrypoint_with_init
-debug: Found 8 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create_route@3 -> approval_program_after_inlined_test_cases.compile.apps.Hello.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_delete_route@4 -> approval_program_after_inlined_test_cases.compile.apps.Hello.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_greet_route@5 -> approval_program_after_inlined_test_cases.compile.apps.Hello.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_update@9 -> approval_program_after_inlined_test_cases.compile.apps.Hello.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@12 -> approval_program_after_inlined_test_cases.compile.apps.Hello.__puya_arc4_router__@13: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.compile.apps.Hello.__algopy_entrypoint_with_init() -> uint64:
 compile/apps.py:53 debug: optimizing TEAL subroutine ops test_cases.compile.apps.Hello.create(greeting: bytes) -> void:
 compile/apps.py:21 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloBase.__init__() -> void:
@@ -2643,14 +2627,8 @@ debug: Inserted approval_program_update@9.ops[12]: 'l-store-copy test_cases.comp
 debug: Replaced approval_program_update@9.ops[14]: 'v-load test_cases.compile.apps.HelloTmpl.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloTmpl.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@12.ops[1]: 'l-store-copy test_cases.compile.apps.HelloTmpl.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@12.ops[3]: 'v-load test_cases.compile.apps.HelloTmpl.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloTmpl.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.compile.apps.HelloTmpl.__algopy_entrypoint_with_init
-debug: Found 8 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create_route@3 -> approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_delete_route@4 -> approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_greet_route@5 -> approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_update@9 -> approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@12 -> approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloTmpl.__algopy_entrypoint_with_init() -> uint64:
 compile/apps.py:59 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloTmpl.__init__() -> void:
 compile/apps.py:62 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloTmpl.create() -> void:
@@ -3023,14 +3001,8 @@ debug: Inserted approval_program_update@9.ops[12]: 'l-store-copy test_cases.comp
 debug: Replaced approval_program_update@9.ops[14]: 'v-load test_cases.compile.apps.HelloPrfx.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloPrfx.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@12.ops[1]: 'l-store-copy test_cases.compile.apps.HelloPrfx.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@12.ops[3]: 'v-load test_cases.compile.apps.HelloPrfx.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloPrfx.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.compile.apps.HelloPrfx.__algopy_entrypoint_with_init
-debug: Found 8 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create_route@3 -> approval_program_after_inlined_test_cases.compile.apps.HelloPrfx.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_delete_route@4 -> approval_program_after_inlined_test_cases.compile.apps.HelloPrfx.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_greet_route@5 -> approval_program_after_inlined_test_cases.compile.apps.HelloPrfx.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_update@9 -> approval_program_after_inlined_test_cases.compile.apps.HelloPrfx.__puya_arc4_router__@13: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@12 -> approval_program_after_inlined_test_cases.compile.apps.HelloPrfx.__puya_arc4_router__@13: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloPrfx.__algopy_entrypoint_with_init() -> uint64:
 compile/apps.py:68 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloPrfx.__init__() -> void:
 compile/apps.py:71 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloPrfx.create() -> void:
@@ -3406,13 +3378,8 @@ debug: Inserted approval_program_greet_route@5.ops[32]: 'l-store-copy tmp%19#0 0
 debug: Replaced approval_program_greet_route@5.ops[45]: 'v-load tmp%19#0' with 'l-load tmp%19#0'
 debug: Inserted approval_program_after_if_else@9.ops[1]: 'l-store-copy test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@9.ops[3]: 'v-load test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__%0#0' with 'l-load test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.compile.apps.HelloOtherConstants.__algopy_entrypoint_with_init
-debug: Found 6 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create_route@3 -> approval_program_after_inlined_test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__@10: tmp%0#0
-debug: shared x-stack for approval_program_delete_route@4 -> approval_program_after_inlined_test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__@10: tmp%0#0
-debug: shared x-stack for approval_program_greet_route@5 -> approval_program_after_inlined_test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__@10: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@9 -> approval_program_after_inlined_test_cases.compile.apps.HelloOtherConstants.__puya_arc4_router__@10: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloOtherConstants.__algopy_entrypoint_with_init() -> uint64:
 compile/apps.py:77 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloOtherConstants.__init__() -> void:
 compile/apps.py:83 debug: optimizing TEAL subroutine ops test_cases.compile.apps.HelloOtherConstants.create() -> uint64:
@@ -7842,66 +7809,32 @@ debug: Inserted test_abi_call_create_params_next_txn@2.ops[35]: 'l-store-copy in
 debug: Replaced test_abi_call_create_params_next_txn@2.ops[39]: 'v-load inner_txn_params%2%%param_ApplicationID_idx_0#0' with 'l-load inner_txn_params%2%%param_ApplicationID_idx_0#0'
 debug: Inserted test_abi_call_create_params_next_txn@2.ops[7]: 'l-store-copy tmp%3#0 1'
 debug: Replaced test_abi_call_create_params_next_txn@2.ops[20]: 'v-load tmp%3#0' with 'l-load tmp%3#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_test_logicsig_route@3 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_compile_contract_route@4 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_compile_contract_tmpl_route@5 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_compile_contract_prfx_route@6 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_compile_contract_large_route@7 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_arc4_create_route@8 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_arc4_create_tmpl_route@9 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_arc4_create_prfx_route@10 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_arc4_create_large_route@11 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_arc4_create_modified_compiled_route@12 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_arc4_update_route@13 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_other_constants_route@14 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_test_abi_call_create_params_route@15 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_after_if_else@22 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.compile.factory.HelloFactory.__algopy_default_create@25 -> main_after_inlined_test_cases.compile.factory.HelloFactory.__puya_arc4_router__@23: tmp%0#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_compile_contract
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_compile_contract_next_txn@1 -> test_compile_contract_next_txn@2: hello_app#0
-debug: shared x-stack for test_compile_contract_next_txn@2 -> test_compile_contract_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_compile_contract_tmpl
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_compile_contract_tmpl_next_txn@1 -> test_compile_contract_tmpl_next_txn@2: hello_app#0
-debug: shared x-stack for test_compile_contract_tmpl_next_txn@2 -> test_compile_contract_tmpl_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_compile_contract_prfx
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_compile_contract_prfx_next_txn@1 -> test_compile_contract_prfx_next_txn@2: hello_app#0
-debug: shared x-stack for test_compile_contract_prfx_next_txn@2 -> test_compile_contract_prfx_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_compile_contract_large
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_compile_contract_large_next_txn@1 -> test_compile_contract_large_next_txn@2: hello_app#0
-debug: shared x-stack for test_compile_contract_large_next_txn@2 -> test_compile_contract_large_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_arc4_create
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_arc4_create_next_txn@1 -> test_arc4_create_next_txn@2: hello_app#0
-debug: shared x-stack for test_arc4_create_next_txn@2 -> test_arc4_create_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_arc4_create_tmpl
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_arc4_create_tmpl_next_txn@1 -> test_arc4_create_tmpl_next_txn@2: hello_app#0
-debug: shared x-stack for test_arc4_create_tmpl_next_txn@2 -> test_arc4_create_tmpl_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_arc4_create_prfx
-debug: Allocated 2 variable/s to x-stack: hello_app#0, result#0
-debug: shared x-stack for test_arc4_create_prfx_next_txn@1 -> test_arc4_create_prfx_next_txn@2: hello_app#0
-debug: shared x-stack for test_arc4_create_prfx_next_txn@2 -> test_arc4_create_prfx_next_txn@3: result#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_arc4_create_large
-debug: Allocated 1 variable/s to x-stack: app#0
-debug: shared x-stack for test_arc4_create_large_next_txn@1 -> test_arc4_create_large_next_txn@2: app#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_arc4_create_modified_compiled
-debug: Allocated 1 variable/s to x-stack: app#0
-debug: shared x-stack for test_arc4_create_modified_compiled_next_txn@1 -> test_arc4_create_modified_compiled_next_txn@2: app#0
-debug: Found 5 edge set/s for test_cases.compile.factory.HelloFactory.test_arc4_update
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_other_constants
-debug: Allocated 1 variable/s to x-stack: app#0
-debug: shared x-stack for test_other_constants_next_txn@1 -> test_other_constants_next_txn@2: app#0
-debug: Found 3 edge set/s for test_cases.compile.factory.HelloFactory.test_abi_call_create_params
-debug: Allocated 1 variable/s to x-stack: app#0
-debug: shared x-stack for test_abi_call_create_params_next_txn@1 -> test_abi_call_create_params_next_txn@2: app#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract_tmpl f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract_tmpl f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract_prfx f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract_prfx f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract_large f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_compile_contract_large f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_tmpl f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_tmpl f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_prfx f-stack entry: ['result#0', 'hello_app#0']
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_prfx f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_large f-stack entry: ['app#0']
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_large f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_modified_compiled f-stack entry: ['app#0']
+debug: test_cases.compile.factory.HelloFactory.test_arc4_create_modified_compiled f-stack on first store: []
 debug: test_cases.compile.factory.HelloFactory.test_arc4_update f-stack entry: ['app#0']
 debug: test_cases.compile.factory.HelloFactory.test_arc4_update f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_other_constants f-stack entry: ['app#0']
+debug: test_cases.compile.factory.HelloFactory.test_other_constants f-stack on first store: []
+debug: test_cases.compile.factory.HelloFactory.test_abi_call_create_params f-stack entry: ['app#0']
+debug: test_cases.compile.factory.HelloFactory.test_abi_call_create_params f-stack on first store: []
 debug: optimizing TEAL subroutine ops algopy.arc4.ARC4Contract.approval_program() -> uint64:
 compile/factory.py:26 debug: optimizing TEAL subroutine ops test_cases.compile.factory.HelloFactory.test_logicsig() -> bytes:
 compile/factory.py:30 debug: optimizing TEAL subroutine ops test_cases.compile.factory.HelloFactory.test_compile_contract() -> void:

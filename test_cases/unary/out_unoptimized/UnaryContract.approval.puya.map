@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;AAcQ;;;AACA;;;AACA;;;AAEO;AAAP;AAMR;;;AAGe;AAAJ;AAAA;AAAP;;AAGU;AACG;AAAA;AAAA;AAAA;;AAAA;AAAF;AAAA;AAAP;AADR;;AAAA;;;;;;;;;;;;;AAAiD;;;;;;;AAAb;;;;;;;;;AAAX;;;;AAOV;;AAAJ;AAAA;AAAP;;AAMW;;AAAJ;AAAA;AAAA;AAAP;AAGQ;;;AAAD;AAAyB;;;AAAzB;AAAP;AACQ;;;;AAAD;AAA2B;;;;AAA3B;AAAP;",
+  "mappings": ";;;;;;;;;;;;;;;;AAcQ;;;AACA;;;AACA;;;AAEO;AAAP;AAMR;;;AAGe;AAAJ;AAAA;AAAP;;AAGU;AACG;AAAA;;AAAA;AAAA;;AAAA;AAAF;AAAA;AAAP;AADR;;AAAA;;;;;;;;;;;;;AAAiD;AAAzC;;;;;;;;AAA4B;;;AAA5B;;;;;;;;AAAiB;AAAjB;;;;;AAOO;;AAAJ;AAAA;AAAP;;AAMW;;AAAJ;AAAA;AAAA;AAAP;AAGQ;;;AAAD;AAAyB;;;AAAzB;AAAP;AACQ;;;;AAAD;AAA2B;;;;AAA3B;AAAP;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -81,19 +81,14 @@
     },
     "34": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "loop_counter%0#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "loop_counter%0#0"
       ]
     },
     "35": {
       "op": "intc_0 // 1",
-      "defined_out": [
-        "i#0",
-        "loop_counter%0#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "loop_counter%0#0",
         "i#0"
@@ -116,40 +111,44 @@
       ]
     },
     "37": {
-      "op": "swap",
+      "op": "frame_dig 1",
       "defined_out": [
         "18446744073709551615",
         "i#0"
       ],
       "stack_out": [
         "loop_counter%0#0",
+        "i#0",
         "18446744073709551615",
         "i#0"
       ]
     },
-    "38": {
+    "39": {
       "op": "dup",
       "defined_out": [
         "18446744073709551615",
+        "i#0",
         "i#0 (copy)"
       ],
       "stack_out": [
         "loop_counter%0#0",
+        "i#0",
         "18446744073709551615",
         "i#0 (copy)",
         "i#0 (copy)"
       ]
     },
-    "39": {
+    "40": {
       "op": "cover 2",
       "stack_out": [
         "loop_counter%0#0",
+        "i#0",
         "i#0",
         "18446744073709551615",
         "i#0 (copy)"
       ]
     },
-    "41": {
+    "42": {
       "op": "-",
       "defined_out": [
         "i#0",
@@ -158,10 +157,11 @@
       "stack_out": [
         "loop_counter%0#0",
         "i#0",
+        "i#0",
         "tmp%1#0"
       ]
     },
-    "42": {
+    "43": {
       "op": "~",
       "defined_out": [
         "i#0",
@@ -170,30 +170,35 @@
       "stack_out": [
         "loop_counter%0#0",
         "i#0",
+        "i#0",
         "tmp%2#0"
       ]
     },
-    "43": {
+    "44": {
       "op": "==",
       "defined_out": [
+        "i#0",
         "tmp%3#0"
       ],
       "stack_out": [
         "loop_counter%0#0",
+        "i#0",
         "tmp%3#0"
       ]
     },
-    "44": {
+    "45": {
       "error": "~ uint",
       "op": "assert // ~ uint",
       "stack_out": [
-        "loop_counter%0#0"
+        "loop_counter%0#0",
+        "i#0"
       ]
     },
-    "45": {
+    "46": {
       "block": "uint_unary_for_footer@2",
       "stack_in": [
-        "loop_counter%0#0"
+        "loop_counter%0#0",
+        "i#0"
       ],
       "op": "frame_dig 0",
       "defined_out": [
@@ -201,135 +206,165 @@
       ],
       "stack_out": [
         "loop_counter%0#0",
+        "i#0",
         "loop_counter%0#0"
       ]
     },
-    "47": {
+    "48": {
       "op": "switch uint_unary_for_header_1@3 uint_unary_for_header_2@4 uint_unary_for_header_3@5",
       "stack_out": [
-        "loop_counter%0#0"
+        "loop_counter%0#0",
+        "i#0"
       ]
     },
-    "55": {
+    "56": {
       "block": "uint_unary_after_for@6",
       "stack_in": [
-        "loop_counter%0#0"
+        "loop_counter%0#0",
+        "i#0"
       ],
       "retsub": true,
       "op": "retsub"
     },
-    "56": {
+    "57": {
       "block": "uint_unary_for_header_3@5",
       "stack_in": [
-        "loop_counter%0#0"
+        "loop_counter%0#0",
+        "i#0"
       ],
       "op": "pushint 3 // 3",
       "defined_out": [
-        "loop_counter%0#0"
+        "3"
       ],
       "stack_out": [
         "loop_counter%0#0",
-        "loop_counter%0#0"
-      ]
-    },
-    "58": {
-      "op": "frame_bury 0",
-      "defined_out": [
-        "loop_counter%0#0"
-      ],
-      "stack_out": [
-        "loop_counter%0#0"
-      ]
-    },
-    "60": {
-      "op": "intc_2 // 18446744073709551615",
-      "defined_out": [
         "i#0",
-        "loop_counter%0#0"
-      ],
+        "3"
+      ]
+    },
+    "59": {
+      "op": "frame_bury 0",
+      "defined_out": [],
       "stack_out": [
         "loop_counter%0#0",
         "i#0"
       ]
     },
     "61": {
-      "op": "b uint_unary_for_body@1"
-    },
-    "64": {
-      "block": "uint_unary_for_header_2@4",
-      "stack_in": [
-        "loop_counter%0#0"
-      ],
-      "op": "intc_3 // 2",
+      "op": "intc_2 // 18446744073709551615",
       "defined_out": [
-        "loop_counter%0#0"
+        "18446744073709551615"
       ],
       "stack_out": [
         "loop_counter%0#0",
-        "loop_counter%0#0"
+        "i#0",
+        "18446744073709551615"
       ]
     },
-    "65": {
-      "op": "frame_bury 0",
-      "defined_out": [
-        "loop_counter%0#0"
-      ],
+    "62": {
+      "op": "frame_bury 1",
+      "defined_out": [],
       "stack_out": [
-        "loop_counter%0#0"
+        "loop_counter%0#0",
+        "i#0"
       ]
+    },
+    "64": {
+      "op": "b uint_unary_for_body@1"
     },
     "67": {
-      "op": "pushint 150 // 150",
-      "defined_out": [
-        "i#0",
-        "loop_counter%0#0"
+      "block": "uint_unary_for_header_2@4",
+      "stack_in": [
+        "loop_counter%0#0",
+        "i#0"
       ],
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "2"
+      ],
+      "stack_out": [
+        "loop_counter%0#0",
+        "i#0",
+        "2"
+      ]
+    },
+    "68": {
+      "op": "frame_bury 0",
+      "defined_out": [],
       "stack_out": [
         "loop_counter%0#0",
         "i#0"
       ]
     },
     "70": {
-      "op": "b uint_unary_for_body@1"
-    },
-    "73": {
-      "block": "uint_unary_for_header_1@3",
-      "stack_in": [
-        "loop_counter%0#0"
-      ],
-      "op": "intc_0 // 1",
+      "op": "pushint 150 // 150",
       "defined_out": [
-        "loop_counter%0#0"
+        "150"
       ],
       "stack_out": [
         "loop_counter%0#0",
-        "loop_counter%0#0"
-      ]
-    },
-    "74": {
-      "op": "frame_bury 0",
-      "defined_out": [
-        "loop_counter%0#0"
-      ],
-      "stack_out": [
-        "loop_counter%0#0"
-      ]
-    },
-    "76": {
-      "op": "intc_3 // 2",
-      "defined_out": [
         "i#0",
-        "loop_counter%0#0"
-      ],
+        "150"
+      ]
+    },
+    "73": {
+      "op": "frame_bury 1",
+      "defined_out": [],
       "stack_out": [
         "loop_counter%0#0",
         "i#0"
       ]
     },
-    "77": {
+    "75": {
       "op": "b uint_unary_for_body@1"
     },
-    "80": {
+    "78": {
+      "block": "uint_unary_for_header_1@3",
+      "stack_in": [
+        "loop_counter%0#0",
+        "i#0"
+      ],
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "loop_counter%0#0",
+        "i#0",
+        "1"
+      ]
+    },
+    "79": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "loop_counter%0#0",
+        "i#0"
+      ]
+    },
+    "81": {
+      "op": "intc_3 // 2",
+      "defined_out": [
+        "2"
+      ],
+      "stack_out": [
+        "loop_counter%0#0",
+        "i#0",
+        "2"
+      ]
+    },
+    "82": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "loop_counter%0#0",
+        "i#0"
+      ]
+    },
+    "84": {
+      "op": "b uint_unary_for_body@1"
+    },
+    "87": {
       "subroutine": "test_cases.unary.contract.biguint_unary",
       "params": {},
       "block": "biguint_unary_block@0",
@@ -342,14 +377,14 @@
         "0x"
       ]
     },
-    "82": {
+    "89": {
       "op": "dup",
       "stack_out": [
         "0x",
         "0x"
       ]
     },
-    "83": {
+    "90": {
       "op": "b==",
       "defined_out": [
         "tmp%0#0"
@@ -358,16 +393,16 @@
         "tmp%0#0"
       ]
     },
-    "84": {
+    "91": {
       "error": "not biguint",
       "op": "assert // not biguint",
       "stack_out": []
     },
-    "85": {
+    "92": {
       "retsub": true,
       "op": "retsub"
     },
-    "86": {
+    "93": {
       "subroutine": "test_cases.unary.contract.bytes_unary",
       "params": {},
       "block": "bytes_unary_block@0",
@@ -380,7 +415,7 @@
         "0x"
       ]
     },
-    "88": {
+    "95": {
       "op": "len",
       "defined_out": [
         "tmp%0#0"
@@ -389,7 +424,7 @@
         "tmp%0#0"
       ]
     },
-    "89": {
+    "96": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -400,7 +435,7 @@
         "0"
       ]
     },
-    "90": {
+    "97": {
       "op": "==",
       "defined_out": [
         "tmp%1#0"
@@ -409,12 +444,12 @@
         "tmp%1#0"
       ]
     },
-    "91": {
+    "98": {
       "error": "not bytes",
       "op": "assert // not bytes",
       "stack_out": []
     },
-    "92": {
+    "99": {
       "op": "pushbytes 0xff",
       "defined_out": [
         "0xff"
@@ -423,7 +458,7 @@
         "0xff"
       ]
     },
-    "95": {
+    "102": {
       "op": "b~",
       "defined_out": [
         "tmp%2#0"
@@ -432,7 +467,7 @@
         "tmp%2#0"
       ]
     },
-    "96": {
+    "103": {
       "op": "pushbytes 0x00",
       "defined_out": [
         "0x00",
@@ -443,7 +478,7 @@
         "0x00"
       ]
     },
-    "99": {
+    "106": {
       "op": "==",
       "defined_out": [
         "tmp%3#0"
@@ -452,12 +487,12 @@
         "tmp%3#0"
       ]
     },
-    "100": {
+    "107": {
       "error": "~ bytes",
       "op": "assert // ~ bytes",
       "stack_out": []
     },
-    "101": {
+    "108": {
       "op": "pushbytes 0x0000",
       "defined_out": [
         "0x0000"
@@ -466,7 +501,7 @@
         "0x0000"
       ]
     },
-    "105": {
+    "112": {
       "op": "b~",
       "defined_out": [
         "tmp%4#0"
@@ -475,7 +510,7 @@
         "tmp%4#0"
       ]
     },
-    "106": {
+    "113": {
       "op": "pushbytes 0xffff",
       "defined_out": [
         "0xffff",
@@ -486,7 +521,7 @@
         "0xffff"
       ]
     },
-    "110": {
+    "117": {
       "op": "==",
       "defined_out": [
         "tmp%5#0"
@@ -495,12 +530,12 @@
         "tmp%5#0"
       ]
     },
-    "111": {
+    "118": {
       "error": "~ bytes",
       "op": "assert // ~ bytes",
       "stack_out": []
     },
-    "112": {
+    "119": {
       "retsub": true,
       "op": "retsub"
     }

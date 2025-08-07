@@ -289,6 +289,7 @@ add_many_tups:
     // @arc4.abimethod()
     // def add_many_tups(self, tups: NativeArray[NamedTup]) -> None:
     proto 1 0
+    intc_0 // 0
 
 add_many_tups_block@0:
     // mutable_native_types/case3_with_mutable_struct.py:72
@@ -303,8 +304,8 @@ add_many_tups_block@0:
 add_many_tups_for_header@1:
     // mutable_native_types/case3_with_mutable_struct.py:72
     // for i in urange(tups.length):
+    frame_dig 2
     frame_dig 1
-    frame_dig 0
     <
     bz add_many_tups_after_for@4
 
@@ -317,21 +318,21 @@ add_many_tups_for_body@2:
     pushint 2 // 2
     uncover 2
     substring3
-    frame_dig 1
+    frame_dig 2
     intc_3 // 16
     *
     intc_3 // 16
     extract3 // on error: index access is out of bounds
     callsub add_tup
-    pop
+    frame_bury 0
 
 add_many_tups_for_footer@3:
     // mutable_native_types/case3_with_mutable_struct.py:72
     // for i in urange(tups.length):
-    frame_dig 1
+    frame_dig 2
     intc_1 // 1
     +
-    frame_bury 1
+    frame_bury 2
     b add_many_tups_for_header@1
 
 add_many_tups_after_for@4:
@@ -344,6 +345,7 @@ add_fixed_tups:
     // @arc4.abimethod()
     // def add_fixed_tups(self, tups: FixedArray[NamedTup, typing.Literal[3]]) -> None:
     proto 1 0
+    intc_0 // 0
 
 add_fixed_tups_block@0:
     // mutable_native_types/case3_with_mutable_struct.py:77
@@ -355,7 +357,7 @@ add_fixed_tups_block@0:
 add_fixed_tups_for_header@1:
     // mutable_native_types/case3_with_mutable_struct.py:77
     // for i in urange(tups.length):
-    frame_dig 0
+    frame_dig 1
     pushint 3 // 3
     <
     bz add_fixed_tups_after_for@4
@@ -363,7 +365,7 @@ add_fixed_tups_for_header@1:
 add_fixed_tups_for_body@2:
     // mutable_native_types/case3_with_mutable_struct.py:78
     // self.add_tup(tups[i].copy())
-    frame_dig 0
+    frame_dig 1
     intc_3 // 16
     *
     frame_dig -1
@@ -371,15 +373,15 @@ add_fixed_tups_for_body@2:
     intc_3 // 16
     extract3 // on error: index access is out of bounds
     callsub add_tup
-    pop
+    frame_bury 0
 
 add_fixed_tups_for_footer@3:
     // mutable_native_types/case3_with_mutable_struct.py:77
     // for i in urange(tups.length):
-    frame_dig 0
+    frame_dig 1
     intc_1 // 1
     +
-    frame_bury 0
+    frame_bury 1
     b add_fixed_tups_for_header@1
 
 add_fixed_tups_after_for@4:
@@ -770,6 +772,9 @@ _check_owner_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    intc_0 // 0
+    bytec_2 // ""
 
 approval_program_block@0:
 
@@ -807,8 +812,11 @@ approval_program_after_if_else@22:
     // mutable_native_types/case3_with_mutable_struct.py:34
     // class Case3WithStruct(arc4.ARC4Contract):
     intc_0 // 0
+    frame_bury 1
 
 approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23:
+    frame_dig 1
+    frame_bury 0
     retsub
 
 approval_program_get_all_tups_route@13:
@@ -828,6 +836,7 @@ approval_program_get_all_tups_route@13:
     concat
     log
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_get_3_tups_route@12:
@@ -853,6 +862,7 @@ approval_program_get_3_tups_route@12:
     concat
     log
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_set_b_route@11:
@@ -874,6 +884,7 @@ approval_program_set_b_route@11:
     // @arc4.abimethod()
     callsub set_b
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_set_a_route@10:
@@ -895,6 +906,7 @@ approval_program_set_a_route@10:
     // @arc4.abimethod()
     callsub set_a
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_add_fixed_tups_route@9:
@@ -915,6 +927,7 @@ approval_program_add_fixed_tups_route@9:
     // @arc4.abimethod()
     callsub add_fixed_tups
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_add_many_tups_route@8:
@@ -935,6 +948,7 @@ approval_program_add_many_tups_route@8:
     // @arc4.abimethod()
     callsub add_many_tups
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_sum_route@7:
@@ -955,6 +969,7 @@ approval_program_sum_route@7:
     concat
     log
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_get_tup_route@6:
@@ -980,6 +995,7 @@ approval_program_get_tup_route@6:
     concat
     log
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_add_tup_route@5:
@@ -999,8 +1015,9 @@ approval_program_add_tup_route@5:
     // mutable_native_types/case3_with_mutable_struct.py:49
     // @arc4.abimethod()
     callsub add_tup
-    pop
+    frame_bury 0
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_num_tups_route@4:
@@ -1021,6 +1038,7 @@ approval_program_num_tups_route@4:
     concat
     log
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_create_box_route@3:
@@ -1036,6 +1054,7 @@ approval_program_create_box_route@3:
     assert // can only call when not creating
     callsub create_box
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23
 
 approval_program_bare_routing@16:
@@ -1061,4 +1080,5 @@ approval_program_block@18:
 
 approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__algopy_default_create@19:
     intc_1 // 1
+    frame_bury 1
     b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23

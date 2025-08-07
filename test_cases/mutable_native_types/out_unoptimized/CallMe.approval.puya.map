@@ -3,7 +3,7 @@
   "sources": [
     "../abi_call.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAoDA;;;AAEQ;AAAA;;AAAA;;AAIO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAEQ;AAAA;;AAAA;;AAIO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAEQ;AAAA;;AAAA;;AAIO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAEQ;;AAAA;;AAAA;;AAIO;AAAA;;AAAA;AAAA;AAAP;AAER;;;AAEQ;;AAAA;;AAAA;;AAIO;AAAA;;AAAA;AAAA;AAAP;AAII;AAAA;AAAA;AAAA;AAAJ;AACI;AAAA;AAAA;AAAA;AAAJ;AACI;AAAA;AAAA;AAAA;AAAJ;AACI;AAAA;;AAAA;AAAA;AAAJ;AACI;AAAA;;AAAA;AAAA;AAAJ;;AA1DR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;AAoDK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA5CL;;;AA4CK;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AApCL;;;AAoCK;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA5BL;;;AA4BK;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AApBL;;;AAoBK;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAZL;;;AAYK;;;AAAA;;;;AAJA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AARL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAoDA;;;AAEQ;AAAA;;AAAA;;AAIO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAEQ;AAAA;;AAAA;;AAIO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAEQ;AAAA;;AAAA;;AAIO;AAAA;AAAA;AAAA;AAAP;AAER;;;AAEQ;;AAAA;;AAAA;;AAIO;AAAA;;AAAA;AAAA;AAAP;AAER;;;AAEQ;;AAAA;;AAAA;;AAIO;AAAA;;AAAA;AAAA;AAAP;AAII;AAAA;AAAA;AAAA;AAAJ;AACI;AAAA;AAAA;AAAA;AAAJ;AACI;AAAA;AAAA;AAAA;AAAJ;AACI;AAAA;;AAAA;AAAA;AAAJ;AACI;AAAA;;AAAA;AAAA;AAAJ;;;;;;;AA1DR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;;;;;AAoDK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA5CL;;;AA4CK;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AApCL;;;AAoCK;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA5BL;;;AA4BK;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AApBL;;;AAoBK;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAZL;;;AAYK;;;AAAA;;;;;;AAJA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AARL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -703,63 +703,85 @@
     "186": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "189": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "191": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "188": {
+    "193": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "189": {
+    "194": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "190": {
+    "195": {
       "op": "bz approval_program_bare_routing@17",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "193": {
+    "198": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "196": {
+    "201": {
       "op": "pushbytes 0x24378d3c // method \"delete()void\"",
       "defined_out": [
         "Method(delete()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)"
       ]
     },
-    "202": {
+    "207": {
       "op": "pushbytes 0x11b19b95 // method \"fixed_struct_arg((uint64,uint64))void\"",
       "defined_out": [
         "Method(delete()void)",
@@ -767,12 +789,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)"
       ]
     },
-    "208": {
+    "213": {
       "op": "pushbytes 0xd28b964a // method \"fixed_struct_ret()(uint64,uint64)\"",
       "defined_out": [
         "Method(delete()void)",
@@ -781,13 +804,14 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
         "Method(fixed_struct_ret()(uint64,uint64))"
       ]
     },
-    "214": {
+    "219": {
       "op": "pushbytes 0xea18655f // method \"nested_struct_arg(((uint64,uint64),uint64))void\"",
       "defined_out": [
         "Method(delete()void)",
@@ -797,6 +821,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -804,7 +829,7 @@
         "Method(nested_struct_arg(((uint64,uint64),uint64))void)"
       ]
     },
-    "220": {
+    "225": {
       "op": "pushbytes 0xbb3bfdb7 // method \"nested_struct_ret()((uint64,uint64),uint64)\"",
       "defined_out": [
         "Method(delete()void)",
@@ -815,6 +840,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -823,7 +849,7 @@
         "Method(nested_struct_ret()((uint64,uint64),uint64))"
       ]
     },
-    "226": {
+    "231": {
       "op": "pushbytes 0x46ec14a0 // method \"dynamic_struct_arg((uint64,uint64,byte[],string,(uint64,uint64)[]))void\"",
       "defined_out": [
         "Method(delete()void)",
@@ -835,6 +861,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -844,7 +871,7 @@
         "Method(dynamic_struct_arg((uint64,uint64,byte[],string,(uint64,uint64)[]))void)"
       ]
     },
-    "232": {
+    "237": {
       "op": "pushbytes 0x9b4d0926 // method \"dynamic_struct_ret()(uint64,uint64,byte[],string,(uint64,uint64)[])\"",
       "defined_out": [
         "Method(delete()void)",
@@ -857,6 +884,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -867,7 +895,7 @@
         "Method(dynamic_struct_ret()(uint64,uint64,byte[],string,(uint64,uint64)[]))"
       ]
     },
-    "238": {
+    "243": {
       "op": "pushbytes 0x4f0deb50 // method \"fixed_arr_arg((uint64,uint64)[3])void\"",
       "defined_out": [
         "Method(delete()void)",
@@ -881,6 +909,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -892,7 +921,7 @@
         "Method(fixed_arr_arg((uint64,uint64)[3])void)"
       ]
     },
-    "244": {
+    "249": {
       "op": "pushbytes 0x59664ab6 // method \"fixed_arr_ret()(uint64,uint64)[3]\"",
       "defined_out": [
         "Method(delete()void)",
@@ -907,6 +936,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -919,7 +949,7 @@
         "Method(fixed_arr_ret()(uint64,uint64)[3])"
       ]
     },
-    "250": {
+    "255": {
       "op": "pushbytes 0x125d1376 // method \"native_arr_arg((uint64,uint64)[])void\"",
       "defined_out": [
         "Method(delete()void)",
@@ -935,6 +965,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -948,7 +979,7 @@
         "Method(native_arr_arg((uint64,uint64)[])void)"
       ]
     },
-    "256": {
+    "261": {
       "op": "pushbytes 0x818e4a62 // method \"native_arr_ret()(uint64,uint64)[]\"",
       "defined_out": [
         "Method(delete()void)",
@@ -965,6 +996,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -979,7 +1011,7 @@
         "Method(native_arr_ret()(uint64,uint64)[])"
       ]
     },
-    "262": {
+    "267": {
       "op": "pushbytes 0x9bbe1032 // method \"log_it()void\"",
       "defined_out": [
         "Method(delete()void)",
@@ -997,6 +1029,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
@@ -1012,9 +1045,10 @@
         "Method(log_it()void)"
       ]
     },
-    "268": {
+    "273": {
       "op": "uncover 12",
       "stack_out": [
+        "tmp%0#0",
         "Method(delete()void)",
         "Method(fixed_struct_arg((uint64,uint64))void)",
         "Method(fixed_struct_ret()(uint64,uint64))",
@@ -1030,1385 +1064,1718 @@
         "tmp%2#0"
       ]
     },
-    "270": {
+    "275": {
       "op": "match approval_program_delete_route@3 approval_program_fixed_struct_arg_route@4 approval_program_fixed_struct_ret_route@5 approval_program_nested_struct_arg_route@6 approval_program_nested_struct_ret_route@7 approval_program_dynamic_struct_arg_route@8 approval_program_dynamic_struct_ret_route@9 approval_program_fixed_arr_arg_route@10 approval_program_fixed_arr_ret_route@11 approval_program_native_arr_arg_route@12 approval_program_native_arr_ret_route@13 approval_program_log_it_route@14",
-      "stack_out": []
-    },
-    "296": {
-      "block": "approval_program_after_if_else@23",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "297": {
+    "301": {
+      "block": "approval_program_after_if_else@23",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "302": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "304": {
       "block": "approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "298": {
+    "306": {
+      "op": "swap"
+    },
+    "307": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "308": {
       "block": "approval_program_log_it_route@14",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%57#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%57#0"
       ]
     },
-    "300": {
+    "310": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%57#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%57#0",
         "NoOp"
       ]
     },
-    "301": {
+    "311": {
       "op": "==",
       "defined_out": [
         "tmp%58#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%58#0"
       ]
     },
-    "302": {
+    "312": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "303": {
+    "313": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%59#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%59#0"
       ]
     },
-    "305": {
+    "315": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%59#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%59#0",
         "0"
       ]
     },
-    "306": {
+    "316": {
       "op": "!=",
       "defined_out": [
         "tmp%60#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%60#0"
       ]
     },
-    "307": {
+    "317": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "308": {
-      "callsub": "test_cases.mutable_native_types.abi_call.CallMe.log_it",
-      "op": "callsub log_it"
-    },
-    "311": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "312": {
+    "318": {
+      "callsub": "test_cases.mutable_native_types.abi_call.CallMe.log_it",
+      "op": "callsub log_it"
+    },
+    "321": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "322": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "324": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "315": {
+    "327": {
       "block": "approval_program_native_arr_ret_route@13",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%51#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%51#0"
       ]
     },
-    "317": {
+    "329": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%51#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%51#0",
         "NoOp"
       ]
     },
-    "318": {
+    "330": {
       "op": "==",
       "defined_out": [
         "tmp%52#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%52#0"
       ]
     },
-    "319": {
+    "331": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "320": {
+    "332": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%53#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%53#0"
       ]
     },
-    "322": {
+    "334": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%53#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%53#0",
         "0"
       ]
     },
-    "323": {
+    "335": {
       "op": "!=",
       "defined_out": [
         "tmp%54#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%54#0"
       ]
     },
-    "324": {
+    "336": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "325": {
+    "337": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.native_arr_ret",
       "op": "callsub native_arr_ret",
       "defined_out": [
         "tmp%55#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%55#0"
       ]
     },
-    "328": {
+    "340": {
       "op": "bytec_0 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%55#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%55#0",
         "0x151f7c75"
       ]
     },
-    "329": {
+    "341": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%55#0"
       ]
     },
-    "330": {
+    "342": {
       "op": "concat",
       "defined_out": [
         "tmp%56#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%56#0"
       ]
     },
-    "331": {
+    "343": {
       "op": "log",
-      "stack_out": []
-    },
-    "332": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "333": {
+    "344": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "345": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "347": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "336": {
+    "350": {
       "block": "approval_program_native_arr_arg_route@12",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%47#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%47#0"
       ]
     },
-    "338": {
+    "352": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%47#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%47#0",
         "NoOp"
       ]
     },
-    "339": {
+    "353": {
       "op": "==",
       "defined_out": [
         "tmp%48#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%48#0"
       ]
     },
-    "340": {
+    "354": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "341": {
+    "355": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%49#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%49#0"
       ]
     },
-    "343": {
+    "357": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%49#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%49#0",
         "0"
       ]
     },
-    "344": {
+    "358": {
       "op": "!=",
       "defined_out": [
         "tmp%50#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%50#0"
       ]
     },
-    "345": {
+    "359": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "346": {
+    "360": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+(uint64,uint64)[])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+(uint64,uint64)[])%0#0"
       ]
     },
-    "349": {
+    "363": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.native_arr_arg",
       "op": "callsub native_arr_arg",
-      "stack_out": []
-    },
-    "352": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "353": {
+    "366": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "367": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "369": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "356": {
+    "372": {
       "block": "approval_program_fixed_arr_ret_route@11",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%41#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%41#0"
       ]
     },
-    "358": {
+    "374": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%41#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%41#0",
         "NoOp"
       ]
     },
-    "359": {
+    "375": {
       "op": "==",
       "defined_out": [
         "tmp%42#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%42#0"
       ]
     },
-    "360": {
+    "376": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "361": {
+    "377": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%43#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%43#0"
       ]
     },
-    "363": {
+    "379": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%43#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%43#0",
         "0"
       ]
     },
-    "364": {
+    "380": {
       "op": "!=",
       "defined_out": [
         "tmp%44#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%44#0"
       ]
     },
-    "365": {
+    "381": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "366": {
+    "382": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.fixed_arr_ret",
       "op": "callsub fixed_arr_ret",
       "defined_out": [
         "tmp%45#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%45#0"
       ]
     },
-    "369": {
+    "385": {
       "op": "bytec_0 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%45#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%45#0",
         "0x151f7c75"
       ]
     },
-    "370": {
+    "386": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%45#0"
       ]
     },
-    "371": {
+    "387": {
       "op": "concat",
       "defined_out": [
         "tmp%46#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%46#0"
       ]
     },
-    "372": {
+    "388": {
       "op": "log",
-      "stack_out": []
-    },
-    "373": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "374": {
+    "389": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "390": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "392": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "377": {
+    "395": {
       "block": "approval_program_fixed_arr_arg_route@10",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%37#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%37#0"
       ]
     },
-    "379": {
+    "397": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%37#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%37#0",
         "NoOp"
       ]
     },
-    "380": {
+    "398": {
       "op": "==",
       "defined_out": [
         "tmp%38#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%38#0"
       ]
     },
-    "381": {
+    "399": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "382": {
+    "400": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%39#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%39#0"
       ]
     },
-    "384": {
+    "402": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%39#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%39#0",
         "0"
       ]
     },
-    "385": {
+    "403": {
       "op": "!=",
       "defined_out": [
         "tmp%40#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%40#0"
       ]
     },
-    "386": {
+    "404": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "387": {
+    "405": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded((uint64,uint64)[3])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded((uint64,uint64)[3])%0#0"
       ]
     },
-    "390": {
+    "408": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.fixed_arr_arg",
       "op": "callsub fixed_arr_arg",
-      "stack_out": []
-    },
-    "393": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "394": {
+    "411": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "412": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "414": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "397": {
+    "417": {
       "block": "approval_program_dynamic_struct_ret_route@9",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0"
       ]
     },
-    "399": {
+    "419": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0",
         "NoOp"
       ]
     },
-    "400": {
+    "420": {
       "op": "==",
       "defined_out": [
         "tmp%32#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%32#0"
       ]
     },
-    "401": {
+    "421": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "402": {
+    "422": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%33#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%33#0"
       ]
     },
-    "404": {
+    "424": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%33#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%33#0",
         "0"
       ]
     },
-    "405": {
+    "425": {
       "op": "!=",
       "defined_out": [
         "tmp%34#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%34#0"
       ]
     },
-    "406": {
+    "426": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "407": {
+    "427": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.dynamic_struct_ret",
       "op": "callsub dynamic_struct_ret",
       "defined_out": [
         "tmp%35#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%35#0"
       ]
     },
-    "410": {
+    "430": {
       "op": "bytec_0 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%35#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%35#0",
         "0x151f7c75"
       ]
     },
-    "411": {
+    "431": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%35#0"
       ]
     },
-    "412": {
+    "432": {
       "op": "concat",
       "defined_out": [
         "tmp%36#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%36#0"
       ]
     },
-    "413": {
+    "433": {
       "op": "log",
-      "stack_out": []
-    },
-    "414": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "415": {
+    "434": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "435": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "437": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "418": {
+    "440": {
       "block": "approval_program_dynamic_struct_arg_route@8",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%27#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%27#0"
       ]
     },
-    "420": {
+    "442": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%27#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%27#0",
         "NoOp"
       ]
     },
-    "421": {
+    "443": {
       "op": "==",
       "defined_out": [
         "tmp%28#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0"
       ]
     },
-    "422": {
+    "444": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "423": {
+    "445": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%29#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%29#0"
       ]
     },
-    "425": {
+    "447": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%29#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%29#0",
         "0"
       ]
     },
-    "426": {
+    "448": {
       "op": "!=",
       "defined_out": [
         "tmp%30#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%30#0"
       ]
     },
-    "427": {
+    "449": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "428": {
+    "450": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64,uint64,(len+uint8[]),(len+utf8[]),(len+(uint64,uint64)[]))%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64,uint64,(len+uint8[]),(len+utf8[]),(len+(uint64,uint64)[]))%0#0"
       ]
     },
-    "431": {
+    "453": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.dynamic_struct_arg",
       "op": "callsub dynamic_struct_arg",
-      "stack_out": []
-    },
-    "434": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "435": {
+    "456": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "457": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "459": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "438": {
+    "462": {
       "block": "approval_program_nested_struct_ret_route@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "440": {
+    "464": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "NoOp"
       ]
     },
-    "441": {
+    "465": {
       "op": "==",
       "defined_out": [
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0"
       ]
     },
-    "442": {
+    "466": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "443": {
+    "467": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0"
       ]
     },
-    "445": {
+    "469": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0",
         "0"
       ]
     },
-    "446": {
+    "470": {
       "op": "!=",
       "defined_out": [
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0"
       ]
     },
-    "447": {
+    "471": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "448": {
+    "472": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.nested_struct_ret",
       "op": "callsub nested_struct_ret",
       "defined_out": [
         "tmp%25#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%25#0"
       ]
     },
-    "451": {
+    "475": {
       "op": "bytec_0 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%25#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%25#0",
         "0x151f7c75"
       ]
     },
-    "452": {
+    "476": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%25#0"
       ]
     },
-    "453": {
+    "477": {
       "op": "concat",
       "defined_out": [
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0"
       ]
     },
-    "454": {
+    "478": {
       "op": "log",
-      "stack_out": []
-    },
-    "455": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "456": {
+    "479": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "480": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "482": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "459": {
+    "485": {
       "block": "approval_program_nested_struct_arg_route@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "461": {
+    "487": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "NoOp"
       ]
     },
-    "462": {
+    "488": {
       "op": "==",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "463": {
+    "489": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "464": {
+    "490": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "466": {
+    "492": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0",
         "0"
       ]
     },
-    "467": {
+    "493": {
       "op": "!=",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "468": {
+    "494": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "469": {
+    "495": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded((uint64,uint64),uint64)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded((uint64,uint64),uint64)%0#0"
       ]
     },
-    "472": {
+    "498": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.nested_struct_arg",
       "op": "callsub nested_struct_arg",
-      "stack_out": []
-    },
-    "475": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "476": {
+    "501": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "502": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "504": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "479": {
+    "507": {
       "block": "approval_program_fixed_struct_ret_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "481": {
+    "509": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "NoOp"
       ]
     },
-    "482": {
+    "510": {
       "op": "==",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "483": {
+    "511": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "484": {
+    "512": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "486": {
+    "514": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "0"
       ]
     },
-    "487": {
+    "515": {
       "op": "!=",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "488": {
+    "516": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "489": {
+    "517": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.fixed_struct_ret",
       "op": "callsub fixed_struct_ret",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "492": {
+    "520": {
       "op": "bytec_0 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "0x151f7c75"
       ]
     },
-    "493": {
+    "521": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%15#0"
       ]
     },
-    "494": {
+    "522": {
       "op": "concat",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "495": {
+    "523": {
       "op": "log",
-      "stack_out": []
-    },
-    "496": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "497": {
+    "524": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "525": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "527": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "500": {
+    "530": {
       "block": "approval_program_fixed_struct_arg_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "502": {
+    "532": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "503": {
+    "533": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "504": {
+    "534": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "505": {
+    "535": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "507": {
+    "537": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "508": {
+    "538": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "509": {
+    "539": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "510": {
+    "540": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64,uint64)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64,uint64)%0#0"
       ]
     },
-    "513": {
+    "543": {
       "callsub": "test_cases.mutable_native_types.abi_call.CallMe.fixed_struct_arg",
       "op": "callsub fixed_struct_arg",
-      "stack_out": []
-    },
-    "516": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "517": {
+    "546": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "547": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "549": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "520": {
+    "552": {
       "block": "approval_program_delete_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "522": {
+    "554": {
       "op": "pushint 5 // DeleteApplication",
       "defined_out": [
         "DeleteApplication",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "DeleteApplication"
       ]
     },
-    "524": {
+    "556": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "525": {
+    "557": {
       "error": "OnCompletion is not DeleteApplication",
       "op": "assert // OnCompletion is not DeleteApplication",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "526": {
+    "558": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "528": {
+    "560": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "529": {
+    "561": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "530": {
+    "562": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "531": {
-      "callsub": "test_cases.mutable_native_types.abi_call.CallMe.delete",
-      "op": "callsub delete"
-    },
-    "534": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "535": {
+    "563": {
+      "callsub": "test_cases.mutable_native_types.abi_call.CallMe.delete",
+      "op": "callsub delete"
+    },
+    "566": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "567": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "569": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     },
-    "538": {
+    "572": {
       "block": "approval_program_bare_routing@17",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%61#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%61#0"
       ]
     },
-    "540": {
+    "574": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%61#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%61#0",
         "0"
       ]
     },
-    "541": {
+    "575": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%61#0"
       ]
     },
-    "542": {
+    "576": {
       "op": "match approval_program___algopy_default_create@18",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "546": {
+    "580": {
       "block": "approval_program_switch_case_next@22",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@23"
     },
-    "549": {
+    "583": {
       "block": "approval_program___algopy_default_create@18",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%62#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%62#0"
       ]
     },
-    "551": {
+    "585": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%62#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%62#0",
         "0"
       ]
     },
-    "552": {
+    "586": {
       "op": "==",
       "defined_out": [
         "tmp%63#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%63#0"
       ]
     },
-    "553": {
+    "587": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "554": {
-      "block": "approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__algopy_default_create@20",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "555": {
+    "588": {
+      "block": "approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__algopy_default_create@20",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__%0#0"
+      ]
+    },
+    "589": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "591": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.abi_call.CallMe.__puya_arc4_router__@24"
     }
   }

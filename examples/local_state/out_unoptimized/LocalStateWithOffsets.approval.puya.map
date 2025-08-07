@@ -186,12 +186,16 @@
     },
     "46": {
       "op": "dup",
+      "defined_out": [
+        "awst_tmp%0#0",
+        "awst_tmp%0#0 (copy)"
+      ],
       "stack_out": [
         "method#0",
         "awst_tmp%0#0",
         "offset#0",
         "awst_tmp%0#0",
-        "awst_tmp%0#0"
+        "awst_tmp%0#0 (copy)"
       ]
     },
     "47": {
@@ -417,20 +421,18 @@
     "79": {
       "op": "btoi",
       "defined_out": [
-        "offset#0"
+        "tmp%7#0"
       ],
       "stack_out": [
         "method#0",
         "awst_tmp%0#0",
         "offset#0",
-        "offset#0"
+        "tmp%7#0"
       ]
     },
     "80": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "offset#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "method#0",
         "awst_tmp%0#0",
@@ -440,22 +442,18 @@
     "82": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
-        "method#0",
-        "offset#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "method#0",
         "awst_tmp%0#0",
         "offset#0",
-        "method#0"
+        "tmp%8#0"
       ]
     },
     "85": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "method#0",
-        "offset#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "method#0",
         "awst_tmp%0#0",
@@ -465,8 +463,6 @@
     "87": {
       "op": "txn NumAppArgs",
       "defined_out": [
-        "method#0",
-        "offset#0",
         "tmp%9#0"
       ],
       "stack_out": [
@@ -480,8 +476,6 @@
       "op": "pushint 2 // 2",
       "defined_out": [
         "2",
-        "method#0",
-        "offset#0",
         "tmp%9#0"
       ],
       "stack_out": [
@@ -495,8 +489,6 @@
     "91": {
       "op": "==",
       "defined_out": [
-        "method#0",
-        "offset#0",
         "tmp%10#0"
       ],
       "stack_out": [

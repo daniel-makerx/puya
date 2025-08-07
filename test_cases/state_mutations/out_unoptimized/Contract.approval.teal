@@ -4,7 +4,7 @@
 // test_cases.state_mutations.contract.Contract.__algopy_entrypoint_with_init() -> uint64:
 main:
     intcblock 0 2 1 8
-    bytecblock "box" "modified" 0x "glob" "loc" "map" "baz"
+    bytecblock "box" 0x "modified" "glob" "loc" "map" "baz"
 
 main_block@0:
     txn ApplicationID
@@ -21,10 +21,10 @@ main_after_if_else@2:
 // _puya_lib.arc4.dynamic_array_concat_dynamic_element(array_items_count: uint64, array_head_and_tail: bytes, new_items_count: uint64, new_head_and_tail: bytes) -> bytes:
 dynamic_array_concat_dynamic_element:
     proto 4 1
-    bytec_2 // ""
+    bytec_1 // ""
 
 dynamic_array_concat_dynamic_element_block@0:
-    bytec_2 // 0x
+    bytec_1 // 0x
     frame_dig -2
     intc_1 // 2
     *
@@ -265,7 +265,7 @@ get_struct_block@0:
     //     bar=arc4.UInt64(1),
     //     baz=arc4.String("baz"),
     // )
-    bytec_2 // 0x
+    bytec_1 // 0x
     // state_mutations/contract.py:67
     // bar=arc4.UInt64(1),
     pushbytes 0x0000000000000001
@@ -366,7 +366,7 @@ append_block@0:
     intc_1 // 2
     itob
     extract 6 2
-    bytec_2 // 0x
+    bytec_1 // 0x
     swap
     concat
     dig 3
@@ -400,7 +400,7 @@ append_block@0:
     intc_1 // 2
     itob
     extract 6 2
-    bytec_2 // 0x
+    bytec_1 // 0x
     swap
     concat
     dig 4
@@ -432,7 +432,7 @@ append_block@0:
     intc_1 // 2
     itob
     extract 6 2
-    bytec_2 // 0x
+    bytec_1 // 0x
     swap
     concat
     dig 3
@@ -470,7 +470,7 @@ append_block@0:
     intc_1 // 2
     itob
     extract 6 2
-    bytec_2 // 0x
+    bytec_1 // 0x
     swap
     concat
     uncover 4
@@ -493,11 +493,11 @@ modify:
 modify_block@0:
     // state_mutations/contract.py:46
     // self.glob.value[0].baz = arc4.String("modified")
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     len
     itob
     extract 6 2
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     concat
     intc_0 // 0
     bytec_3 // "glob"
@@ -567,11 +567,11 @@ modify_block@0:
     app_global_put
     // state_mutations/contract.py:47
     // self.loc[Txn.sender][0].baz = arc4.String("modified")
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     len
     itob
     extract 6 2
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     concat
     txn Sender
     dup
@@ -644,11 +644,11 @@ modify_block@0:
     app_local_put
     // state_mutations/contract.py:48
     // self.box.value[0].baz = arc4.String("modified")
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     len
     itob
     extract 6 2
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     concat
     bytec_0 // "box"
     box_get
@@ -720,11 +720,11 @@ modify_block@0:
     box_put
     // state_mutations/contract.py:49
     // self.map[Txn.sender][0].baz = arc4.String("modified")
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     len
     itob
     extract 6 2
-    bytec_1 // "modified"
+    bytec_2 // "modified"
     concat
     txn Sender
     bytec 5 // "map"
@@ -853,6 +853,8 @@ get_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_1 // ""
 
 approval_program_block@0:
 
@@ -882,8 +884,11 @@ approval_program_after_if_else@15:
     // state_mutations/contract.py:22
     // class Contract(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_get_route@5:
@@ -903,6 +908,7 @@ approval_program_get_route@5:
     concat
     log
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16
 
 approval_program_modify_route@4:
@@ -918,6 +924,7 @@ approval_program_modify_route@4:
     assert // can only call when not creating
     callsub modify
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16
 
 approval_program_append_route@3:
@@ -933,6 +940,7 @@ approval_program_append_route@3:
     assert // can only call when not creating
     callsub append
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16
 
 approval_program_bare_routing@8:
@@ -959,6 +967,7 @@ approval_program_block@11:
 
 approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__algopy_default_create@12:
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16
 
 approval_program_opt_in@9:
@@ -970,4 +979,5 @@ approval_program_opt_in@9:
     assert // can only call when not creating
     callsub opt_in
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16

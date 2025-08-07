@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    pushbytes ""
 
 main_block@0:
 
@@ -31,8 +32,10 @@ main_after_if_else@10:
     // hello_world_arc4/contract.py:9
     // class HelloWorldContract(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_examples.hello_world_arc4.contract.HelloWorldContract.__puya_arc4_router__@11:
+    dup
     return
 
 main_hello_route@3:
@@ -64,6 +67,7 @@ main_hello_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.hello_world_arc4.contract.HelloWorldContract.__puya_arc4_router__@11
 
 main_bare_routing@6:
@@ -89,6 +93,7 @@ main_block@12:
 
 main_after_inlined_examples.hello_world_arc4.contract.HelloWorldContract.__algopy_default_create@13:
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.hello_world_arc4.contract.HelloWorldContract.__puya_arc4_router__@11
 
 

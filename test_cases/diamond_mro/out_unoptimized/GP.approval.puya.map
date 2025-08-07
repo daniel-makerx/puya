@@ -3,7 +3,7 @@
   "sources": [
     "../gp.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;AAOY;;;;;;;;;;;;;AAAJ;AACA;;;;;AAQI;;;;;;;;;;;AAAJ;;AAXR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;AASK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;;AAOY;;;;;;;;;;;;;AAAJ;AACA;;;;;AAQI;;;;;;;;;;;AAAJ;;;;;;;AAXR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;;;;;;AASK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -107,63 +107,85 @@
     "49": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "52": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "54": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "51": {
+    "56": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "52": {
+    "57": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "53": {
+    "58": {
       "op": "bz approval_program_bare_routing@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "56": {
+    "61": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "59": {
+    "64": {
       "op": "pushbytes 0x4c5c61ba // method \"create()void\"",
       "defined_out": [
         "Method(create()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)"
       ]
     },
-    "65": {
+    "70": {
       "op": "pushbytes 0x4f045d84 // method \"method()void\"",
       "defined_out": [
         "Method(create()void)",
@@ -171,223 +193,289 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)",
         "Method(method()void)"
       ]
     },
-    "71": {
+    "76": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "Method(create()void)",
         "Method(method()void)",
         "tmp%2#0"
       ]
     },
-    "73": {
+    "78": {
       "op": "match approval_program_create_route@3 approval_program_method_route@4",
-      "stack_out": []
-    },
-    "79": {
-      "block": "approval_program_after_if_else@8",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "80": {
+    "84": {
+      "block": "approval_program_after_if_else@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.diamond_mro.gp.GP.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.diamond_mro.gp.GP.__puya_arc4_router__%0#0"
+      ]
+    },
+    "85": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "87": {
       "block": "approval_program_after_inlined_test_cases.diamond_mro.gp.GP.__puya_arc4_router__@9",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "81": {
+    "89": {
+      "op": "swap"
+    },
+    "90": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "91": {
       "block": "approval_program_method_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "83": {
+    "93": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "84": {
+    "94": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "85": {
+    "95": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "86": {
+    "96": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "88": {
+    "98": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "89": {
+    "99": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "90": {
+    "100": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "91": {
-      "callsub": "test_cases.diamond_mro.gp.GP.method",
-      "op": "callsub method"
-    },
-    "94": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "95": {
+    "101": {
+      "callsub": "test_cases.diamond_mro.gp.GP.method",
+      "op": "callsub method"
+    },
+    "104": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.diamond_mro.gp.GP.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.diamond_mro.gp.GP.__puya_arc4_router__%0#0"
+      ]
+    },
+    "105": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "107": {
       "op": "b approval_program_after_inlined_test_cases.diamond_mro.gp.GP.__puya_arc4_router__@9"
     },
-    "98": {
+    "110": {
       "block": "approval_program_create_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "100": {
+    "112": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "101": {
+    "113": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "102": {
+    "114": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "103": {
+    "115": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "105": {
+    "117": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "106": {
+    "118": {
       "op": "==",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "107": {
+    "119": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "108": {
-      "callsub": "test_cases.diamond_mro.gp.GP.create",
-      "op": "callsub create"
-    },
-    "111": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "112": {
+    "120": {
+      "callsub": "test_cases.diamond_mro.gp.GP.create",
+      "op": "callsub create"
+    },
+    "123": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.diamond_mro.gp.GP.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.diamond_mro.gp.GP.__puya_arc4_router__%0#0"
+      ]
+    },
+    "124": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "126": {
       "op": "b approval_program_after_inlined_test_cases.diamond_mro.gp.GP.__puya_arc4_router__@9"
     },
-    "115": {
+    "129": {
       "block": "approval_program_bare_routing@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@8"
     },
-    "118": {
+    "132": {
       "subroutine": "algopy._contract.Contract.__init__",
       "params": {},
       "block": "algopy._contract.Contract.__init___block@0",

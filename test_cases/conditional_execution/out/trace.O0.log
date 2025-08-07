@@ -1,275 +1,293 @@
-PC  Teal                                       Stack                 
-1   intcblock 0 1                                                    
-5   bytecblock "did_execute_a" "did_execute_b"                       
-35  txn ApplicationID                          0                     
-37  bnz main_after_if_else@2                                         
-40  callsub __init__                                                 
-47  bytec_0                                    "did_execute_a"       
-48  intc_0                                     "did_execute_a", 0    
-49  app_global_put                                                   
-50  bytec_1                                    "did_execute_b"       
-51  intc_0                                     "did_execute_b", 0    
-52  app_global_put                                                   
-53  retsub                                                           
-43  callsub approval_program                                         
-54  intc_1                                     1                     
-55  callsub func_a                             1                     
-341 proto 1 1                                  1                     
-344 bytec_0                                    1, "did_execute_a"    
-345 intc_1                                     1, "did_execute_a", 1 
-346 app_global_put                             1                     
-347 frame_dig -1                               1, 1                  
-349 retsub                                     1                     
-58  bnz approval_program_bool_true@2                                 
-68  intc_0                                     0                     
-69  bytec_0                                    0, "did_execute_a"    
-70  app_global_get_ex                          1, 1                  
-71  assert                                     1                     
-72  bz approval_program_bool_false@7                                 
-75  intc_0                                     0                     
-76  bytec_1                                    0, "did_execute_b"    
-77  app_global_get_ex                          0, 1                  
-78  assert                                     0                     
-79  bnz approval_program_bool_false@7                                
-82  intc_1                                     1                     
-83  callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-86  intc_0                                     0                     
-87  callsub func_a                             0                     
-341 proto 1 1                                  0                     
-344 bytec_0                                    0, "did_execute_a"    
-345 intc_1                                     0, "did_execute_a", 1 
-346 app_global_put                             0                     
-347 frame_dig -1                               0, 0                  
-349 retsub                                     0                     
-90  bnz approval_program_bool_true@10                                
-93  intc_1                                     1                     
-94  callsub func_b                             1                     
-350 proto 1 1                                  1                     
-353 bytec_1                                    1, "did_execute_b"    
-354 intc_1                                     1, "did_execute_b", 1 
-355 app_global_put                             1                     
-356 frame_dig -1                               1, 1                  
-358 retsub                                     1                     
-97  bz approval_program_bool_false@11                                
-100 intc_0                                     0                     
-101 bytec_0                                    0, "did_execute_a"    
-102 app_global_get_ex                          1, 1                  
-103 assert                                     1                     
-104 bz approval_program_bool_false@15                                
-107 intc_0                                     0                     
-108 bytec_1                                    0, "did_execute_b"    
-109 app_global_get_ex                          1, 1                  
-110 assert                                     1                     
-111 bz approval_program_bool_false@15                                
-114 intc_1                                     1                     
-115 callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-118 intc_0                                     0                     
-119 callsub func_a                             0                     
-341 proto 1 1                                  0                     
-344 bytec_0                                    0, "did_execute_a"    
-345 intc_1                                     0, "did_execute_a", 1 
-346 app_global_put                             0                     
-347 frame_dig -1                               0, 0                  
-349 retsub                                     0                     
-122 bz approval_program_bool_false@19                                
-311 b approval_program_bool_merge@20                                 
-132 intc_0                                     0                     
-133 bytec_0                                    0, "did_execute_a"    
-134 app_global_get_ex                          1, 1                  
-135 assert                                     1                     
-136 bz approval_program_bool_false@23                                
-139 intc_0                                     0                     
-140 bytec_1                                    0, "did_execute_b"    
-141 app_global_get_ex                          0, 1                  
-142 assert                                     0                     
-143 bnz approval_program_bool_false@23                               
-146 intc_1                                     1                     
-147 callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-150 intc_1                                     1                     
-151 callsub func_a                             1                     
-341 proto 1 1                                  1                     
-344 bytec_0                                    1, "did_execute_a"    
-345 intc_1                                     1, "did_execute_a", 1 
-346 app_global_put                             1                     
-347 frame_dig -1                               1, 1                  
-349 retsub                                     1                     
-154 bz approval_program_bool_false@27                                
-157 intc_1                                     1                     
-158 callsub func_b                             1                     
-350 proto 1 1                                  1                     
-353 bytec_1                                    1, "did_execute_b"    
-354 intc_1                                     1, "did_execute_b", 1 
-355 app_global_put                             1                     
-356 frame_dig -1                               1, 1                  
-358 retsub                                     1                     
-161 bz approval_program_bool_false@27                                
-164 intc_0                                     0                     
-165 bytec_0                                    0, "did_execute_a"    
-166 app_global_get_ex                          1, 1                  
-167 assert                                     1                     
-168 bz approval_program_bool_false@31                                
-171 intc_0                                     0                     
-172 bytec_1                                    0, "did_execute_b"    
-173 app_global_get_ex                          1, 1                  
-174 assert                                     1                     
-175 bz approval_program_bool_false@31                                
-178 intc_1                                     1                     
-179 callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-182 intc_1                                     1                     
-183 callsub func_a                             1                     
-341 proto 1 1                                  1                     
-344 bytec_0                                    1, "did_execute_a"    
-345 intc_1                                     1, "did_execute_a", 1 
-346 app_global_put                             1                     
-347 frame_dig -1                               1, 1                  
-349 retsub                                     1                     
-186 pop                                                              
-187 intc_1                                     1                     
-188 callsub func_b                             1                     
-350 proto 1 1                                  1                     
-353 bytec_1                                    1, "did_execute_b"    
-354 intc_1                                     1, "did_execute_b", 1 
-355 app_global_put                             1                     
-356 frame_dig -1                               1, 1                  
-358 retsub                                     1                     
-191 pop                                                              
-192 intc_0                                     0                     
-193 bytec_0                                    0, "did_execute_a"    
-194 app_global_get_ex                          1, 1                  
-195 assert                                     1                     
-196 bz approval_program_bool_false@35                                
-199 intc_0                                     0                     
-200 bytec_1                                    0, "did_execute_b"    
-201 app_global_get_ex                          1, 1                  
-202 assert                                     1                     
-203 bz approval_program_bool_false@35                                
-206 intc_1                                     1                     
-207 callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-210 intc_1                                     1                     
-211 callsub func_c                             1                     
-359 proto 1 1                                  1                     
-362 frame_dig -1                               1, 1                  
-364 retsub                                     1                     
-214 bz approval_program_ternary_false@38                             
-217 intc_1                                     1                     
-218 callsub func_a                             1                     
-341 proto 1 1                                  1                     
-344 bytec_0                                    1, "did_execute_a"    
-345 intc_1                                     1, "did_execute_a", 1 
-346 app_global_put                             1                     
-347 frame_dig -1                               1, 1                  
-349 retsub                                     1                     
-221 pop                                                              
-222 intc_0                                     0                     
-223 bytec_0                                    0, "did_execute_a"    
-224 app_global_get_ex                          1, 1                  
-225 assert                                     1                     
-226 bz approval_program_bool_false@42                                
-229 intc_0                                     0                     
-230 bytec_1                                    0, "did_execute_b"    
-231 app_global_get_ex                          0, 1                  
-232 assert                                     0                     
-233 bnz approval_program_bool_false@42                               
-236 intc_1                                     1                     
-237 callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-240 intc_0                                     0                     
-241 callsub func_c                             0                     
-359 proto 1 1                                  0                     
-362 frame_dig -1                               0, 0                  
-364 retsub                                     0                     
-244 bz approval_program_ternary_false@45                             
-276 intc_1                                     1                     
-277 callsub func_b                             1                     
-350 proto 1 1                                  1                     
-353 bytec_1                                    1, "did_execute_b"    
-354 intc_1                                     1, "did_execute_b", 1 
-355 app_global_put                             1                     
-356 frame_dig -1                               1, 1                  
-358 retsub                                     1                     
-280 pop                                                              
-281 b approval_program_ternary_merge@46                              
-252 intc_0                                     0                     
-253 bytec_0                                    0, "did_execute_a"    
-254 app_global_get_ex                          0, 1                  
-255 assert                                     0                     
-256 bnz approval_program_bool_false@49                               
-259 intc_0                                     0                     
-260 bytec_1                                    0, "did_execute_b"    
-261 app_global_get_ex                          1, 1                  
-262 assert                                     1                     
-263 bz approval_program_bool_false@49                                
-266 intc_1                                     1                     
-267 callsub assert_and_reset                   1                     
-328 proto 1 0                                  1                     
-331 frame_dig -1                               1, 1                  
-333 assert                                     1                     
-334 bytec_1                                    1, "did_execute_b"    
-335 intc_0                                     1, "did_execute_b", 0 
-336 app_global_put                             1                     
-337 bytec_0                                    1, "did_execute_a"    
-338 intc_0                                     1, "did_execute_a", 0 
-339 app_global_put                             1                     
-340 retsub                                                           
-270 intc_1                                     1                     
-271 retsub                                     1                     
-46  return                                     1                     
+PC  Teal                                       Stack                                                             
+1   intcblock 0 1                                                                                                
+5   bytecblock "did_execute_a" "did_execute_b"                                                                   
+35  txn ApplicationID                          0                                                                 
+37  bnz main_after_if_else@2                                                                                     
+40  callsub __init__                                                                                             
+47  bytec_0                                    "did_execute_a"                                                   
+48  intc_0                                     "did_execute_a", 0                                                
+49  app_global_put                                                                                               
+50  bytec_1                                    "did_execute_b"                                                   
+51  intc_0                                     "did_execute_b", 0                                                
+52  app_global_put                                                                                               
+53  retsub                                                                                                       
+43  callsub approval_program                                                                                     
+54  proto 0 1                                                                                                    
+57  pushbytes ""                               0x                                                                
+59  dupn 10                                    0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                        
+61  intc_1                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+62  callsub func_a                             0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+398 proto 1 1                                  0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+401 bytec_0                                    0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"    
+402 intc_1                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 1 
+403 app_global_put                             0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+404 frame_dig -1                               0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                  
+406 retsub                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+65  bnz approval_program_bool_true@2           0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                        
+75  intc_0                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                     
+76  bytec_0                                    0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a"    
+77  app_global_get_ex                          0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                  
+78  assert                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+79  bz approval_program_bool_false@7           0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                        
+82  intc_0                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                     
+83  bytec_1                                    0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_b"    
+84  app_global_get_ex                          0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, 1                  
+85  assert                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                     
+86  bnz approval_program_bool_false@7          0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                        
+89  intc_1                                     0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                     
+90  frame_bury 0                               1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                         
+92  frame_dig 0                                1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+94  callsub assert_and_reset                   1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+385 proto 1 0                                  1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+388 frame_dig -1                               1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                   
+390 assert                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+391 bytec_1                                    1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b"     
+392 intc_0                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b", 0  
+393 app_global_put                             1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+394 bytec_0                                    1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"     
+395 intc_0                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 0  
+396 app_global_put                             1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+397 retsub                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                         
+97  intc_0                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+98  callsub func_a                             1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+398 proto 1 1                                  1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+401 bytec_0                                    1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a"     
+402 intc_1                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a", 1  
+403 app_global_put                             1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+404 frame_dig -1                               1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, 0                   
+406 retsub                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+101 bnz approval_program_bool_true@10          1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                         
+104 intc_1                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+105 callsub func_b                             1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+407 proto 1 1                                  1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+410 bytec_1                                    1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b"     
+411 intc_1                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b", 1  
+412 app_global_put                             1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+413 frame_dig -1                               1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                   
+415 retsub                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+108 bz approval_program_bool_false@11          1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                         
+111 intc_0                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+112 bytec_0                                    1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a"     
+113 app_global_get_ex                          1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                   
+114 assert                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+115 bz approval_program_bool_false@15          1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                         
+118 intc_0                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                      
+119 bytec_1                                    1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_b"     
+120 app_global_get_ex                          1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                   
+121 assert                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+122 bz approval_program_bool_false@15          1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                         
+125 intc_1                                     1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                      
+126 frame_bury 1                               1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                          
+128 frame_dig 1                                1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+130 callsub assert_and_reset                   1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+385 proto 1 0                                  1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+388 frame_dig -1                               1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                    
+390 assert                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+391 bytec_1                                    1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b"      
+392 intc_0                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b", 0   
+393 app_global_put                             1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+394 bytec_0                                    1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"      
+395 intc_0                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 0   
+396 app_global_put                             1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+397 retsub                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                          
+133 intc_0                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+134 callsub func_a                             1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+398 proto 1 1                                  1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+401 bytec_0                                    1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a"      
+402 intc_1                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a", 1   
+403 app_global_put                             1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+404 frame_dig -1                               1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, 0                    
+406 retsub                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+137 bz approval_program_bool_false@19          1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                          
+364 b approval_program_bool_merge@20           1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                          
+147 intc_0                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+148 bytec_0                                    1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a"      
+149 app_global_get_ex                          1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                    
+150 assert                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+151 bz approval_program_bool_false@23          1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                          
+154 intc_0                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+155 bytec_1                                    1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_b"      
+156 app_global_get_ex                          1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, 1                    
+157 assert                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                       
+158 bnz approval_program_bool_false@23         1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                          
+161 intc_1                                     1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                       
+162 frame_bury 2                               1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                           
+164 frame_dig 2                                1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+166 callsub assert_and_reset                   1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+385 proto 1 0                                  1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+388 frame_dig -1                               1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                     
+390 assert                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+391 bytec_1                                    1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b"       
+392 intc_0                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b", 0    
+393 app_global_put                             1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+394 bytec_0                                    1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"       
+395 intc_0                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 0    
+396 app_global_put                             1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+397 retsub                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                           
+169 intc_1                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+170 callsub func_a                             1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+398 proto 1 1                                  1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+401 bytec_0                                    1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"       
+402 intc_1                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 1    
+403 app_global_put                             1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+404 frame_dig -1                               1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                     
+406 retsub                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+173 bz approval_program_bool_false@27          1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                           
+176 intc_1                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+177 callsub func_b                             1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+407 proto 1 1                                  1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+410 bytec_1                                    1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b"       
+411 intc_1                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b", 1    
+412 app_global_put                             1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+413 frame_dig -1                               1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                     
+415 retsub                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+180 bz approval_program_bool_false@27          1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                           
+183 intc_0                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                        
+184 bytec_0                                    1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_a"       
+185 app_global_get_ex                          1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                     
+186 assert                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+187 bz approval_program_bool_false@31          1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                           
+190 intc_0                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0                        
+191 bytec_1                                    1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0, "did_execute_b"       
+192 app_global_get_ex                          1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                     
+193 assert                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+194 bz approval_program_bool_false@31          1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x                           
+197 intc_1                                     1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                        
+198 frame_bury 3                               1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x                            
+200 frame_dig 3                                1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+202 callsub assert_and_reset                   1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+385 proto 1 0                                  1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+388 frame_dig -1                               1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                      
+390 assert                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+391 bytec_1                                    1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b"        
+392 intc_0                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_b", 0     
+393 app_global_put                             1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+394 bytec_0                                    1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"        
+395 intc_0                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 0     
+396 app_global_put                             1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+397 retsub                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x                            
+205 intc_1                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+206 callsub func_a                             1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+398 proto 1 1                                  1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+401 bytec_0                                    1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a"        
+402 intc_1                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, "did_execute_a", 1     
+403 app_global_put                             1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+404 frame_dig -1                               1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1, 1                      
+406 retsub                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 0x, 0x, 1                         
+209 frame_bury 9                               1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x                             
+211 intc_1                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1                          
+212 callsub func_b                             1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1                          
+407 proto 1 1                                  1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1                          
+410 bytec_1                                    1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1, "did_execute_b"         
+411 intc_1                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1, "did_execute_b", 1      
+412 app_global_put                             1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1                          
+413 frame_dig -1                               1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1, 1                       
+415 retsub                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 0x, 1                          
+215 frame_bury 10                              1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1                              
+217 intc_0                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 0                           
+218 bytec_0                                    1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 0, "did_execute_a"          
+219 app_global_get_ex                          1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 1, 1                        
+220 assert                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 1                           
+221 bz approval_program_bool_false@35          1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1                              
+224 intc_0                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 0                           
+225 bytec_1                                    1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 0, "did_execute_b"          
+226 app_global_get_ex                          1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 1, 1                        
+227 assert                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 1                           
+228 bz approval_program_bool_false@35          1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1                              
+231 intc_1                                     1, 1, 1, 1, 0x, 0x, 0x, 0x, 0x, 1, 1, 1                           
+232 frame_bury 4                               1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1                               
+234 frame_dig 4                                1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+236 callsub assert_and_reset                   1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+385 proto 1 0                                  1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+388 frame_dig -1                               1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, 1                         
+390 assert                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+391 bytec_1                                    1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, "did_execute_b"           
+392 intc_0                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, "did_execute_b", 0        
+393 app_global_put                             1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+394 bytec_0                                    1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, "did_execute_a"           
+395 intc_0                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, "did_execute_a", 0        
+396 app_global_put                             1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+397 retsub                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1                               
+239 intc_1                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+240 callsub func_c                             1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+416 proto 1 1                                  1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+419 frame_dig -1                               1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, 1                         
+421 retsub                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+243 bz approval_program_ternary_false@38       1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1                               
+246 intc_1                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+247 callsub func_a                             1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+398 proto 1 1                                  1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+401 bytec_0                                    1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, "did_execute_a"           
+402 intc_1                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, "did_execute_a", 1        
+403 app_global_put                             1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+404 frame_dig -1                               1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1, 1                         
+406 retsub                                     1, 1, 1, 1, 1, 0x, 0x, 0x, 0x, 1, 1, 1                            
+250 frame_bury 7                               1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1                                
+252 intc_0                                     1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 0                             
+253 bytec_0                                    1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 0, "did_execute_a"            
+254 app_global_get_ex                          1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 1, 1                          
+255 assert                                     1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 1                             
+256 bz approval_program_bool_false@42          1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1                                
+259 intc_0                                     1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 0                             
+260 bytec_1                                    1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 0, "did_execute_b"            
+261 app_global_get_ex                          1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 0, 1                          
+262 assert                                     1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 0                             
+263 bnz approval_program_bool_false@42         1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1                                
+266 intc_1                                     1, 1, 1, 1, 1, 0x, 0x, 1, 0x, 1, 1, 1                             
+267 frame_bury 5                               1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1                                 
+269 frame_dig 5                                1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+271 callsub assert_and_reset                   1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+385 proto 1 0                                  1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+388 frame_dig -1                               1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, 1                           
+390 assert                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+391 bytec_1                                    1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, "did_execute_b"             
+392 intc_0                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, "did_execute_b", 0          
+393 app_global_put                             1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+394 bytec_0                                    1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, "did_execute_a"             
+395 intc_0                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, "did_execute_a", 0          
+396 app_global_put                             1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+397 retsub                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1                                 
+274 intc_0                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 0                              
+275 callsub func_c                             1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 0                              
+416 proto 1 1                                  1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 0                              
+419 frame_dig -1                               1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 0, 0                           
+421 retsub                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 0                              
+278 bz approval_program_ternary_false@45       1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1                                 
+319 intc_1                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+320 callsub func_b                             1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+407 proto 1 1                                  1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+410 bytec_1                                    1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, "did_execute_b"             
+411 intc_1                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, "did_execute_b", 1          
+412 app_global_put                             1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+413 frame_dig -1                               1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1, 1                           
+415 retsub                                     1, 1, 1, 1, 1, 1, 0x, 1, 0x, 1, 1, 1                              
+323 frame_bury 8                               1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1                                  
+325 b approval_program_ternary_merge@46        1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1                                  
+287 intc_0                                     1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 0                               
+288 bytec_0                                    1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 0, "did_execute_a"              
+289 app_global_get_ex                          1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 0, 1                            
+290 assert                                     1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 0                               
+291 bnz approval_program_bool_false@49         1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1                                  
+294 intc_0                                     1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 0                               
+295 bytec_1                                    1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 0, "did_execute_b"              
+296 app_global_get_ex                          1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 1, 1                            
+297 assert                                     1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 1                               
+298 bz approval_program_bool_false@49          1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1                                  
+301 intc_1                                     1, 1, 1, 1, 1, 1, 0x, 1, 1, 1, 1, 1                               
+302 frame_bury 6                               1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                   
+304 frame_dig 6                                1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+306 callsub assert_and_reset                   1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+385 proto 1 0                                  1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+388 frame_dig -1                               1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                             
+390 assert                                     1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+391 bytec_1                                    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, "did_execute_b"               
+392 intc_0                                     1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, "did_execute_b", 0            
+393 app_global_put                             1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+394 bytec_0                                    1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, "did_execute_a"               
+395 intc_0                                     1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, "did_execute_a", 0            
+396 app_global_put                             1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+397 retsub                                     1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                   
+309 intc_1                                     1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                
+310 frame_bury 0                               1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1                                   
+312 retsub                                     1                                                                 
+46  return                                     1                                                                 

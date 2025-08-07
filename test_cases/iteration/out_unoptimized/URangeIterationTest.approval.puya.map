@@ -210,9 +210,7 @@
     },
     "269": {
       "op": "intc_0 // 1",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0"
       ]
@@ -547,18 +545,16 @@
     "315": {
       "op": "+",
       "defined_out": [
-        "i#0"
+        "max_range_item%0#0"
       ],
       "stack_out": [
         "i#0",
-        "i#0"
+        "max_range_item%0#0"
       ]
     },
     "316": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0"
       ]
@@ -741,19 +737,14 @@
     },
     "346": {
       "op": "intc_0 // 1",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0"
       ]
     },
     "347": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "idx#0"
@@ -1264,38 +1255,26 @@
     },
     "411": {
       "op": "intc_0 // 1",
-      "defined_out": [
-        "i#0",
-        "iteration_count_minus_one%0#0",
-        "max_range_item%0#0"
-      ],
       "stack_out": [
         "i#0",
         "idx#0",
         "max_range_item%0#0",
         "iteration_count_minus_one%0#0",
-        "i#0"
+        "1"
       ]
     },
     "412": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0",
-        "idx#0",
-        "max_range_item%0#0"
-      ],
       "stack_out": [
         "i#0",
         "idx#0",
         "max_range_item%0#0",
-        "idx#0"
+        "iteration_count_minus_one%0#0"
       ]
     },
     "414": {
       "op": "frame_bury 1",
       "defined_out": [
-        "i#0",
-        "idx#0",
         "max_range_item%0#0"
       ],
       "stack_out": [
@@ -1769,19 +1748,17 @@
     "474": {
       "op": "+",
       "defined_out": [
-        "i#0"
+        "max_range_item%0#0"
       ],
       "stack_out": [
         "i#0",
         "idx#0",
-        "i#0"
+        "max_range_item%0#0"
       ]
     },
     "475": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "idx#0"
@@ -1789,22 +1766,15 @@
     },
     "477": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
       "stack_out": [
         "i#0",
         "idx#0",
-        "idx#0"
+        "0"
       ]
     },
     "478": {
       "op": "frame_bury 1",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "idx#0"
@@ -2269,34 +2239,30 @@
     "539": {
       "op": "+",
       "defined_out": [
-        "i#0",
-        "iteration_count_minus_one%0#0"
+        "iteration_count_minus_one%0#0",
+        "max_range_item%0#0"
       ],
       "stack_out": [
         "i#0",
         "idx#0",
         "iteration_count_minus_one%0#0",
-        "i#0"
+        "max_range_item%0#0"
       ]
     },
     "540": {
       "op": "frame_bury 0",
       "defined_out": [
-        "i#0",
-        "idx#0"
+        "iteration_count_minus_one%0#0"
       ],
       "stack_out": [
         "i#0",
         "idx#0",
-        "idx#0"
+        "iteration_count_minus_one%0#0"
       ]
     },
     "542": {
       "op": "frame_bury 1",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "idx#0"
@@ -2587,9 +2553,7 @@
     },
     "585": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -2935,20 +2899,18 @@
     "624": {
       "op": "+",
       "defined_out": [
-        "i#0"
+        "max_range_item%0#0"
       ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "i#0"
+        "max_range_item%0#0"
       ]
     },
     "625": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -3132,20 +3094,18 @@
     "649": {
       "op": "intc_1 // 0",
       "defined_out": [
-        "i#0"
+        "0"
       ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "i#0"
+        "0"
       ]
     },
     "650": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -3154,23 +3114,16 @@
     },
     "652": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "idx#0"
+        "0"
       ]
     },
     "653": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -3678,38 +3631,26 @@
     },
     "710": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "i#0",
-        "iteration_count_minus_one%1#0",
-        "max_range_item%1#0"
-      ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
         "iteration_count_minus_one%1#0",
-        "i#0"
+        "0"
       ]
     },
     "711": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "i#0",
-        "idx#0",
-        "max_range_item%1#0"
-      ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "idx#0"
+        "iteration_count_minus_one%1#0"
       ]
     },
     "713": {
       "op": "frame_bury 0",
       "defined_out": [
-        "i#0",
-        "idx#0",
         "max_range_item%1#0"
       ],
       "stack_out": [
@@ -4175,20 +4116,18 @@
     "766": {
       "op": "+",
       "defined_out": [
-        "i#0"
+        "max_range_item%2#0"
       ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "i#0"
+        "max_range_item%2#0"
       ]
     },
     "767": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -4197,23 +4136,16 @@
     },
     "769": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "idx#0"
+        "0"
       ]
     },
     "770": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -4695,36 +4627,32 @@
     "824": {
       "op": "+",
       "defined_out": [
-        "i#0",
-        "iteration_count_minus_one%3#0"
+        "iteration_count_minus_one%3#0",
+        "max_range_item%3#0"
       ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
         "iteration_count_minus_one%3#0",
-        "i#0"
+        "max_range_item%3#0"
       ]
     },
     "825": {
       "op": "frame_bury 2",
       "defined_out": [
-        "i#0",
-        "idx#0"
+        "iteration_count_minus_one%3#0"
       ],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
         "i#0",
-        "idx#0"
+        "iteration_count_minus_one%3#0"
       ]
     },
     "827": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0",
-        "idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "idx#0",
         "max_range_item%1#0",
@@ -5132,19 +5060,13 @@
     },
     "881": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "tup.1#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "tup.1#0"
       ]
     },
     "882": {
       "op": "dup",
-      "defined_out": [
-        "tup.0#0",
-        "tup.1#0"
-      ],
       "stack_out": [
         "tup.1#0",
         "tup.0#0"

@@ -3313,14 +3313,8 @@ debug: Inserted test_itxn_nested_after_if_else@9.ops[39]: 'l-store-copy mish_mas
 debug: Replaced test_itxn_nested_after_if_else@9.ops[62]: 'v-load mish_mash.2.1.Note#0' with 'l-load mish_mash.2.1.Note#0'
 debug: Inserted test_itxn_nested_after_if_else@9.ops[8]: 'l-store-copy nested_tuple.1.0.Note#0 0'
 debug: Replaced test_itxn_nested_after_if_else@9.ops[36]: 'v-load nested_tuple.1.0.Note#0' with 'l-load nested_tuple.1.0.Note#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_test_itxn_slice_route@3 -> main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for main_test_itxn_nested_route@4 -> main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for main_after_if_else@11 -> main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__algopy_default_create@14 -> main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12: tmp%0#0
-debug: Found 4 edge set/s for test_cases.inner_transactions_assignment.contract.Contract.test_itxn_slice
-debug: Found 8 edge set/s for test_cases.inner_transactions_assignment.contract.Contract.test_itxn_nested
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: test_cases.inner_transactions_assignment.contract.Contract.test_itxn_slice f-stack entry: []
 debug: test_cases.inner_transactions_assignment.contract.Contract.test_itxn_slice f-stack on first store: ['pay2%%param_Receiver_idx_0#0', 'pay3%%param_Receiver_idx_0#0']
 debug: test_cases.inner_transactions_assignment.contract.Contract.test_itxn_nested f-stack entry: ['nested_tuple.0#0', 'nested_tuple.1.0.Note#0', 'nested_tuple.1.1.Note#0', 'nested_tuple.2#0', 'nested_tuple_copy.1.0.Note#0', 'nested_tuple_copy.1.1.Note#0', 'tmp%8#0']

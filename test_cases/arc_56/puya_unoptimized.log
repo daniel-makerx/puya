@@ -2784,27 +2784,12 @@ debug: Inserted approval_program_transient@15.ops[12]: 'l-store-copy test_cases.
 debug: Replaced approval_program_transient@15.ops[14]: 'v-load test_cases.arc_56.contract.Contract.__puya_arc4_router__%0#0' with 'l-load test_cases.arc_56.contract.Contract.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@18.ops[1]: 'l-store-copy test_cases.arc_56.contract.Contract.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@18.ops[3]: 'v-load test_cases.arc_56.contract.Contract.__puya_arc4_router__%0#0' with 'l-load test_cases.arc_56.contract.Contract.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.arc_56.contract.Contract.__algopy_entrypoint_with_init
-debug: Found 1 edge set/s for test_cases.arc_56.contract.Contract.conditional_emit
-debug: Found 4 edge set/s for test_cases.arc_56.contract.Contract.with_constant_defaults
-debug: Allocated 2 variable/s to x-stack: or_result%0#0, or_result%1#0
-debug: shared x-stack for with_constant_defaults_bool_true@2 -> with_constant_defaults_bool_merge@4: or_result%0#0
-debug: shared x-stack for with_constant_defaults_bool_false@3 -> with_constant_defaults_bool_merge@4: or_result%0#0
-debug: shared x-stack for with_constant_defaults_bool_true@6 -> with_constant_defaults_bool_merge@8: or_result%1#0
-debug: shared x-stack for with_constant_defaults_bool_false@7 -> with_constant_defaults_bool_merge@8: or_result%1#0
-debug: Found 8 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create_route@3 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_struct_arg_route@4 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_struct_return_route@5 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_emits_error_route@6 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_emitter_route@7 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_conditional_emit_route@8 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_template_value_route@9 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_with_constant_defaults_route@10 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_bare_create@14 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_transient@15 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@18 -> approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19: tmp%0#0
+debug: test_cases.arc_56.contract.Contract.struct_return f-stack entry: []
+debug: test_cases.arc_56.contract.Contract.struct_return f-stack on first store: ['echo%1#0']
+debug: test_cases.arc_56.contract.Contract.with_constant_defaults f-stack entry: ['or_result%0#0', 'or_result%1#0']
+debug: test_cases.arc_56.contract.Contract.with_constant_defaults f-stack on first store: []
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.arc_56.contract.Contract.__algopy_entrypoint_with_init() -> uint64:
 arc_56/contract.py:168 debug: optimizing TEAL subroutine ops test_cases.arc_56.contract.echo(s: bytes) -> bytes, bytes:
 arc_56/contract.py:57 debug: optimizing TEAL subroutine ops test_cases.arc_56.contract.Contract.__init__() -> void:

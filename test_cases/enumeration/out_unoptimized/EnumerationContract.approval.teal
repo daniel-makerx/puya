@@ -240,7 +240,7 @@ enumerate_tuple_for_body@1:
     // enumeration/contract.py:58
     // item_concat += item
     frame_dig 2
-    swap
+    frame_dig 5
     concat
     frame_bury 2
 
@@ -254,6 +254,7 @@ enumerate_tuple_after_for@6:
     // enumeration/contract.py:59
     // for index, item in uenumerate(tup):
     frame_dig -4
+    frame_bury 5
     intc_1 // 0
     frame_bury 0
 
@@ -267,7 +268,7 @@ enumerate_tuple_for_body@7:
     // enumeration/contract.py:61
     // item_concat += item
     frame_dig 2
-    swap
+    frame_dig 5
     concat
     frame_bury 2
     // enumeration/contract.py:62
@@ -298,6 +299,7 @@ enumerate_tuple_for_header_3@11:
     // enumeration/contract.py:59
     // for index, item in uenumerate(tup):
     frame_dig -1
+    frame_bury 5
     intc_2 // 3
     frame_bury 0
     b enumerate_tuple_for_body@7
@@ -306,6 +308,7 @@ enumerate_tuple_for_header_2@10:
     // enumeration/contract.py:59
     // for index, item in uenumerate(tup):
     frame_dig -2
+    frame_bury 5
     pushint 2 // 2
     frame_bury 0
     b enumerate_tuple_for_body@7
@@ -314,6 +317,7 @@ enumerate_tuple_for_header_1@9:
     // enumeration/contract.py:59
     // for index, item in uenumerate(tup):
     frame_dig -3
+    frame_bury 5
     intc_0 // 1
     frame_bury 0
     b enumerate_tuple_for_body@7
@@ -324,6 +328,7 @@ enumerate_tuple_for_header_3@5:
     // enumeration/contract.py:56
     // for item in tup:
     frame_dig -1
+    frame_bury 5
     b enumerate_tuple_for_body@1
 
 enumerate_tuple_for_header_2@4:
@@ -332,6 +337,7 @@ enumerate_tuple_for_header_2@4:
     // enumeration/contract.py:56
     // for item in tup:
     frame_dig -2
+    frame_bury 5
     b enumerate_tuple_for_body@1
 
 enumerate_tuple_for_header_1@3:
@@ -340,6 +346,7 @@ enumerate_tuple_for_header_1@3:
     // enumeration/contract.py:56
     // for item in tup:
     frame_dig -3
+    frame_bury 5
     b enumerate_tuple_for_body@1
 
 

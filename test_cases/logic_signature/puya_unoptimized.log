@@ -699,14 +699,10 @@ debug: Inserted assert_correct_asset_and_contd@4.ops[4]: 'l-store-copy tmp%10#0 
 debug: Replaced assert_correct_asset_and_contd@4.ops[7]: 'v-load tmp%10#0' with 'l-load tmp%10#0'
 debug: Inserted assert_correct_asset_and_contd@4.ops[2]: 'l-store-copy tmp%9#0 0'
 debug: Replaced assert_correct_asset_and_contd@4.ops[7]: 'v-load tmp%9#0' with 'l-load tmp%9#0'
-debug: Found 2 edge set/s for test_cases.logic_signature.signature.assert_correct_payment
-debug: Allocated 1 variable/s to x-stack: and_result%0#0
-debug: shared x-stack for assert_correct_payment_bool_true@2 -> assert_correct_payment_bool_merge@4: and_result%0#0
-debug: shared x-stack for assert_correct_payment_bool_false@3 -> assert_correct_payment_bool_merge@4: and_result%0#0
-debug: Found 2 edge set/s for test_cases.logic_signature.signature.assert_correct_asset
-debug: Allocated 1 variable/s to x-stack: and_result%0#0
-debug: shared x-stack for assert_correct_asset_bool_true@5 -> assert_correct_asset_bool_merge@7: and_result%0#0
-debug: shared x-stack for assert_correct_asset_bool_false@6 -> assert_correct_asset_bool_merge@7: and_result%0#0
+debug: test_cases.logic_signature.signature.assert_correct_payment f-stack entry: ['and_result%0#0']
+debug: test_cases.logic_signature.signature.assert_correct_payment f-stack on first store: []
+debug: test_cases.logic_signature.signature.assert_correct_asset f-stack entry: ['and_result%0#0']
+debug: test_cases.logic_signature.signature.assert_correct_asset f-stack on first store: []
 logic_signature/signature.py:5 debug: optimizing TEAL subroutine ops test_cases.logic_signature.signature.pre_approved_sale() -> uint64:
 logic_signature/signature.py:22 debug: optimizing TEAL subroutine ops test_cases.logic_signature.signature.assert_correct_payment(txn: uint64) -> void:
 logic_signature/signature.py:29 debug: optimizing TEAL subroutine ops test_cases.logic_signature.signature.assert_correct_asset(txn: uint64) -> void:
@@ -997,11 +993,8 @@ debug: Inserted check_sig_with_logic_sig_only_op_compiles_block@0.ops[1]: 'l-sto
 debug: Replaced check_sig_with_logic_sig_only_op_compiles_block@0.ops[3]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
 debug: Inserted check_sig_with_logic_sig_only_op_compiles_block@0.ops[6]: 'l-store-copy tmp%1#0 0'
 debug: Replaced check_sig_with_logic_sig_only_op_compiles_block@0.ops[8]: 'v-load tmp%1#0' with 'l-load tmp%1#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_check_sig_with_logic_sig_only_op_compiles_route@3 -> main_after_inlined_test_cases.logic_signature.compiled_logic_sig.CheckCompiledSig.__puya_arc4_router__@11: tmp%0#0
-debug: shared x-stack for main_after_if_else@10 -> main_after_inlined_test_cases.logic_signature.compiled_logic_sig.CheckCompiledSig.__puya_arc4_router__@11: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.logic_signature.compiled_logic_sig.CheckCompiledSig.__algopy_default_create@13 -> main_after_inlined_test_cases.logic_signature.compiled_logic_sig.CheckCompiledSig.__puya_arc4_router__@11: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops algopy.arc4.ARC4Contract.approval_program() -> uint64:
 logic_signature/compiled_logic_sig.py:16 debug: optimizing TEAL subroutine ops test_cases.logic_signature.compiled_logic_sig.CheckCompiledSig.check_sig_with_logic_sig_only_op_compiles() -> void:
 debug: optimizing TEAL subroutine blocks algopy.arc4.ARC4Contract.approval_program() -> uint64:

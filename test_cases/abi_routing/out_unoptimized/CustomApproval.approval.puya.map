@@ -3,7 +3,7 @@
   "sources": [
     "../custom_approval.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;AAOQ;;;AACO;;AAAsB;AAAtB;AAAP;;AAER;;;;;AAEW;;AAAoB;;AAApB;AAAA;;;AAA0B;;;AAAmC;;AAAR;AAA3B;AAA1B;;;AACK;;;;;;;;;;;;;;AAAJ;AACK;;;AAAT;AAAA;;AACG;;;AAEK;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AADJ;AAIJ;;AAAA;AAAA;AAER;;;AAEe;;AAAI;AAAJ;AAAP;AAnBR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;AAAA;;;;AAAA;;AAiBK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAjBL;;;AAAA;AAiBK;;;AAAA;AAAA;;;;;;AAAA;AAAA;AAAA;AAAA;;;;AAjBL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;;AAOQ;;;AACO;;AAAsB;AAAtB;AAAP;;AAER;;;;;AAEW;;AAAoB;;AAApB;AAAA;;;AAA0B;;;AAAmC;;AAAR;AAA3B;AAA1B;;;AACK;;;;;;;;;;;;;;AAAJ;AACK;;;AAAT;AAAA;;AACG;;;AAEK;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AADJ;AAIJ;;AAAA;AAAA;AAER;;;AAEe;;AAAI;AAAJ;AAAP;;;;;;AAnBR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;AAAA;;;;AAAA;;;;;;;AAiBK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAjBL;;;AAAA;AAiBK;;;AAAA;AAAA;;;;;;AAAA;AAAA;AAAA;AAAA;;;;;;AAjBL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -233,19 +233,23 @@
       "callsub": "algopy.arc4.ARC4Contract.approval_program",
       "op": "callsub algopy.arc4.ARC4Contract.approval_program",
       "defined_out": [
-        "result#0"
+        "tmp%5#0"
       ],
       "stack_out": [
         "result#0",
-        "result#0"
+        "tmp%5#0"
       ]
     },
     "67": {
       "op": "dup",
+      "defined_out": [
+        "result#0",
+        "result#0 (copy)"
+      ],
       "stack_out": [
         "result#0",
         "result#0",
-        "result#0"
+        "result#0 (copy)"
       ]
     },
     "68": {
@@ -352,334 +356,434 @@
     "193": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "algopy.arc4.ARC4Contract.approval_program_block@1",
+      "block": "algopy.arc4.ARC4Contract.approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "196": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "198": {
+      "block": "algopy.arc4.ARC4Contract.approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "195": {
+    "200": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "196": {
+    "201": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "197": {
+    "202": {
       "op": "bz algopy.arc4.ARC4Contract.approval_program_bare_routing@6",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "200": {
+    "205": {
       "block": "algopy.arc4.ARC4Contract.approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "203": {
+    "208": {
       "op": "pushbytes 0x03b5c0af // method \"add_one(uint64)uint64\"",
       "defined_out": [
         "Method(add_one(uint64)uint64)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(add_one(uint64)uint64)"
       ]
     },
-    "209": {
+    "214": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "Method(add_one(uint64)uint64)",
         "tmp%2#0"
       ]
     },
-    "210": {
+    "215": {
       "op": "match algopy.arc4.ARC4Contract.approval_program_add_one_route@3",
-      "stack_out": []
-    },
-    "214": {
-      "block": "algopy.arc4.ARC4Contract.approval_program_after_if_else@12",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "215": {
+    "219": {
+      "block": "algopy.arc4.ARC4Contract.approval_program_after_if_else@12",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__%0#0"
+      ]
+    },
+    "220": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "222": {
       "block": "algopy.arc4.ARC4Contract.approval_program_after_inlined_test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__@13",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "216": {
+    "224": {
+      "op": "swap"
+    },
+    "225": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "226": {
       "block": "algopy.arc4.ARC4Contract.approval_program_add_one_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "218": {
+    "228": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "219": {
+    "229": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "220": {
+    "230": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "221": {
+    "231": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "223": {
+    "233": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "224": {
+    "234": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "225": {
+    "235": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "226": {
+    "236": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "229": {
+    "239": {
       "op": "btoi",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "230": {
+    "240": {
       "callsub": "test_cases.abi_routing.custom_approval.CustomApproval.add_one",
       "op": "callsub add_one",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "233": {
+    "243": {
       "op": "itob",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "234": {
+    "244": {
       "op": "pushbytes 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0x151f7c75"
-      ]
-    },
-    "240": {
-      "op": "swap",
-      "stack_out": [
-        "0x151f7c75",
-        "tmp%9#0"
-      ]
-    },
-    "241": {
-      "op": "concat",
-      "defined_out": [
-        "tmp%10#0"
-      ],
-      "stack_out": [
-        "tmp%10#0"
-      ]
-    },
-    "242": {
-      "op": "log",
-      "stack_out": []
-    },
-    "243": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "tmp%0#0"
-      ]
-    },
-    "244": {
-      "op": "b algopy.arc4.ARC4Contract.approval_program_after_inlined_test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__@13"
-    },
-    "247": {
-      "block": "algopy.arc4.ARC4Contract.approval_program_bare_routing@6",
-      "stack_in": [],
-      "op": "txn OnCompletion",
-      "defined_out": [
-        "tmp%11#0"
-      ],
-      "stack_out": [
-        "tmp%11#0"
-      ]
-    },
-    "249": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%11#0"
-      ],
-      "stack_out": [
-        "tmp%11#0",
-        "0"
       ]
     },
     "250": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
+        "0x151f7c75",
+        "tmp%9#0"
+      ]
+    },
+    "251": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%10#0"
+      ]
+    },
+    "252": {
+      "op": "log",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "253": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__%0#0"
+      ]
+    },
+    "254": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "256": {
+      "op": "b algopy.arc4.ARC4Contract.approval_program_after_inlined_test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__@13"
+    },
+    "259": {
+      "block": "algopy.arc4.ARC4Contract.approval_program_bare_routing@6",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%11#0"
+      ]
+    },
+    "261": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%11#0",
+        "0"
+      ]
+    },
+    "262": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%11#0"
       ]
     },
-    "251": {
+    "263": {
       "op": "match algopy.arc4.ARC4Contract.approval_program___algopy_default_create@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "255": {
+    "267": {
       "block": "algopy.arc4.ARC4Contract.approval_program_switch_case_next@11",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b algopy.arc4.ARC4Contract.approval_program_after_if_else@12"
     },
-    "258": {
+    "270": {
       "block": "algopy.arc4.ARC4Contract.approval_program___algopy_default_create@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "260": {
+    "272": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "0"
       ]
     },
-    "261": {
+    "273": {
       "op": "==",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "262": {
+    "274": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "263": {
-      "block": "algopy.arc4.ARC4Contract.approval_program_after_inlined_test_cases.abi_routing.custom_approval.CustomApproval.__algopy_default_create@9",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "264": {
+    "275": {
+      "block": "algopy.arc4.ARC4Contract.approval_program_after_inlined_test_cases.abi_routing.custom_approval.CustomApproval.__algopy_default_create@9",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__%0#0"
+      ]
+    },
+    "276": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "278": {
       "op": "b algopy.arc4.ARC4Contract.approval_program_after_inlined_test_cases.abi_routing.custom_approval.CustomApproval.__puya_arc4_router__@13"
     },
-    "267": {
+    "281": {
       "subroutine": "algopy._contract.Contract.__init__",
       "params": {},
       "block": "algopy._contract.Contract.__init___block@0",

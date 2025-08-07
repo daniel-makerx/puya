@@ -28,9 +28,7 @@
         "i_note#0"
       ],
       "op": "intc_0 // 0",
-      "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_2#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i_note#0",
         "app_params%%param_ApplicationArgs_idx_2#0"
@@ -38,11 +36,7 @@
     },
     "19": {
       "op": "dupn 2",
-      "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i_note#0",
         "app_params%%param_ApplicationArgs_idx_2#0",
@@ -52,12 +46,7 @@
     },
     "21": {
       "op": "pushbytes 0x",
-      "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i_note#0",
         "app_params%%param_ApplicationArgs_idx_2#0",
@@ -68,13 +57,7 @@
     },
     "23": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i_note#0",
         "app_params%%param_ApplicationArgs_idx_2#0",
@@ -110,14 +93,6 @@
     },
     "26": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0",
-        "i#0"
-      ],
       "stack_out": [
         "i_note#0",
         "app_params%%param_ApplicationArgs_idx_2#0",
@@ -307,7 +282,7 @@
       "op": "extract3",
       "defined_out": [
         "i#0",
-        "i_note#0"
+        "tmp%0#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -318,14 +293,13 @@
         "app_params%%ApplicationArgs_length#0",
         "i#0",
         "i#0",
-        "i_note#0"
+        "tmp%0#0"
       ]
     },
     "48": {
       "op": "bury 8",
       "defined_out": [
-        "i#0",
-        "i_note#0"
+        "i#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -342,8 +316,7 @@
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
-        "i#0",
-        "i_note#0"
+        "i#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -362,8 +335,7 @@
       "defined_out": [
         "1",
         "2",
-        "i#0",
-        "i_note#0"
+        "i#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -384,8 +356,7 @@
         "1",
         "2",
         "3",
-        "i#0",
-        "i_note#0"
+        "i#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1120,7 +1091,7 @@
       ],
       "op": "dig 6",
       "defined_out": [
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1130,13 +1101,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ]
     },
     "137": {
       "op": "bury 3",
       "defined_out": [
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1151,8 +1122,8 @@
     "139": {
       "op": "pushbytes 0x33",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "0x33",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1162,14 +1133,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_ApplicationArgs_idx_0#0"
+        "0x33"
       ]
     },
     "142": {
       "op": "bury 4",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1184,9 +1154,8 @@
     "144": {
       "op": "bytec_2 // 0x32",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_Note_idx_0#0"
+        "0x32",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1196,15 +1165,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_ApplicationArgs_idx_1#0"
+        "0x32"
       ]
     },
     "145": {
       "op": "bury 5",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1219,10 +1186,8 @@
     "147": {
       "op": "bytec_0 // 0x31",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0"
+        "0x31",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1232,16 +1197,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_ApplicationArgs_idx_2#0"
+        "0x31"
       ]
     },
     "148": {
       "op": "bury 6",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1256,11 +1218,8 @@
     "150": {
       "op": "intc_3 // 3",
       "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0"
+        "3",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1270,17 +1229,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%ApplicationArgs_length#0"
+        "3"
       ]
     },
     "151": {
       "op": "bury 2",
       "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_ApplicationArgs_idx_2#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1308,7 +1263,7 @@
       ],
       "op": "dig 6",
       "defined_out": [
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1318,13 +1273,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ]
     },
     "158": {
       "op": "bury 3",
       "defined_out": [
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1339,8 +1294,8 @@
     "160": {
       "op": "bytec_2 // 0x32",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "0x32",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1350,14 +1305,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_ApplicationArgs_idx_0#0"
+        "0x32"
       ]
     },
     "161": {
       "op": "bury 4",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1372,9 +1326,8 @@
     "163": {
       "op": "bytec_0 // 0x31",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_Note_idx_0#0"
+        "0x31",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1384,15 +1337,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_ApplicationArgs_idx_1#0"
+        "0x31"
       ]
     },
     "164": {
       "op": "bury 5",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1407,10 +1358,8 @@
     "166": {
       "op": "intc_2 // 2",
       "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_Note_idx_0#0"
+        "2",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1420,16 +1369,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%ApplicationArgs_length#0"
+        "2"
       ]
     },
     "167": {
       "op": "bury 2",
       "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_ApplicationArgs_idx_1#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1457,7 +1403,7 @@
       ],
       "op": "dig 6",
       "defined_out": [
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1467,13 +1413,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ]
     },
     "174": {
       "op": "bury 3",
       "defined_out": [
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1488,8 +1434,8 @@
     "176": {
       "op": "bytec_0 // 0x31",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "0x31",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1499,14 +1445,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%param_ApplicationArgs_idx_0#0"
+        "0x31"
       ]
     },
     "177": {
       "op": "bury 4",
       "defined_out": [
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1521,9 +1466,8 @@
     "179": {
       "op": "intc_1 // 1",
       "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "1",
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",
@@ -1533,15 +1477,13 @@
         "app_params%%param_Note_idx_0#0",
         "app_params%%ApplicationArgs_length#0",
         "i#0",
-        "app_params%%ApplicationArgs_length#0"
+        "1"
       ]
     },
     "180": {
       "op": "bury 2",
       "defined_out": [
-        "app_params%%ApplicationArgs_length#0",
-        "app_params%%param_ApplicationArgs_idx_0#0",
-        "app_params%%param_Note_idx_0#0"
+        "i_note#0"
       ],
       "stack_out": [
         "i_note#0",

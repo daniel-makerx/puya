@@ -2037,32 +2037,12 @@ debug: Inserted approval_program_after_inlined_examples.amm.contract.ConstantPro
 debug: Replaced approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__algopy_default_create@13.ops[3]: 'v-load examples.amm.contract.ConstantProductAMM.__puya_arc4_router__%0#0' with 'l-load examples.amm.contract.ConstantProductAMM.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@16.ops[1]: 'l-store-copy examples.amm.contract.ConstantProductAMM.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@16.ops[3]: 'v-load examples.amm.contract.ConstantProductAMM.__puya_arc4_router__%0#0' with 'l-load examples.amm.contract.ConstantProductAMM.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for examples.amm.contract.ConstantProductAMM.__algopy_entrypoint_with_init
-debug: Found 4 edge set/s for examples.amm.contract.tokens_to_mint
-debug: Allocated 2 variable/s to x-stack: and_result%0#0, issued#0
-debug: shared x-stack for tokens_to_mint_bool_true@2 -> tokens_to_mint_bool_merge@4: and_result%0#0
-debug: shared x-stack for tokens_to_mint_bool_false@3 -> tokens_to_mint_bool_merge@4: and_result%0#0
-debug: shared x-stack for tokens_to_mint_after_if_else@6 -> tokens_to_mint_if_body@7: issued#0
-debug: shared x-stack for tokens_to_mint_after_if_else@6 -> tokens_to_mint_else_body@8: issued#0
-debug: Found 1 edge set/s for examples.amm.contract.do_asset_transfer
-debug: Found 2 edge set/s for examples.amm.contract.ConstantProductAMM.swap
-debug: Allocated 1 variable/s to x-stack: out_supply#0
-debug: shared x-stack for swap_switch_case_0@1 -> swap_switch_case_next@4: out_supply#0
-debug: shared x-stack for swap_switch_case_1@2 -> swap_switch_case_next@4: out_supply#0
-debug: Found 1 edge set/s for examples.amm.contract.ConstantProductAMM._create_pool_token
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_set_governor_route@3 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_bootstrap_route@4 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_mint_route@5 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_burn_route@6 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_swap_route@7 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__algopy_default_create@13 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@16 -> approval_program_after_inlined_examples.amm.contract.ConstantProductAMM.__puya_arc4_router__@17: tmp%0#0
-debug: examples.amm.contract.tokens_to_mint f-stack entry: ['a_ratio#0', 'b_ratio#0']
+debug: examples.amm.contract.tokens_to_mint f-stack entry: ['a_ratio#0', 'and_result%0#0', 'b_ratio#0', 'issued#0']
 debug: examples.amm.contract.tokens_to_mint f-stack on first store: []
-debug: examples.amm.contract.ConstantProductAMM.swap f-stack entry: ['in_supply#0', 'out_asset#0']
+debug: examples.amm.contract.ConstantProductAMM.swap f-stack entry: ['in_supply#0', 'out_asset#0', 'out_supply#0']
 debug: examples.amm.contract.ConstantProductAMM.swap f-stack on first store: []
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops examples.amm.contract.ConstantProductAMM.__algopy_entrypoint_with_init() -> uint64:
 amm/contract.py:325 debug: optimizing TEAL subroutine ops examples.amm.contract.tokens_to_mint(pool_balance: uint64, a_balance: uint64, b_balance: uint64, a_amount: uint64, b_amount: uint64) -> uint64:
 amm/contract.py:346 debug: optimizing TEAL subroutine ops examples.amm.contract.tokens_to_burn(pool_balance: uint64, supply: uint64, amount: uint64) -> uint64:

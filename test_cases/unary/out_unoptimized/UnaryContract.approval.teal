@@ -46,7 +46,7 @@ uint_unary_for_body@1:
     // unary/contract.py:32
     // assert ~(MAX_UINT64 - i) == i, "~ uint"
     intc_2 // 18446744073709551615
-    swap
+    frame_dig 1
     dup
     cover 2
     -
@@ -71,6 +71,7 @@ uint_unary_for_header_3@5:
     // # test ~
     // for i in (UInt64(1), UInt64(2), UInt64(150), UInt64(MAX_UINT64)):
     intc_2 // 18446744073709551615
+    frame_bury 1
     b uint_unary_for_body@1
 
 uint_unary_for_header_2@4:
@@ -80,6 +81,7 @@ uint_unary_for_header_2@4:
     // # test ~
     // for i in (UInt64(1), UInt64(2), UInt64(150), UInt64(MAX_UINT64)):
     pushint 150 // 150
+    frame_bury 1
     b uint_unary_for_body@1
 
 uint_unary_for_header_1@3:
@@ -89,6 +91,7 @@ uint_unary_for_header_1@3:
     // # test ~
     // for i in (UInt64(1), UInt64(2), UInt64(150), UInt64(MAX_UINT64)):
     intc_3 // 2
+    frame_bury 1
     b uint_unary_for_body@1
 
 

@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;AAKA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;;AAAA;AAAA;AAAA;;;;;;;AAQK;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;AAKA;;AAAA;AAAA;AAAA;;;AAAA;;;;;;;AAAA;;AAAA;AAAA;AAAA;;;;;;;AAQK;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -69,150 +69,212 @@
     "18": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "21": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "23": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "20": {
+    "25": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "21": {
+    "26": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "22": {
+    "27": {
       "op": "bz approval_program_bare_routing@3",
-      "stack_out": []
-    },
-    "25": {
-      "block": "approval_program_after_if_else@7",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "26": {
+    "30": {
+      "block": "approval_program_after_if_else@7",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "31": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "33": {
       "block": "approval_program_after_inlined_test_cases.state_totals.contract.Contract.__puya_arc4_router__@8",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "27": {
+    "35": {
+      "op": "swap"
+    },
+    "36": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "37": {
       "block": "approval_program_bare_routing@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "29": {
+    "39": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "0"
       ]
     },
-    "30": {
+    "40": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%2#0"
       ]
     },
-    "31": {
+    "41": {
       "op": "match approval_program_create@4",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "35": {
+    "45": {
       "block": "approval_program_switch_case_next@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@7"
     },
-    "38": {
+    "48": {
       "block": "approval_program_create@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "40": {
+    "50": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "0"
       ]
     },
-    "41": {
+    "51": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "42": {
+    "52": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "43": {
-      "callsub": "test_cases.state_totals.contract.Contract.create",
-      "op": "callsub create"
-    },
-    "46": {
-      "op": "pushint 1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "48": {
+    "53": {
+      "callsub": "test_cases.state_totals.contract.Contract.create",
+      "op": "callsub create"
+    },
+    "56": {
+      "op": "pushint 1 // 1",
+      "defined_out": [
+        "test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "58": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "60": {
       "op": "b approval_program_after_inlined_test_cases.state_totals.contract.Contract.__puya_arc4_router__@8"
     }
   }

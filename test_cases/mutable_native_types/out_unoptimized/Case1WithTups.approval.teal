@@ -896,6 +896,8 @@ _check_owner_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_1 // ""
 
 approval_program_block@0:
 
@@ -933,8 +935,11 @@ approval_program_after_if_else@22:
     // mutable_native_types/case1_with_tups.py:41
     // class Case1WithTups(arc4.ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_get_all_tups_route@13:
@@ -954,6 +959,7 @@ approval_program_get_all_tups_route@13:
     concat
     log
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_get_3_tups_route@12:
@@ -979,6 +985,7 @@ approval_program_get_3_tups_route@12:
     concat
     log
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_set_b_route@11:
@@ -1000,6 +1007,7 @@ approval_program_set_b_route@11:
     // @arc4.abimethod()
     callsub set_b
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_set_a_route@10:
@@ -1021,6 +1029,7 @@ approval_program_set_a_route@10:
     // @arc4.abimethod()
     callsub set_a
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_add_fixed_tups_route@9:
@@ -1041,6 +1050,7 @@ approval_program_add_fixed_tups_route@9:
     // @arc4.abimethod()
     callsub add_fixed_tups
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_add_many_tups_route@8:
@@ -1061,6 +1071,7 @@ approval_program_add_many_tups_route@8:
     // @arc4.abimethod()
     callsub add_many_tups
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_sum_route@7:
@@ -1081,6 +1092,7 @@ approval_program_sum_route@7:
     concat
     log
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_get_tup_route@6:
@@ -1114,6 +1126,7 @@ approval_program_get_tup_route@6:
     concat
     log
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_add_tup_route@5:
@@ -1144,6 +1157,7 @@ approval_program_add_tup_route@5:
     // @arc4.abimethod()
     callsub add_tup
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_num_tups_route@4:
@@ -1164,6 +1178,7 @@ approval_program_num_tups_route@4:
     concat
     log
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_create_box_route@3:
@@ -1179,6 +1194,7 @@ approval_program_create_box_route@3:
     assert // can only call when not creating
     callsub create_box
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23
 
 approval_program_bare_routing@16:
@@ -1204,4 +1220,5 @@ approval_program_block@18:
 
 approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__algopy_default_create@19:
     intc_2 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.mutable_native_types.case1_with_tups.Case1WithTups.__puya_arc4_router__@23

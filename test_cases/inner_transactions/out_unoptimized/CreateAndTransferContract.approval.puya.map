@@ -3,7 +3,7 @@
   "sources": [
     "../asset_transfer.py"
   ],
-  "mappings": ";;;;;;;AASA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;AAAA;;;;AAAA;;AACK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AAKY;AAKY;;AACC;;;;;AAFA;;;AADC;;;;;;;AADC;;;;;;;;AADL;;;AADV;;;;AAAA;;;AAAA;AAAA;;AAaJ;AACiB;AAAA;;AAAA;AAAA;AACE;;AAEJ;;;AADE;;;;;;;AAHjB;;;;AAAA;;;AAAA;",
+  "mappings": ";;;;;;;;;AASA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;AAAA;;;;AAAA;;;;;AACK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AAKY;AAKY;;AACC;;;;;AAFA;;;AADC;;;;;;;AADC;;;;;;;;AADL;;;AADV;;;;AAAA;;;AAAA;AAAA;;AAaJ;AACiB;AAAA;;AAAA;AAAA;AACE;;AAEJ;;;AADE;;;;;;;AAHjB;;;;AAAA;;;AAAA;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -14,275 +14,362 @@
       "op": "intcblock 0 1 1000"
     },
     "7": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "9": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "9": {
+    "11": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "10": {
+    "12": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "11": {
+    "13": {
       "op": "bz main_bare_routing@6",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "14": {
+    "16": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "17": {
+    "19": {
       "op": "pushbytes 0x48e9ed7c // method \"create_and_transfer()void\"",
       "defined_out": [
         "Method(create_and_transfer()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_and_transfer()void)"
       ]
     },
-    "23": {
+    "25": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "Method(create_and_transfer()void)",
         "tmp%2#0"
       ]
     },
-    "24": {
+    "26": {
       "op": "match main_create_and_transfer_route@3",
-      "stack_out": []
-    },
-    "28": {
-      "block": "main_after_if_else@10",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "29": {
+    "30": {
+      "block": "main_after_if_else@10",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "31": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "33": {
       "block": "main_after_inlined_test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__@11",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "30": {
+    "34": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "35": {
       "block": "main_create_and_transfer_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "32": {
+    "37": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "33": {
+    "38": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "34": {
+    "39": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "35": {
+    "40": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "37": {
+    "42": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "38": {
+    "43": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "39": {
+    "44": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "40": {
-      "callsub": "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.create_and_transfer",
-      "op": "callsub create_and_transfer"
-    },
-    "43": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "44": {
+    "45": {
+      "callsub": "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.create_and_transfer",
+      "op": "callsub create_and_transfer"
+    },
+    "48": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "49": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "51": {
       "op": "b main_after_inlined_test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__@11"
     },
-    "47": {
+    "54": {
       "block": "main_bare_routing@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "49": {
+    "56": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "0"
       ]
     },
-    "50": {
+    "57": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%7#0"
       ]
     },
-    "51": {
+    "58": {
       "op": "match main___algopy_default_create@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "55": {
+    "62": {
       "block": "main_switch_case_next@9",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b main_after_if_else@10"
     },
-    "58": {
+    "65": {
       "block": "main___algopy_default_create@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "60": {
+    "67": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "0"
       ]
     },
-    "61": {
+    "68": {
       "op": "==",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "62": {
+    "69": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "63": {
-      "block": "main_after_inlined_test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__algopy_default_create@13",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "64": {
+    "70": {
+      "block": "main_after_inlined_test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__algopy_default_create@13",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "71": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "73": {
       "op": "b main_after_inlined_test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.__puya_arc4_router__@11"
     },
-    "67": {
+    "76": {
       "subroutine": "test_cases.inner_transactions.asset_transfer.CreateAndTransferContract.create_and_transfer",
       "params": {},
       "block": "create_and_transfer_block@0",
       "stack_in": [],
       "op": "itxn_begin"
     },
-    "68": {
+    "77": {
       "op": "global CurrentApplicationAddress",
       "defined_out": [
         "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0"
@@ -291,7 +378,7 @@
         "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0"
       ]
     },
-    "70": {
+    "79": {
       "op": "dup",
       "defined_out": [
         "inner_txn_params%0%%param_ConfigAssetClawback_idx_0#0",
@@ -302,17 +389,17 @@
         "inner_txn_params%0%%param_ConfigAssetClawback_idx_0#0"
       ]
     },
-    "71": {
+    "80": {
       "op": "itxn_field ConfigAssetClawback",
       "stack_out": [
         "inner_txn_params%0%%param_ConfigAssetManager_idx_0#0"
       ]
     },
-    "73": {
+    "82": {
       "op": "itxn_field ConfigAssetManager",
       "stack_out": []
     },
-    "75": {
+    "84": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -321,11 +408,11 @@
         "0"
       ]
     },
-    "76": {
+    "85": {
       "op": "itxn_field ConfigAssetDecimals",
       "stack_out": []
     },
-    "78": {
+    "87": {
       "op": "pushbytes \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -334,11 +421,11 @@
         "\"TST\""
       ]
     },
-    "83": {
+    "92": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": []
     },
-    "85": {
+    "94": {
       "op": "pushbytes \"test\"",
       "defined_out": [
         "\"test\""
@@ -347,11 +434,11 @@
         "\"test\""
       ]
     },
-    "91": {
+    "100": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": []
     },
-    "93": {
+    "102": {
       "op": "intc_2 // 1000",
       "defined_out": [
         "1000"
@@ -360,11 +447,11 @@
         "1000"
       ]
     },
-    "94": {
+    "103": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": []
     },
-    "96": {
+    "105": {
       "op": "pushint 3 // acfg",
       "defined_out": [
         "acfg"
@@ -373,26 +460,26 @@
         "acfg"
       ]
     },
-    "98": {
+    "107": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "100": {
+    "109": {
       "op": "intc_0 // 0",
       "stack_out": [
         "0"
       ]
     },
-    "101": {
+    "110": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "103": {
+    "112": {
       "block": "create_and_transfer_next_txn@1",
       "stack_in": [],
       "op": "itxn_submit"
     },
-    "104": {
+    "113": {
       "op": "itxn CreatedAssetID",
       "defined_out": [
         "new_asset#0"
@@ -401,10 +488,10 @@
         "new_asset#0"
       ]
     },
-    "106": {
+    "115": {
       "op": "itxn_begin"
     },
-    "107": {
+    "116": {
       "op": "dup",
       "defined_out": [
         "new_asset#0",
@@ -415,7 +502,7 @@
         "new_asset#0 (copy)"
       ]
     },
-    "108": {
+    "117": {
       "op": "asset_params_get AssetCreator",
       "defined_out": [
         "check%0#0",
@@ -428,26 +515,26 @@
         "check%0#0"
       ]
     },
-    "110": {
+    "119": {
       "error": "asset exists",
       "op": "assert // asset exists",
+      "stack_out": [
+        "new_asset#0",
+        "value%0#0"
+      ]
+    },
+    "120": {
+      "op": "swap",
       "defined_out": [
         "inner_txn_params%1%%param_AssetSender_idx_0#0",
         "new_asset#0"
       ],
       "stack_out": [
-        "new_asset#0",
-        "inner_txn_params%1%%param_AssetSender_idx_0#0"
-      ]
-    },
-    "111": {
-      "op": "swap",
-      "stack_out": [
         "inner_txn_params%1%%param_AssetSender_idx_0#0",
         "new_asset#0"
       ]
     },
-    "112": {
+    "121": {
       "op": "global CurrentApplicationAddress",
       "defined_out": [
         "inner_txn_params%1%%param_AssetReceiver_idx_0#0",
@@ -460,7 +547,7 @@
         "inner_txn_params%1%%param_AssetReceiver_idx_0#0"
       ]
     },
-    "114": {
+    "123": {
       "op": "swap",
       "defined_out": [
         "inner_txn_params%1%%param_AssetReceiver_idx_0#0",
@@ -473,14 +560,14 @@
         "inner_txn_params%1%%param_XferAsset_idx_0#0"
       ]
     },
-    "115": {
+    "124": {
       "op": "itxn_field XferAsset",
       "stack_out": [
         "inner_txn_params%1%%param_AssetSender_idx_0#0",
         "inner_txn_params%1%%param_AssetReceiver_idx_0#0"
       ]
     },
-    "117": {
+    "126": {
       "op": "intc_2 // 1000",
       "defined_out": [
         "1000",
@@ -493,24 +580,24 @@
         "1000"
       ]
     },
-    "118": {
+    "127": {
       "op": "itxn_field AssetAmount",
       "stack_out": [
         "inner_txn_params%1%%param_AssetSender_idx_0#0",
         "inner_txn_params%1%%param_AssetReceiver_idx_0#0"
       ]
     },
-    "120": {
+    "129": {
       "op": "itxn_field AssetReceiver",
       "stack_out": [
         "inner_txn_params%1%%param_AssetSender_idx_0#0"
       ]
     },
-    "122": {
+    "131": {
       "op": "itxn_field AssetSender",
       "stack_out": []
     },
-    "124": {
+    "133": {
       "op": "pushint 4 // axfer",
       "defined_out": [
         "axfer"
@@ -519,11 +606,11 @@
         "axfer"
       ]
     },
-    "126": {
+    "135": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "128": {
+    "137": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -532,16 +619,16 @@
         "0"
       ]
     },
-    "129": {
+    "138": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "131": {
+    "140": {
       "block": "create_and_transfer_next_txn@2",
       "stack_in": [],
       "op": "itxn_submit"
     },
-    "132": {
+    "141": {
       "retsub": true,
       "op": "retsub"
     }

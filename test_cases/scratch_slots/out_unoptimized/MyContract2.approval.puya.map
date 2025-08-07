@@ -143,9 +143,7 @@
     },
     "43": {
       "op": "pushint 3 // 3",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0"
       ]

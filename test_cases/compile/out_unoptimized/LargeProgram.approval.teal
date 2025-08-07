@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    pushbytes ""
 
 main_block@0:
 
@@ -32,8 +33,10 @@ main_after_if_else@11:
     // compile/apps.py:37
     // class LargeProgram(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12:
+    dup
     return
 
 main_delete_route@4:
@@ -49,6 +52,7 @@ main_delete_route@4:
     assert // can only call when not creating
     callsub delete
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12
 
 main_get_big_bytes_length_route@3:
@@ -69,6 +73,7 @@ main_get_big_bytes_length_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12
 
 main_bare_routing@7:
@@ -94,6 +99,7 @@ main_block@13:
 
 main_after_inlined_test_cases.compile.apps.LargeProgram.__algopy_default_create@14:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.compile.apps.LargeProgram.__puya_arc4_router__@12
 
 

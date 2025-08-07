@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;AAeK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAfL;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAeK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;;AAdA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AAAA;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;;AAAA;;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACK;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;;AAAA;;AAAA;;AAAA;;AAAA;AAAA;;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;;AAAL;;;AAUQ;;AAAA;;AAAA;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AACO;AAAA;;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAP;AACA;AAAA;;AAAA;;AAAA;;AAAA;AAER;;;AAIe;;AAAA;AAAwB;AAAxB;AAAP;AACO;;AAAA;AAAwB;AAAxB;AAAP;AACA;;AAAA;;AAAA",
+  "mappings": ";;;;;;;;;;;;;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;;;;AAeK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAfL;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAeK;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;AAdA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AAAA;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;;AAAA;;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACK;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;;AAAA;;AAAA;;AAAA;;AAAA;AAAA;;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;;;;;;;AAAL;;;AAUQ;;AAAA;;AAAA;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AAAA;;AACO;AAAA;;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AAAA;AAAP;AACA;AAAA;;AAAA;;AAAA;;AAAA;AAER;;;AAIe;;AAAA;AAAwB;AAAxB;AAAP;AACO;;AAAA;AAAwB;AAAxB;AAAP;AACA;;AAAA;;AAAA",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -17,63 +17,80 @@
       "op": "bytecblock 0x 0x151f7c75"
     },
     "15": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "16": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "17": {
+    "18": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "18": {
+    "19": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "19": {
+    "20": {
       "op": "bz main_bare_routing@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "22": {
+    "23": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "25": {
+    "26": {
       "op": "pushbytes 0xfb716652 // method \"create(bool,uint64,byte[],uint512,string,(bool,uint64,byte[],uint512,string))(bool,uint64,byte[],uint512,string)\"",
       "defined_out": [
         "Method(create(bool,uint64,byte[],uint512,string,(bool,uint64,byte[],uint512,string))(bool,uint64,byte[],uint512,string))",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create(bool,uint64,byte[],uint512,string,(bool,uint64,byte[],uint512,string))(bool,uint64,byte[],uint512,string))"
       ]
     },
-    "31": {
+    "32": {
       "op": "pushbytes 0x7ea64078 // method \"tuple_of_arc4((uint8,address))(uint8,address)\"",
       "defined_out": [
         "Method(create(bool,uint64,byte[],uint512,string,(bool,uint64,byte[],uint512,string))(bool,uint64,byte[],uint512,string))",
@@ -81,142 +98,182 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create(bool,uint64,byte[],uint512,string,(bool,uint64,byte[],uint512,string))(bool,uint64,byte[],uint512,string))",
         "Method(tuple_of_arc4((uint8,address))(uint8,address))"
       ]
     },
-    "37": {
+    "38": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "Method(create(bool,uint64,byte[],uint512,string,(bool,uint64,byte[],uint512,string))(bool,uint64,byte[],uint512,string))",
         "Method(tuple_of_arc4((uint8,address))(uint8,address))",
         "tmp%2#0"
       ]
     },
-    "39": {
+    "40": {
       "op": "match main_create_route@3 main_tuple_of_arc4_route@4",
-      "stack_out": []
-    },
-    "45": {
-      "block": "main_after_if_else@8",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "46": {
+      "block": "main_after_if_else@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "47": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "49": {
       "block": "main_after_inlined_test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__@9",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "47": {
+    "50": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "51": {
       "block": "main_tuple_of_arc4_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0"
       ]
     },
-    "49": {
+    "53": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0",
         "NoOp"
       ]
     },
-    "50": {
+    "54": {
       "op": "==",
       "defined_out": [
         "tmp%25#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%25#0"
       ]
     },
-    "51": {
+    "55": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "52": {
+    "56": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0"
       ]
     },
-    "54": {
+    "58": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0",
         "0"
       ]
     },
-    "55": {
+    "59": {
       "op": "!=",
       "defined_out": [
         "tmp%27#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%27#0"
       ]
     },
-    "56": {
+    "60": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "57": {
+    "61": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint8,uint8[32])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0"
       ]
     },
-    "60": {
+    "64": {
       "op": "dup",
       "defined_out": [
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0 (copy)"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0 (copy)"
       ]
     },
-    "61": {
+    "65": {
       "op": "intc_0 // 0",
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0 (copy)",
         "0"
       ]
     },
-    "62": {
+    "66": {
       "op": "intc_1 // 1",
       "defined_out": [
         "0",
@@ -225,39 +282,43 @@
         "reinterpret_Encoded(uint8,uint8[32])%0#0 (copy)"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0 (copy)",
         "0",
         "1"
       ]
     },
-    "63": {
+    "67": {
       "op": "extract3",
       "defined_out": [
         "aggregate%extract%2#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "aggregate%extract%2#0"
       ]
     },
-    "64": {
+    "68": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%extract%2#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0"
       ]
     },
-    "65": {
+    "69": {
       "op": "intc_1 // 1",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%extract%2#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "1"
       ]
     },
-    "66": {
+    "70": {
       "op": "intc_3 // 32",
       "defined_out": [
         "1",
@@ -266,24 +327,26 @@
         "reinterpret_Encoded(uint8,uint8[32])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "aggregate%extract%2#0",
         "reinterpret_Encoded(uint8,uint8[32])%0#0",
         "1",
         "32"
       ]
     },
-    "67": {
+    "71": {
       "op": "extract3",
       "defined_out": [
         "tmp%28#0",
         "tmp%29#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "tmp%29#0"
       ]
     },
-    "68": {
+    "72": {
       "callsub": "test_cases.avm_types_in_abi.contract.TestContract.tuple_of_arc4",
       "op": "callsub tuple_of_arc4",
       "defined_out": [
@@ -291,18 +354,20 @@
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%30#0",
         "tmp%31#0"
       ]
     },
-    "71": {
+    "75": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0",
         "tmp%30#0"
       ]
     },
-    "72": {
+    "76": {
       "op": "bytec_0 // 0x",
       "defined_out": [
         "0x",
@@ -310,207 +375,242 @@
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0",
         "tmp%30#0",
         "0x"
       ]
     },
-    "73": {
+    "77": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0",
         "0x",
         "tmp%30#0"
       ]
     },
-    "74": {
+    "78": {
       "op": "concat",
       "defined_out": [
         "aggregate%head%5#0",
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0",
         "aggregate%head%5#0"
       ]
     },
-    "75": {
+    "79": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%head%5#0",
         "tmp%31#0"
       ]
     },
-    "76": {
+    "80": {
       "op": "concat",
       "defined_out": [
         "tmp%32#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%32#0"
       ]
     },
-    "77": {
+    "81": {
       "op": "bytec_1 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%32#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%32#0",
         "0x151f7c75"
       ]
     },
-    "78": {
+    "82": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%32#0"
       ]
     },
-    "79": {
+    "83": {
       "op": "concat",
       "defined_out": [
         "tmp%33#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%33#0"
       ]
     },
-    "80": {
+    "84": {
       "op": "log",
-      "stack_out": []
-    },
-    "81": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "82": {
+    "85": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "86": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "88": {
       "op": "b main_after_inlined_test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__@9"
     },
-    "85": {
+    "91": {
       "block": "main_create_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "87": {
+    "93": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "88": {
+    "94": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "89": {
+    "95": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "90": {
+    "96": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "92": {
+    "98": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "93": {
+    "99": {
       "op": "==",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "94": {
+    "100": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "95": {
+    "101": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(bool8)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(bool8)%0#0"
       ]
     },
-    "98": {
+    "104": {
       "op": "intc_0 // 0",
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(bool8)%0#0",
         "0"
       ]
     },
-    "99": {
+    "105": {
       "op": "getbit",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "100": {
+    "106": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(uint64)%0#0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "103": {
+    "109": {
       "op": "btoi",
       "defined_out": [
         "tmp%7#0",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0"
       ]
     },
-    "104": {
+    "110": {
       "op": "txna ApplicationArgs 3",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%0#0",
@@ -518,12 +618,13 @@
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "reinterpret_Encoded(len+uint8[])%0#0"
       ]
     },
-    "107": {
+    "113": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%7#0",
@@ -531,12 +632,13 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0"
       ]
     },
-    "110": {
+    "116": {
       "op": "txna ApplicationArgs 4",
       "defined_out": [
         "tmp%10#0",
@@ -545,13 +647,14 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
         "tmp%10#0"
       ]
     },
-    "113": {
+    "119": {
       "op": "txna ApplicationArgs 5",
       "defined_out": [
         "reinterpret_Encoded(len+utf8[])%0#0",
@@ -561,6 +664,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -568,7 +672,7 @@
         "reinterpret_Encoded(len+utf8[])%0#0"
       ]
     },
-    "116": {
+    "122": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%10#0",
@@ -578,6 +682,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -585,7 +690,7 @@
         "tmp%11#0"
       ]
     },
-    "119": {
+    "125": {
       "op": "txna ApplicationArgs 6",
       "defined_out": [
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0",
@@ -596,6 +701,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -604,7 +710,7 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "122": {
+    "128": {
       "op": "dup",
       "defined_out": [
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0",
@@ -616,6 +722,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -625,9 +732,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "123": {
+    "129": {
       "op": "intc_0 // 0",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -638,7 +746,7 @@
         "0"
       ]
     },
-    "124": {
+    "130": {
       "op": "getbit",
       "defined_out": [
         "aggregate%get_bit%1#0",
@@ -650,6 +758,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -659,9 +768,10 @@
         "aggregate%get_bit%1#0"
       ]
     },
-    "125": {
+    "131": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -671,9 +781,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "126": {
+    "132": {
       "op": "dup",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -684,7 +795,7 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "127": {
+    "133": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -698,6 +809,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -709,7 +821,7 @@
         "1"
       ]
     },
-    "128": {
+    "134": {
       "op": "pushint 8 // 8",
       "defined_out": [
         "1",
@@ -724,6 +836,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -736,7 +849,7 @@
         "8"
       ]
     },
-    "130": {
+    "136": {
       "op": "extract3",
       "defined_out": [
         "aggregate%extract%0#0",
@@ -749,6 +862,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -759,7 +873,7 @@
         "aggregate%extract%0#0"
       ]
     },
-    "131": {
+    "137": {
       "op": "btoi",
       "defined_out": [
         "aggregate%get_bit%1#0",
@@ -772,6 +886,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -782,9 +897,10 @@
         "aggregate%item1%0#0"
       ]
     },
-    "132": {
+    "138": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -795,9 +911,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "133": {
+    "139": {
       "op": "dup",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -809,7 +926,7 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "134": {
+    "140": {
       "op": "pushint 9 // 9",
       "defined_out": [
         "9",
@@ -824,6 +941,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -836,7 +954,7 @@
         "9"
       ]
     },
-    "136": {
+    "142": {
       "op": "extract_uint16",
       "defined_out": [
         "aggregate%extract_uint16%0#0",
@@ -850,6 +968,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -861,9 +980,10 @@
         "aggregate%extract_uint16%0#0"
       ]
     },
-    "137": {
+    "143": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -875,9 +995,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "138": {
+    "144": {
       "op": "dup",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -890,7 +1011,7 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "139": {
+    "145": {
       "op": "pushint 75 // 75",
       "defined_out": [
         "75",
@@ -906,6 +1027,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -919,7 +1041,7 @@
         "75"
       ]
     },
-    "141": {
+    "147": {
       "op": "extract_uint16",
       "defined_out": [
         "aggregate%extract_uint16%0#0",
@@ -934,6 +1056,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -946,9 +1069,10 @@
         "aggregate%extract_uint16%1#0"
       ]
     },
-    "142": {
+    "148": {
       "op": "dig 1",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -962,9 +1086,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "144": {
+    "150": {
       "op": "uncover 3",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -978,9 +1103,10 @@
         "aggregate%extract_uint16%0#0"
       ]
     },
-    "146": {
+    "152": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -994,7 +1120,7 @@
         "aggregate%extract_uint16%1#0"
       ]
     },
-    "148": {
+    "154": {
       "op": "substring3",
       "defined_out": [
         "aggregate%get_bit%1#0",
@@ -1008,6 +1134,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1019,7 +1146,7 @@
         "aggregate%substring3%0#0"
       ]
     },
-    "149": {
+    "155": {
       "op": "extract 2 0",
       "defined_out": [
         "aggregate%get_bit%1#0",
@@ -1033,6 +1160,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1044,9 +1172,10 @@
         "aggregate%item2%0#0"
       ]
     },
-    "152": {
+    "158": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1058,9 +1187,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "153": {
+    "159": {
       "op": "dup",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1073,7 +1203,7 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "154": {
+    "160": {
       "op": "pushint 11 // 11",
       "defined_out": [
         "11",
@@ -1089,6 +1219,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1102,7 +1233,7 @@
         "11"
       ]
     },
-    "156": {
+    "162": {
       "op": "intc_2 // 64",
       "defined_out": [
         "11",
@@ -1119,6 +1250,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1133,7 +1265,7 @@
         "64"
       ]
     },
-    "157": {
+    "163": {
       "op": "extract3",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -1148,6 +1280,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1160,9 +1293,10 @@
         "aggregate%extract%1#0"
       ]
     },
-    "158": {
+    "164": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1175,9 +1309,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "159": {
+    "165": {
       "op": "dup",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1191,9 +1326,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "160": {
+    "166": {
       "op": "pushint 75 // 75",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1208,7 +1344,7 @@
         "75"
       ]
     },
-    "162": {
+    "168": {
       "op": "extract_uint16",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -1224,6 +1360,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1237,9 +1374,10 @@
         "aggregate%extract_uint16%2#0"
       ]
     },
-    "163": {
+    "169": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1253,9 +1391,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "164": {
+    "170": {
       "op": "dup",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1270,7 +1409,7 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0 (copy)"
       ]
     },
-    "165": {
+    "171": {
       "op": "len",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -1287,6 +1426,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1301,9 +1441,10 @@
         "aggregate%len%0#0"
       ]
     },
-    "166": {
+    "172": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1318,9 +1459,10 @@
         "reinterpret_Encoded(bool1,uint64,(len+uint8[]),uint512,(len+utf8[]))%0#0"
       ]
     },
-    "167": {
+    "173": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1335,9 +1477,10 @@
         "aggregate%extract_uint16%2#0"
       ]
     },
-    "169": {
+    "175": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1352,7 +1495,7 @@
         "aggregate%len%0#0"
       ]
     },
-    "171": {
+    "177": {
       "op": "substring3",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -1367,6 +1510,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1379,7 +1523,7 @@
         "aggregate%substring3%1#0"
       ]
     },
-    "172": {
+    "178": {
       "op": "extract 2 0",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -1394,6 +1538,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1406,147 +1551,142 @@
         "aggregate%item4%0#0"
       ]
     },
-    "175": {
-      "op": "uncover 4",
-      "defined_out": [
-        "aggregate%extract%1#0",
-        "aggregate%item1%0#0",
-        "aggregate%item2%0#0",
-        "aggregate%item4%0#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "tmp%12#0",
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0"
-      ],
-      "stack_out": [
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "aggregate%item1%0#0",
-        "aggregate%item2%0#0",
-        "aggregate%extract%1#0",
-        "aggregate%item4%0#0",
-        "tmp%12#0"
-      ]
-    },
-    "177": {
-      "op": "swap",
-      "stack_out": [
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "aggregate%item1%0#0",
-        "aggregate%item2%0#0",
-        "aggregate%extract%1#0",
-        "tmp%12#0",
-        "aggregate%item4%0#0"
-      ]
-    },
-    "178": {
-      "op": "uncover 4",
-      "defined_out": [
-        "aggregate%extract%1#0",
-        "aggregate%item2%0#0",
-        "aggregate%item4%0#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "tmp%12#0",
-        "tmp%13#0",
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0"
-      ],
-      "stack_out": [
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "aggregate%item2%0#0",
-        "aggregate%extract%1#0",
-        "tmp%12#0",
-        "aggregate%item4%0#0",
-        "tmp%13#0"
-      ]
-    },
-    "180": {
-      "op": "swap",
-      "stack_out": [
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "aggregate%item2%0#0",
-        "aggregate%extract%1#0",
-        "tmp%12#0",
-        "tmp%13#0",
-        "aggregate%item4%0#0"
-      ]
-    },
     "181": {
       "op": "uncover 4",
-      "defined_out": [
-        "aggregate%extract%1#0",
-        "aggregate%item4%0#0",
-        "tmp%10#0",
-        "tmp%11#0",
-        "tmp%12#0",
-        "tmp%13#0",
-        "tmp%14#0",
-        "tmp%7#0",
-        "tmp%8#0",
-        "tmp%9#0"
-      ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
         "tmp%10#0",
         "tmp%11#0",
+        "aggregate%item1%0#0",
+        "aggregate%item2%0#0",
         "aggregate%extract%1#0",
-        "tmp%12#0",
-        "tmp%13#0",
         "aggregate%item4%0#0",
-        "tmp%14#0"
+        "aggregate%get_bit%1#0"
       ]
     },
     "183": {
       "op": "swap",
+      "defined_out": [
+        "aggregate%extract%1#0",
+        "aggregate%item1%0#0",
+        "aggregate%item2%0#0",
+        "aggregate%item4%0#0",
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
         "tmp%10#0",
         "tmp%11#0",
+        "aggregate%item1%0#0",
+        "aggregate%item2%0#0",
         "aggregate%extract%1#0",
         "tmp%12#0",
-        "tmp%13#0",
-        "tmp%14#0",
         "aggregate%item4%0#0"
       ]
     },
     "184": {
       "op": "uncover 4",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "tmp%10#0",
+        "tmp%11#0",
+        "aggregate%item2%0#0",
+        "aggregate%extract%1#0",
+        "tmp%12#0",
+        "aggregate%item4%0#0",
+        "aggregate%item1%0#0"
+      ]
+    },
+    "186": {
+      "op": "swap",
       "defined_out": [
+        "aggregate%extract%1#0",
+        "aggregate%item2%0#0",
+        "aggregate%item4%0#0",
+        "tmp%10#0",
+        "tmp%11#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "tmp%10#0",
+        "tmp%11#0",
+        "aggregate%item2%0#0",
+        "aggregate%extract%1#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "aggregate%item4%0#0"
+      ]
+    },
+    "187": {
+      "op": "uncover 4",
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "tmp%10#0",
+        "tmp%11#0",
+        "aggregate%extract%1#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "aggregate%item4%0#0",
+        "aggregate%item2%0#0"
+      ]
+    },
+    "189": {
+      "op": "swap",
+      "defined_out": [
+        "aggregate%extract%1#0",
         "aggregate%item4%0#0",
         "tmp%10#0",
         "tmp%11#0",
         "tmp%12#0",
         "tmp%13#0",
         "tmp%14#0",
-        "tmp%15#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
+        "tmp%7#0",
+        "tmp%8#0",
+        "tmp%9#0",
+        "tmp%10#0",
+        "tmp%11#0",
+        "aggregate%extract%1#0",
+        "tmp%12#0",
+        "tmp%13#0",
+        "tmp%14#0",
+        "aggregate%item4%0#0"
+      ]
+    },
+    "190": {
+      "op": "uncover 4",
+      "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1556,10 +1696,10 @@
         "tmp%13#0",
         "tmp%14#0",
         "aggregate%item4%0#0",
-        "tmp%15#0"
+        "aggregate%extract%1#0"
       ]
     },
-    "186": {
+    "192": {
       "op": "swap",
       "defined_out": [
         "tmp%10#0",
@@ -1574,6 +1714,7 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1586,9 +1727,10 @@
         "tmp%16#0"
       ]
     },
-    "187": {
+    "193": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "tmp%9#0",
         "tmp%10#0",
@@ -1601,9 +1743,10 @@
         "tmp%7#0"
       ]
     },
-    "189": {
+    "195": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "tmp%10#0",
         "tmp%11#0",
@@ -1616,9 +1759,10 @@
         "tmp%8#0"
       ]
     },
-    "191": {
+    "197": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0",
         "tmp%11#0",
         "tmp%12#0",
@@ -1631,9 +1775,10 @@
         "tmp%9#0"
       ]
     },
-    "193": {
+    "199": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "tmp%12#0",
         "tmp%13#0",
@@ -1646,9 +1791,10 @@
         "tmp%10#0"
       ]
     },
-    "195": {
+    "201": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "tmp%14#0",
@@ -1661,9 +1807,10 @@
         "tmp%11#0"
       ]
     },
-    "197": {
+    "203": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "tmp%14#0",
         "tmp%15#0",
@@ -1676,9 +1823,10 @@
         "tmp%12#0"
       ]
     },
-    "199": {
+    "205": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "tmp%15#0",
         "tmp%16#0",
@@ -1691,9 +1839,10 @@
         "tmp%13#0"
       ]
     },
-    "201": {
+    "207": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "tmp%16#0",
         "tmp%7#0",
@@ -1706,9 +1855,10 @@
         "tmp%14#0"
       ]
     },
-    "203": {
+    "209": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0",
         "tmp%7#0",
         "tmp%8#0",
@@ -1721,9 +1871,10 @@
         "tmp%15#0"
       ]
     },
-    "205": {
+    "211": {
       "op": "uncover 9",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0",
@@ -1736,7 +1887,7 @@
         "tmp%16#0"
       ]
     },
-    "207": {
+    "213": {
       "callsub": "test_cases.avm_types_in_abi.contract.TestContract.create",
       "op": "callsub create",
       "defined_out": [
@@ -1747,6 +1898,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "tmp%18#0",
         "tmp%19#0",
@@ -1754,9 +1906,10 @@
         "tmp%21#0"
       ]
     },
-    "210": {
+    "216": {
       "op": "cover 4",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%17#0",
         "tmp%18#0",
@@ -1764,9 +1917,10 @@
         "tmp%20#0"
       ]
     },
-    "212": {
+    "218": {
       "op": "cover 3",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%17#0",
@@ -1774,9 +1928,10 @@
         "tmp%19#0"
       ]
     },
-    "214": {
+    "220": {
       "op": "cover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1784,9 +1939,10 @@
         "tmp%18#0"
       ]
     },
-    "216": {
+    "222": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1794,7 +1950,7 @@
         "tmp%17#0"
       ]
     },
-    "217": {
+    "223": {
       "op": "pushbytes 0x00",
       "defined_out": [
         "0x00",
@@ -1805,6 +1961,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1813,9 +1970,10 @@
         "0x00"
       ]
     },
-    "220": {
+    "226": {
       "op": "intc_0 // 0",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1825,9 +1983,10 @@
         "0"
       ]
     },
-    "221": {
+    "227": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1837,7 +1996,7 @@
         "tmp%17#0"
       ]
     },
-    "223": {
+    "229": {
       "op": "setbit",
       "defined_out": [
         "aggregate%encoded_bool%0#0",
@@ -1847,6 +2006,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1854,7 +2014,7 @@
         "aggregate%encoded_bool%0#0"
       ]
     },
-    "224": {
+    "230": {
       "op": "bytec_0 // 0x",
       "defined_out": [
         "0x",
@@ -1865,6 +2025,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1873,9 +2034,10 @@
         "0x"
       ]
     },
-    "225": {
+    "231": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1884,7 +2046,7 @@
         "aggregate%encoded_bool%0#0"
       ]
     },
-    "226": {
+    "232": {
       "op": "concat",
       "defined_out": [
         "aggregate%head%0#0",
@@ -1894,6 +2056,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1901,9 +2064,10 @@
         "aggregate%head%0#0"
       ]
     },
-    "227": {
+    "233": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1911,7 +2075,7 @@
         "tmp%18#0"
       ]
     },
-    "228": {
+    "234": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_Encoded(uint64)%0#0",
@@ -1921,6 +2085,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
@@ -1928,7 +2093,7 @@
         "aggregate%as_Encoded(uint64)%0#0"
       ]
     },
-    "229": {
+    "235": {
       "op": "concat",
       "defined_out": [
         "aggregate%head%1#0",
@@ -1937,22 +2102,24 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "tmp%19#0",
         "aggregate%head%1#0"
       ]
     },
-    "230": {
+    "236": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
         "tmp%19#0"
       ]
     },
-    "231": {
+    "237": {
       "op": "dup",
       "defined_out": [
         "aggregate%head%1#0",
@@ -1962,6 +2129,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -1969,7 +2137,7 @@
         "tmp%19#0 (copy)"
       ]
     },
-    "232": {
+    "238": {
       "op": "len",
       "defined_out": [
         "aggregate%head%1#0",
@@ -1979,6 +2147,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -1986,7 +2155,7 @@
         "aggregate%length%0#0"
       ]
     },
-    "233": {
+    "239": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0",
@@ -1996,6 +2165,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -2003,7 +2173,7 @@
         "aggregate%as_bytes%0#0"
       ]
     },
-    "234": {
+    "240": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%head%1#0",
@@ -2013,6 +2183,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -2020,9 +2191,10 @@
         "aggregate%length_uint16%0#0"
       ]
     },
-    "237": {
+    "243": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -2030,7 +2202,7 @@
         "tmp%19#0"
       ]
     },
-    "238": {
+    "244": {
       "op": "concat",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2039,13 +2211,14 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
         "aggregate%as_Encoded(len+uint8[])%0#0"
       ]
     },
-    "239": {
+    "245": {
       "op": "pushint 77 // 77",
       "defined_out": [
         "77",
@@ -2055,6 +2228,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -2062,7 +2236,7 @@
         "77"
       ]
     },
-    "241": {
+    "247": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2072,6 +2246,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -2079,7 +2254,7 @@
         "aggregate%as_bytes%1#0"
       ]
     },
-    "242": {
+    "248": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2089,6 +2264,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%1#0",
@@ -2096,9 +2272,10 @@
         "aggregate%offset_as_uint16%0#0"
       ]
     },
-    "245": {
+    "251": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2106,9 +2283,10 @@
         "aggregate%head%1#0"
       ]
     },
-    "247": {
+    "253": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2116,7 +2294,7 @@
         "aggregate%offset_as_uint16%0#0"
       ]
     },
-    "248": {
+    "254": {
       "op": "concat",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2125,22 +2303,24 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%2#0"
       ]
     },
-    "249": {
+    "255": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
         "aggregate%as_Encoded(len+uint8[])%0#0"
       ]
     },
-    "250": {
+    "256": {
       "op": "dup",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2150,6 +2330,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2157,7 +2338,7 @@
         "aggregate%as_Encoded(len+uint8[])%0#0 (copy)"
       ]
     },
-    "251": {
+    "257": {
       "op": "len",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2167,6 +2348,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2174,9 +2356,10 @@
         "aggregate%data_length%0#0"
       ]
     },
-    "252": {
+    "258": {
       "op": "pushint 77 // 77",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2185,7 +2368,7 @@
         "77"
       ]
     },
-    "254": {
+    "260": {
       "op": "+",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2195,6 +2378,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2202,9 +2386,10 @@
         "aggregate%current_tail_offset%0#0"
       ]
     },
-    "255": {
+    "261": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2212,7 +2397,7 @@
         "aggregate%as_Encoded(len+uint8[])%0#0"
       ]
     },
-    "256": {
+    "262": {
       "op": "dig 3",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2223,6 +2408,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2231,7 +2417,7 @@
         "tmp%20#0 (copy)"
       ]
     },
-    "258": {
+    "264": {
       "op": "len",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2242,6 +2428,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2250,9 +2437,10 @@
         "aggregate%value_len%0#0"
       ]
     },
-    "259": {
+    "265": {
       "op": "intc_2 // 64",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2262,7 +2450,7 @@
         "64"
       ]
     },
-    "260": {
+    "266": {
       "op": "<=",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2273,6 +2461,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2281,10 +2470,11 @@
         "aggregate%len_ok%0#0"
       ]
     },
-    "261": {
+    "267": {
       "error": "overflow",
       "op": "assert // overflow",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2292,9 +2482,10 @@
         "aggregate%as_Encoded(len+uint8[])%0#0"
       ]
     },
-    "262": {
+    "268": {
       "op": "intc_2 // 64",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2303,7 +2494,7 @@
         "64"
       ]
     },
-    "263": {
+    "269": {
       "op": "bzero",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2314,6 +2505,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%20#0",
         "aggregate%head%2#0",
@@ -2322,9 +2514,10 @@
         "aggregate%bzero%0#0"
       ]
     },
-    "264": {
+    "270": {
       "op": "uncover 4",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%head%2#0",
         "aggregate%current_tail_offset%0#0",
@@ -2333,7 +2526,7 @@
         "tmp%20#0"
       ]
     },
-    "266": {
+    "272": {
       "op": "b|",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2343,6 +2536,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%head%2#0",
         "aggregate%current_tail_offset%0#0",
@@ -2350,9 +2544,10 @@
         "aggregate%as_Encoded(uint512)%0#0"
       ]
     },
-    "267": {
+    "273": {
       "op": "uncover 3",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2360,9 +2555,10 @@
         "aggregate%head%2#0"
       ]
     },
-    "269": {
+    "275": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2370,7 +2566,7 @@
         "aggregate%as_Encoded(uint512)%0#0"
       ]
     },
-    "270": {
+    "276": {
       "op": "concat",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2379,13 +2575,14 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%3#0"
       ]
     },
-    "271": {
+    "277": {
       "op": "dig 3",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2395,6 +2592,7 @@
         "tmp%21#0 (copy)"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2402,7 +2600,7 @@
         "tmp%21#0 (copy)"
       ]
     },
-    "273": {
+    "279": {
       "op": "len",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2412,6 +2610,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2419,7 +2618,7 @@
         "aggregate%length%1#0"
       ]
     },
-    "274": {
+    "280": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2429,6 +2628,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2436,7 +2636,7 @@
         "aggregate%as_bytes%2#0"
       ]
     },
-    "275": {
+    "281": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2446,6 +2646,7 @@
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2453,9 +2654,10 @@
         "aggregate%length_uint16%1#0"
       ]
     },
-    "278": {
+    "284": {
       "op": "uncover 4",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%3#0",
@@ -2463,7 +2665,7 @@
         "tmp%21#0"
       ]
     },
-    "280": {
+    "286": {
       "op": "concat",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2472,22 +2674,24 @@
         "aggregate%head%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "aggregate%current_tail_offset%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%3#0",
         "aggregate%as_Encoded(len+utf8[])%0#0"
       ]
     },
-    "281": {
+    "287": {
       "op": "uncover 3",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%3#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%current_tail_offset%0#0"
       ]
     },
-    "283": {
+    "289": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2496,13 +2700,14 @@
         "aggregate%head%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%3#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%as_bytes%3#0"
       ]
     },
-    "284": {
+    "290": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2511,31 +2716,34 @@
         "aggregate%offset_as_uint16%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%head%3#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%offset_as_uint16%1#0"
       ]
     },
-    "287": {
+    "293": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%offset_as_uint16%1#0",
         "aggregate%head%3#0"
       ]
     },
-    "289": {
+    "295": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%head%3#0",
         "aggregate%offset_as_uint16%1#0"
       ]
     },
-    "290": {
+    "296": {
       "op": "concat",
       "defined_out": [
         "aggregate%as_Encoded(len+uint8[])%0#0",
@@ -2543,95 +2751,115 @@
         "aggregate%head%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+uint8[])%0#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%head%4#0"
       ]
     },
-    "291": {
+    "297": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%head%4#0",
         "aggregate%as_Encoded(len+uint8[])%0#0"
       ]
     },
-    "293": {
+    "299": {
       "op": "concat",
       "defined_out": [
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%concat%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "aggregate%as_Encoded(len+utf8[])%0#0",
         "aggregate%concat%0#0"
       ]
     },
-    "294": {
+    "300": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "aggregate%concat%0#0",
         "aggregate%as_Encoded(len+utf8[])%0#0"
       ]
     },
-    "295": {
+    "301": {
       "op": "concat",
       "defined_out": [
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0"
       ]
     },
-    "296": {
+    "302": {
       "op": "bytec_1 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0",
         "0x151f7c75"
       ]
     },
-    "297": {
+    "303": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%22#0"
       ]
     },
-    "298": {
+    "304": {
       "op": "concat",
       "defined_out": [
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0"
       ]
     },
-    "299": {
+    "305": {
       "op": "log",
-      "stack_out": []
-    },
-    "300": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "301": {
-      "op": "b main_after_inlined_test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__@9"
-    },
-    "304": {
-      "block": "main_bare_routing@7",
-      "stack_in": [],
-      "op": "b main_after_if_else@8"
+    "306": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__%0#0"
+      ]
     },
     "307": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "309": {
+      "op": "b main_after_inlined_test_cases.avm_types_in_abi.contract.TestContract.__puya_arc4_router__@9"
+    },
+    "312": {
+      "block": "main_bare_routing@7",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "b main_after_if_else@8"
+    },
+    "315": {
       "subroutine": "test_cases.avm_types_in_abi.contract.TestContract.create",
       "params": {
         "bool_param#0": "uint64",
@@ -2649,7 +2877,7 @@
       "stack_in": [],
       "op": "proto 10 5"
     },
-    "310": {
+    "318": {
       "block": "create_block@0",
       "stack_in": [],
       "op": "frame_dig -10",
@@ -2660,62 +2888,77 @@
         "result.0#0"
       ]
     },
-    "312": {
+    "320": {
       "op": "frame_dig -9",
       "defined_out": [
         "result.0#0",
-        "result.1#0"
+        "uint64_param#0 (copy)"
       ],
       "stack_out": [
         "result.0#0",
-        "result.1#0"
+        "uint64_param#0 (copy)"
       ]
     },
-    "314": {
+    "322": {
       "op": "swap",
+      "defined_out": [
+        "result.0#0",
+        "result.1#0"
+      ],
       "stack_out": [
         "result.1#0",
         "result.0#0"
       ]
     },
-    "315": {
+    "323": {
       "op": "frame_dig -8",
       "defined_out": [
+        "bytes_param#0 (copy)",
         "result.0#0",
-        "result.1#0",
-        "result.2#0"
+        "result.1#0"
       ],
       "stack_out": [
         "result.1#0",
         "result.0#0",
-        "result.2#0"
+        "bytes_param#0 (copy)"
       ]
     },
-    "317": {
+    "325": {
       "op": "cover 2",
+      "defined_out": [
+        "result.0#0",
+        "result.1#0",
+        "result.2#0"
+      ],
       "stack_out": [
         "result.2#0",
         "result.1#0",
         "result.0#0"
       ]
     },
-    "319": {
+    "327": {
       "op": "frame_dig -7",
+      "defined_out": [
+        "biguint_param#0 (copy)",
+        "result.0#0",
+        "result.1#0",
+        "result.2#0"
+      ],
+      "stack_out": [
+        "result.2#0",
+        "result.1#0",
+        "result.0#0",
+        "biguint_param#0 (copy)"
+      ]
+    },
+    "329": {
+      "op": "cover 3",
       "defined_out": [
         "result.0#0",
         "result.1#0",
         "result.2#0",
         "result.3#0"
       ],
-      "stack_out": [
-        "result.2#0",
-        "result.1#0",
-        "result.0#0",
-        "result.3#0"
-      ]
-    },
-    "321": {
-      "op": "cover 3",
       "stack_out": [
         "result.3#0",
         "result.2#0",
@@ -2723,25 +2966,32 @@
         "result.0#0"
       ]
     },
-    "323": {
+    "331": {
       "op": "frame_dig -6",
       "defined_out": [
         "result.0#0",
         "result.1#0",
         "result.2#0",
         "result.3#0",
-        "result.4#0"
+        "string_param#0 (copy)"
       ],
       "stack_out": [
         "result.3#0",
         "result.2#0",
         "result.1#0",
         "result.0#0",
-        "result.4#0"
+        "string_param#0 (copy)"
       ]
     },
-    "325": {
+    "333": {
       "op": "cover 4",
+      "defined_out": [
+        "result.0#0",
+        "result.1#0",
+        "result.2#0",
+        "result.3#0",
+        "result.4#0"
+      ],
       "stack_out": [
         "result.4#0",
         "result.3#0",
@@ -2750,7 +3000,7 @@
         "result.0#0"
       ]
     },
-    "327": {
+    "335": {
       "op": "dup",
       "defined_out": [
         "result.0#0",
@@ -2769,7 +3019,7 @@
         "result.0#0 (copy)"
       ]
     },
-    "328": {
+    "336": {
       "op": "frame_dig -5",
       "defined_out": [
         "result.0#0",
@@ -2790,7 +3040,7 @@
         "tuple_param.0#0 (copy)"
       ]
     },
-    "330": {
+    "338": {
       "op": "==",
       "defined_out": [
         "result.0#0",
@@ -2809,7 +3059,7 @@
         "tmp%0#0"
       ]
     },
-    "331": {
+    "339": {
       "op": "dig 2",
       "defined_out": [
         "result.0#0",
@@ -2830,7 +3080,7 @@
         "result.1#0 (copy)"
       ]
     },
-    "333": {
+    "341": {
       "op": "frame_dig -4",
       "defined_out": [
         "result.0#0",
@@ -2853,7 +3103,7 @@
         "tuple_param.1#0 (copy)"
       ]
     },
-    "335": {
+    "343": {
       "op": "==",
       "defined_out": [
         "result.0#0",
@@ -2874,7 +3124,7 @@
         "tmp%1#0"
       ]
     },
-    "336": {
+    "344": {
       "op": "&&",
       "defined_out": [
         "result.0#0",
@@ -2893,7 +3143,7 @@
         "tmp%2#0"
       ]
     },
-    "337": {
+    "345": {
       "op": "dig 3",
       "defined_out": [
         "result.0#0",
@@ -2914,7 +3164,7 @@
         "result.2#0 (copy)"
       ]
     },
-    "339": {
+    "347": {
       "op": "frame_dig -3",
       "defined_out": [
         "result.0#0",
@@ -2937,7 +3187,7 @@
         "tuple_param.2#0 (copy)"
       ]
     },
-    "341": {
+    "349": {
       "op": "==",
       "defined_out": [
         "result.0#0",
@@ -2958,7 +3208,7 @@
         "tmp%3#0"
       ]
     },
-    "342": {
+    "350": {
       "op": "&&",
       "defined_out": [
         "result.0#0",
@@ -2977,7 +3227,7 @@
         "tmp%4#0"
       ]
     },
-    "343": {
+    "351": {
       "op": "dig 4",
       "defined_out": [
         "result.0#0",
@@ -2998,7 +3248,7 @@
         "result.3#0 (copy)"
       ]
     },
-    "345": {
+    "353": {
       "op": "frame_dig -2",
       "defined_out": [
         "result.0#0",
@@ -3021,7 +3271,7 @@
         "tuple_param.3#0 (copy)"
       ]
     },
-    "347": {
+    "355": {
       "op": "b==",
       "defined_out": [
         "result.0#0",
@@ -3042,7 +3292,7 @@
         "tmp%5#0"
       ]
     },
-    "348": {
+    "356": {
       "op": "&&",
       "defined_out": [
         "result.0#0",
@@ -3061,7 +3311,7 @@
         "tmp%6#0"
       ]
     },
-    "349": {
+    "357": {
       "op": "dig 5",
       "defined_out": [
         "result.0#0",
@@ -3082,7 +3332,7 @@
         "result.4#0 (copy)"
       ]
     },
-    "351": {
+    "359": {
       "op": "frame_dig -1",
       "defined_out": [
         "result.0#0",
@@ -3105,7 +3355,7 @@
         "tuple_param.4#0 (copy)"
       ]
     },
-    "353": {
+    "361": {
       "op": "==",
       "defined_out": [
         "result.0#0",
@@ -3126,7 +3376,7 @@
         "tmp%7#0"
       ]
     },
-    "354": {
+    "362": {
       "op": "&&",
       "defined_out": [
         "result.0#0",
@@ -3145,7 +3395,7 @@
         "tmp%8#0"
       ]
     },
-    "355": {
+    "363": {
       "op": "assert",
       "stack_out": [
         "result.4#0",
@@ -3155,7 +3405,7 @@
         "result.0#0"
       ]
     },
-    "356": {
+    "364": {
       "op": "swap",
       "stack_out": [
         "result.4#0",
@@ -3165,7 +3415,7 @@
         "result.1#0"
       ]
     },
-    "357": {
+    "365": {
       "op": "uncover 2",
       "stack_out": [
         "result.4#0",
@@ -3175,7 +3425,7 @@
         "result.2#0"
       ]
     },
-    "359": {
+    "367": {
       "op": "uncover 3",
       "stack_out": [
         "result.4#0",
@@ -3185,7 +3435,7 @@
         "result.3#0"
       ]
     },
-    "361": {
+    "369": {
       "op": "uncover 4",
       "stack_out": [
         "result.0#0",
@@ -3195,11 +3445,11 @@
         "result.4#0"
       ]
     },
-    "363": {
+    "371": {
       "retsub": true,
       "op": "retsub"
     },
-    "364": {
+    "372": {
       "subroutine": "test_cases.avm_types_in_abi.contract.TestContract.tuple_of_arc4",
       "params": {
         "args.0#0": "bytes",
@@ -3209,7 +3459,7 @@
       "stack_in": [],
       "op": "proto 2 2"
     },
-    "367": {
+    "375": {
       "block": "tuple_of_arc4_block@0",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -3220,7 +3470,7 @@
         "args.0#0 (copy)"
       ]
     },
-    "369": {
+    "377": {
       "op": "len",
       "defined_out": [
         "tmp%0#0"
@@ -3229,7 +3479,7 @@
         "tmp%0#0"
       ]
     },
-    "370": {
+    "378": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -3240,7 +3490,7 @@
         "1"
       ]
     },
-    "371": {
+    "379": {
       "op": "==",
       "defined_out": [
         "tmp%1#0"
@@ -3249,11 +3499,11 @@
         "tmp%1#0"
       ]
     },
-    "372": {
+    "380": {
       "op": "assert",
       "stack_out": []
     },
-    "373": {
+    "381": {
       "op": "frame_dig -1",
       "defined_out": [
         "args.1#0 (copy)"
@@ -3262,7 +3512,7 @@
         "args.1#0 (copy)"
       ]
     },
-    "375": {
+    "383": {
       "op": "len",
       "defined_out": [
         "tmp%2#0"
@@ -3271,7 +3521,7 @@
         "tmp%2#0"
       ]
     },
-    "376": {
+    "384": {
       "op": "intc_3 // 32",
       "defined_out": [
         "32",
@@ -3282,7 +3532,7 @@
         "32"
       ]
     },
-    "377": {
+    "385": {
       "op": "==",
       "defined_out": [
         "tmp%3#0"
@@ -3291,24 +3541,24 @@
         "tmp%3#0"
       ]
     },
-    "378": {
+    "386": {
       "op": "assert",
       "stack_out": []
     },
-    "379": {
+    "387": {
       "op": "frame_dig -2",
       "stack_out": [
         "args.0#0 (copy)"
       ]
     },
-    "381": {
+    "389": {
       "op": "frame_dig -1",
       "stack_out": [
         "args.0#0 (copy)",
         "args.1#0 (copy)"
       ]
     },
-    "383": {
+    "391": {
       "retsub": true,
       "op": "retsub"
     }

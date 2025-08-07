@@ -267,16 +267,20 @@
     "46": {
       "op": "+",
       "defined_out": [
-        "x#0",
-        "y#0"
+        "tmp%3#0",
+        "x#0"
       ],
       "stack_out": [
         "x#0",
-        "y#0"
+        "tmp%3#0"
       ]
     },
     "47": {
       "op": "swap",
+      "defined_out": [
+        "x#0",
+        "y#0"
+      ],
       "stack_out": [
         "y#0",
         "x#0"

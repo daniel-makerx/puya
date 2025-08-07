@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;AAOY;AAAY;AAAZ;AACA;AAAY;;AAAZ;AAEA;AAAA;;AAAA;AAAJ;AAAA;;AACI;AAEE;;AAAI;;AAAJ;AAAd;;;AACgB;AAAA;;AAAA;AAAA;;AAAA;AAAJ;;AACQ;AAAJ;AAAJ;;;;;AAEK;AAAjB;AAAiB;;AAAL;;AAAK;;AAAO;;AAAP;AAAjB;;;AACgB;AAAA;;AAAA;AAAA;;AAAA;AAAJ;;AACI;;AAAA;AAAJ;;AAFK;;AAAA;AAAA;AAAA;;;;;AAIN;AAAA;AAAX;;;AACe;AAAI;AAAJ;AAAf;;;AACoB;AAAI;AAAJ;AACA;;AAAA;AAAJ;;AAWA;;AAAA;AAAA;;;AAAJ;AACM;AAAA;AACV;AAC0B;AAAW;AAA9B;;;AAAuC;AAAvC;AAAP;AAC0B;AAAW;;AAA9B;;;AAAwC;AAAxC;AAAP;AACA;AAdY;AAAA;;AAAA;AACA;;AAAD;AAAA;;AAAA;AAAnB;;;AACwB;AAAJ;;;;;AAEO;AAAP;AACP;AAAA;;AAAA;AAAb;;;AACgB;AAAA;AAAJ;;;;;AAEI;AAAA;AAAJ;;;;;AAYZ;;;AAEQ;;AACA;AADA;;AAED;;AAAA;AAAP;;;AACY;AAAJ;;AACI;;AAAJ;;AAEJ;;AAAA;AAAA;AACO;;AAAA;AAAP;;AAAA;AAGJ;;;AAEA;;AAAA;;;AACQ;;AAKC;AAAL;AACA;AAHI;;",
+  "mappings": ";;;;;;;;;;AAOY;AAAY;AAAZ;AACA;AAAY;;AAAZ;AAEA;AAAA;;AAAA;AAAJ;AAAA;;AACI;AAEE;;AAAI;;AAAJ;AAAd;;;AACgB;AAAA;;AAAA;AAAA;;AAAA;AAAJ;;AACQ;AAAJ;AAAJ;;;;;AAEK;AAAjB;AAAiB;;AAAL;;AAAK;;AAAO;;AAAP;AAAjB;;;AACgB;AAAA;;AAAA;AAAA;;AAAA;AAAJ;;AACI;;AAAA;AAAJ;;AAFK;;AAAA;AAAA;AAAA;;;;;AAIN;AAAA;AAAX;;;AACe;AAAI;AAAJ;AAAf;;;AACoB;AAAI;AAAJ;AACA;;AAAA;AAAJ;;AAWA;;AAAA;AAAA;;;AAAJ;AACM;AAAA;AACV;AAC0B;AAAW;AAA9B;;;AAAuC;AAAvC;AAAP;AAC0B;AAAW;;AAA9B;;;AAAwC;AAAxC;AAAP;AACA;AAdY;AAAA;;AAAA;AACA;;AAAD;AAAA;;AAAA;AAAnB;;;AACwB;AAAJ;;;;;AAEO;AAAP;AACP;AAAA;;AAAA;AAAb;;;AACgB;AAAA;AAAJ;;;;;AAEI;AAAA;AAAJ;;;;;AAYZ;;;AAEQ;;AACA;AADA;;AAED;;AAAA;AAAP;;;AACY;AAAJ;;AACI;;AAAJ;;AAEJ;;AAAA;AAAA;AACO;;AAAA;AAAP;;AAAA;AAGJ;;;;;AAEA;;AAAA;;;AACQ;;AACA;;AAIJ;;AAAK;AAAL;AACA;AAAA;AAHI;;AACA;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -133,21 +133,30 @@
     },
     "20": {
       "op": "*",
+      "defined_out": [
+        "b#0",
+        "tmp%2#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
         "b#0",
-        "a#0"
+        "tmp%2#0"
       ]
     },
     "21": {
       "op": "dup",
+      "defined_out": [
+        "a#0",
+        "a#0 (copy)",
+        "b#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
         "b#0",
         "a#0",
-        "a#0"
+        "a#0 (copy)"
       ]
     },
     "22": {
@@ -301,13 +310,18 @@
     },
     "39": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "b#0",
+        "tmp%5#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
         "a#0",
-        "b#0"
+        "tmp%5#0"
       ]
     },
     "40": {
@@ -342,12 +356,17 @@
     },
     "43": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "b#0",
+        "tmp%6#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "a#0"
+        "tmp%6#0"
       ]
     },
     "44": {
@@ -399,21 +418,19 @@
     "51": {
       "op": "pushint 0 // 0",
       "defined_out": [
-        "i#0"
+        "0"
       ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "i#0"
+        "0"
       ]
     },
     "53": {
       "op": "bury 3",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "c#0",
         "i#0",
@@ -545,13 +562,18 @@
     },
     "69": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "b#0",
+        "tmp%7#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
         "a#0",
-        "b#0"
+        "tmp%7#0"
       ]
     },
     "70": {
@@ -586,12 +608,18 @@
     },
     "74": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "b#0",
+        "i#0",
+        "tmp%8#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "a#0"
+        "tmp%8#0"
       ]
     },
     "75": {
@@ -840,22 +868,21 @@
       "defined_out": [
         "a#0",
         "b#0",
-        "c#0"
+        "tmp%12#0"
       ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "c#0"
+        "tmp%12#0"
       ]
     },
     "103": {
       "op": "bury 4",
       "defined_out": [
         "a#0",
-        "b#0",
-        "c#0"
+        "b#0"
       ],
       "stack_out": [
         "c#0",
@@ -917,6 +944,9 @@
     },
     "111": {
       "op": "+",
+      "defined_out": [
+        "c#0"
+      ],
       "stack_out": [
         "c#0",
         "i#0",
@@ -1272,21 +1302,19 @@
       ],
       "op": "intc_1 // 2",
       "defined_out": [
-        "c#0"
+        "2"
       ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "c#0"
+        "2"
       ]
     },
     "147": {
       "op": "bury 4",
-      "defined_out": [
-        "c#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "c#0",
         "i#0",
@@ -1419,22 +1447,21 @@
       "defined_out": [
         "a#0",
         "b#0",
-        "c#0"
+        "tmp%17#0"
       ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "c#0"
+        "tmp%17#0"
       ]
     },
     "163": {
       "op": "bury 4",
       "defined_out": [
         "a#0",
-        "b#0",
-        "c#0"
+        "b#0"
       ],
       "stack_out": [
         "c#0",
@@ -1480,22 +1507,21 @@
       "defined_out": [
         "a#0",
         "b#0",
-        "c#0"
+        "tmp%18#0"
       ],
       "stack_out": [
         "c#0",
         "i#0",
         "a#0",
         "b#0",
-        "c#0"
+        "tmp%18#0"
       ]
     },
     "170": {
       "op": "bury 4",
       "defined_out": [
         "a#0",
-        "b#0",
-        "c#0"
+        "b#0"
       ],
       "stack_out": [
         "c#0",
@@ -1520,19 +1546,14 @@
       "block": "one_hundred_block@0",
       "stack_in": [],
       "op": "pushint 25 // 25",
-      "defined_out": [
-        "a#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0"
       ]
     },
     "180": {
       "op": "intc_1 // 2",
-      "defined_out": [
-        "a#0",
-        "b#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "b#0"
@@ -1540,11 +1561,6 @@
     },
     "181": {
       "op": "pushint 25 // 25",
-      "defined_out": [
-        "25",
-        "a#0",
-        "b#0"
-      ],
       "stack_out": [
         "a#0",
         "b#0",
@@ -1555,8 +1571,6 @@
       "op": "frame_dig -1",
       "defined_out": [
         "25",
-        "a#0",
-        "b#0",
         "c#0 (copy)"
       ],
       "stack_out": [
@@ -1569,8 +1583,6 @@
     "185": {
       "op": "<",
       "defined_out": [
-        "a#0",
-        "b#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -1594,19 +1606,17 @@
       ],
       "op": "intc_0 // 1",
       "defined_out": [
-        "b#0"
+        "1"
       ],
       "stack_out": [
         "a#0",
         "b#0",
-        "b#0"
+        "1"
       ]
     },
     "190": {
       "op": "frame_bury 1",
-      "defined_out": [
-        "b#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "b#0"
@@ -1615,21 +1625,17 @@
     "192": {
       "op": "pushint 100 // 100",
       "defined_out": [
-        "a#0",
-        "b#0"
+        "100"
       ],
       "stack_out": [
         "a#0",
         "b#0",
-        "a#0"
+        "100"
       ]
     },
     "194": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "a#0",
-        "b#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "b#0"
@@ -1666,6 +1672,9 @@
     },
     "199": {
       "op": "*",
+      "defined_out": [
+        "b#0"
+      ],
       "stack_out": [
         "a#0",
         "b#0",
@@ -1716,36 +1725,67 @@
       "op": "proto 2 1"
     },
     "209": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "x#0"
+      ]
+    },
+    "211": {
       "block": "phi_in_equiv_class_block@0",
-      "stack_in": [],
+      "stack_in": [
+        "x#0"
+      ],
       "op": "frame_dig -1",
       "defined_out": [
         "b#0 (copy)"
       ],
       "stack_out": [
+        "x#0",
         "b#0 (copy)"
       ]
     },
-    "211": {
+    "213": {
       "op": "bz phi_in_equiv_class_else_body@2",
-      "stack_out": []
-    },
-    "214": {
-      "block": "phi_in_equiv_class_if_body@1",
-      "stack_in": [],
-      "op": "frame_dig -2",
-      "defined_out": [
-        "x#0"
-      ],
       "stack_out": [
         "x#0"
       ]
     },
     "216": {
+      "block": "phi_in_equiv_class_if_body@1",
+      "stack_in": [
+        "x#0"
+      ],
+      "op": "frame_dig -2",
+      "defined_out": [
+        "tmp1#0"
+      ],
+      "stack_out": [
+        "x#0",
+        "tmp1#0"
+      ]
+    },
+    "218": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "x#0"
+      ]
+    },
+    "220": {
       "block": "phi_in_equiv_class_after_if_else@3",
       "stack_in": [
         "x#0"
       ],
+      "op": "frame_dig 0",
+      "defined_out": [
+        "x#0"
+      ],
+      "stack_out": [
+        "x#0",
+        "x#0"
+      ]
+    },
+    "222": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1753,31 +1793,49 @@
       ],
       "stack_out": [
         "x#0",
+        "x#0",
         "1"
       ]
     },
-    "217": {
+    "223": {
       "op": "+",
-      "stack_out": [
-        "x#0"
-      ]
-    },
-    "218": {
-      "retsub": true,
-      "op": "retsub"
-    },
-    "219": {
-      "block": "phi_in_equiv_class_else_body@2",
-      "stack_in": [],
-      "op": "frame_dig -2",
       "defined_out": [
         "x#0"
       ],
       "stack_out": [
+        "x#0",
         "x#0"
       ]
     },
-    "221": {
+    "224": {
+      "op": "swap"
+    },
+    "225": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "226": {
+      "block": "phi_in_equiv_class_else_body@2",
+      "stack_in": [
+        "x#0"
+      ],
+      "op": "frame_dig -2",
+      "defined_out": [
+        "tmp2#0"
+      ],
+      "stack_out": [
+        "x#0",
+        "tmp2#0"
+      ]
+    },
+    "228": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "x#0"
+      ]
+    },
+    "230": {
       "op": "b phi_in_equiv_class_after_if_else@3"
     }
   }

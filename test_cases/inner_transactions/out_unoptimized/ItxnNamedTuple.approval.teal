@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    pushbytes ""
 
 main_block@0:
 
@@ -33,8 +34,10 @@ main_after_if_else@12:
     // inner_transactions/itxn_tuple.py:11
     // class ItxnNamedTuple(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.inner_transactions.itxn_tuple.ItxnNamedTuple.__puya_arc4_router__@13:
+    dup
     return
 
 main_named_tuple_itxn3_route@5:
@@ -56,6 +59,7 @@ main_named_tuple_itxn3_route@5:
     // @arc4.abimethod()
     callsub named_tuple_itxn3
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.inner_transactions.itxn_tuple.ItxnNamedTuple.__puya_arc4_router__@13
 
 main_named_tuple_itxn2_route@4:
@@ -77,6 +81,7 @@ main_named_tuple_itxn2_route@4:
     // @arc4.abimethod()
     callsub named_tuple_itxn2
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.inner_transactions.itxn_tuple.ItxnNamedTuple.__puya_arc4_router__@13
 
 main_named_tuple_itxn_route@3:
@@ -98,6 +103,7 @@ main_named_tuple_itxn_route@3:
     // @arc4.abimethod()
     callsub named_tuple_itxn
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.inner_transactions.itxn_tuple.ItxnNamedTuple.__puya_arc4_router__@13
 
 main_bare_routing@8:
@@ -123,6 +129,7 @@ main_block@14:
 
 main_after_inlined_test_cases.inner_transactions.itxn_tuple.ItxnNamedTuple.__algopy_default_create@15:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.inner_transactions.itxn_tuple.ItxnNamedTuple.__puya_arc4_router__@13
 
 

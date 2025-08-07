@@ -265,6 +265,7 @@ phi_in_equiv_class:
     // @subroutine
     // def phi_in_equiv_class(y: UInt64, b: bool) -> UInt64:
     proto 2 1
+    pushbytes ""
 
 phi_in_equiv_class_block@0:
     // ssa/contract.py:61
@@ -276,18 +277,26 @@ phi_in_equiv_class_if_body@1:
     // ssa/contract.py:62
     // tmp1 = y
     frame_dig -2
+    // ssa/contract.py:63
+    // x = tmp1
+    frame_bury 0
 
 phi_in_equiv_class_after_if_else@3:
     // ssa/contract.py:67
     // x += 1
+    frame_dig 0
     intc_0 // 1
     +
     // ssa/contract.py:68
     // return x
+    swap
     retsub
 
 phi_in_equiv_class_else_body@2:
     // ssa/contract.py:65
     // tmp2 = y
     frame_dig -2
+    // ssa/contract.py:66
+    // x = tmp2
+    frame_bury 0
     b phi_in_equiv_class_after_if_else@3

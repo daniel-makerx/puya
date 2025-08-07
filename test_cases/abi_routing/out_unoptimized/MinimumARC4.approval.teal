@@ -31,6 +31,8 @@ __init___block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    pushbytes ""
 
 approval_program_block@0:
 
@@ -48,8 +50,11 @@ approval_program_after_if_else@9:
     // abi_routing/minimal.py:4
     // class MinimumARC4(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__@10:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_bare_routing@3:
@@ -75,4 +80,5 @@ approval_program_block@5:
 
 approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__algopy_default_create@6:
     pushint 1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__@10

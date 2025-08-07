@@ -4,6 +4,7 @@
 // test_cases.too_many_permutations.contract.MyContract.approval_program() -> uint64:
 main:
     intcblock 0 1
+    pushbytes ""
 
 main_block@0:
     // too_many_permutations/contract.py:6
@@ -38,10 +39,12 @@ main_or_contd@1:
 
 main_bool_true@2:
     intc_1 // 1
+    bury 5
 
 main_bool_merge@4:
     // too_many_permutations/contract.py:11
     // assert (a != c) or (b != d)
+    dig 4
     assert
     // too_many_permutations/contract.py:12
     // assert four_args(a, b, c, d)
@@ -73,6 +76,7 @@ main_bool_merge@4:
 
 main_bool_false@3:
     intc_0 // 0
+    bury 5
     b main_bool_merge@4
 
 

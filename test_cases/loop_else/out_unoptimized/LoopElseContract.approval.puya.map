@@ -59,9 +59,7 @@
     },
     "16": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "arg_idx#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "account_index#0",
         "secret_index#0",
@@ -350,20 +348,20 @@
       ],
       "op": "dup",
       "defined_out": [
-        "secret_index#0"
+        "arg_idx#0"
       ],
       "stack_out": [
         "account_index#0",
         "secret_index#0",
         "tmp%5#0",
         "arg_idx#0",
-        "secret_index#0"
+        "arg_idx#0"
       ]
     },
     "62": {
       "op": "bury 3",
       "defined_out": [
-        "secret_index#0"
+        "arg_idx#0"
       ],
       "stack_out": [
         "account_index#0",
@@ -375,7 +373,7 @@
     "64": {
       "op": "txn NumAccounts",
       "defined_out": [
-        "secret_index#0",
+        "arg_idx#0",
         "tmp%5#0"
       ],
       "stack_out": [
@@ -389,7 +387,7 @@
     "66": {
       "op": "bury 2",
       "defined_out": [
-        "secret_index#0",
+        "arg_idx#0",
         "tmp%5#0"
       ],
       "stack_out": [
@@ -403,7 +401,7 @@
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
-        "secret_index#0",
+        "arg_idx#0",
         "tmp%5#0"
       ],
       "stack_out": [
@@ -426,24 +424,18 @@
     },
     "70": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "account_index#0",
-        "secret_index#0",
-        "tmp%5#0"
-      ],
       "stack_out": [
         "account_index#0",
         "secret_index#0",
         "tmp%5#0",
         "arg_idx#0",
-        "account_index#0"
+        "0"
       ]
     },
     "71": {
       "op": "bury 4",
       "defined_out": [
-        "account_index#0",
-        "secret_index#0",
+        "arg_idx#0",
         "tmp%5#0"
       ],
       "stack_out": [
@@ -1207,12 +1199,16 @@
     },
     "197": {
       "op": "+",
+      "defined_out": [
+        "arg_idx#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "account_index#0",
         "secret_index#0",
         "tmp%5#0",
         "arg_idx#0",
-        "arg_idx#0"
+        "tmp%9#0"
       ]
     },
     "198": {
@@ -1311,9 +1307,7 @@
     },
     "214": {
       "op": "intc_1 // 0",
-      "defined_out": [
-        "result#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "result#0"
@@ -1322,8 +1316,7 @@
     "215": {
       "op": "intc_0 // 1",
       "defined_out": [
-        "1",
-        "result#0"
+        "1"
       ],
       "stack_out": [
         "i#0",
@@ -1359,7 +1352,6 @@
     "220": {
       "op": "<",
       "defined_out": [
-        "result#0",
         "should_loop%0#0"
       ],
       "stack_out": [
@@ -1491,19 +1483,17 @@
     "235": {
       "op": "+",
       "defined_out": [
-        "i#0"
+        "max_range_item%0#0"
       ],
       "stack_out": [
         "i#0",
         "result#0",
-        "i#0"
+        "max_range_item%0#0"
       ]
     },
     "236": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "i#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "result#0"
@@ -1739,19 +1729,17 @@
     "269": {
       "op": "+",
       "defined_out": [
-        "result#0"
+        "tmp%2#0"
       ],
       "stack_out": [
         "i#0",
         "result#0",
-        "result#0"
+        "tmp%2#0"
       ]
     },
     "270": {
       "op": "frame_bury 1",
-      "defined_out": [
-        "result#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "i#0",
         "result#0"

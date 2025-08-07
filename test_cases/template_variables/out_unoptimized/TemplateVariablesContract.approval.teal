@@ -5,6 +5,7 @@
 main:
     intcblock 0 1 64 TMPL_UPDATABLE TMPL_DELETABLE
     bytecblock 0x151f7c75 TMPL_SOME_BYTES TMPL_SOME_BIG_UINT
+    pushbytes ""
 
 main_block@0:
 
@@ -33,8 +34,10 @@ main_after_if_else@13:
     // template_variables/contract.py:5
     // class TemplateVariablesContract(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14:
+    dup
     return
 
 main_get_big_uint_route@4:
@@ -54,6 +57,7 @@ main_get_big_uint_route@4:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14
 
 main_get_bytes_route@3:
@@ -79,6 +83,7 @@ main_get_bytes_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14
 
 main_bare_routing@7:
@@ -106,6 +111,7 @@ main_block@15:
 
 main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__algopy_default_create@16:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14
 
 main_on_delete@9:
@@ -117,6 +123,7 @@ main_on_delete@9:
     assert // can only call when not creating
     callsub on_delete
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14
 
 main_on_update@8:
@@ -128,6 +135,7 @@ main_on_update@8:
     assert // can only call when not creating
     callsub on_update
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14
 
 

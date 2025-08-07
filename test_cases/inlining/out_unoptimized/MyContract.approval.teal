@@ -5,6 +5,7 @@
 main:
     intcblock 0 1
     pushbytes ""
+    dupn 2
 
 main_block@0:
 
@@ -24,11 +25,13 @@ main_after_inlined_test_cases.inlining.contract.zero@12:
     // return zero() + 1
     intc_1 // 1
     +
+    bury 2
 
 main_after_inlined_test_cases.inlining.contract.one@4:
     // inlining/contract.py:9
     // a = one()
-    bury 1
+    dig 1
+    bury 3
 
 main_block@5:
 
@@ -42,14 +45,18 @@ main_after_inlined_test_cases.inlining.contract.zero@10:
     // return zero() + 1
     intc_1 // 1
     +
+    bury 1
 
 main_after_inlined_test_cases.inlining.contract.one@6:
+    // inlining/contract.py:10
+    // b = one()
+    dup
     // inlining/contract.py:31
     // return UInt64(0)
     intc_0 // 0
     // inlining/contract.py:11
     // assert z + a + b == 2
-    dig 2
+    dig 4
     +
     +
     pushint 2 // 2

@@ -125,18 +125,23 @@
     "20": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%2#0",
         "tmp%0#0",
-        "tmp%1#0",
-        "tmp%2#0"
+        "tmp%1#0"
       ],
       "stack_out": [
         "tmp%0#0",
         "tmp%1#0",
-        "tmp%2#0"
+        "aggregate%as_Encoded(bool8)%2#0"
       ]
     },
     "21": {
       "op": "swap",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0",
+        "tmp%2#0"
+      ],
       "stack_out": [
         "tmp%0#0",
         "tmp%2#0",
@@ -176,20 +181,26 @@
     "25": {
       "op": "setbit",
       "defined_out": [
+        "aggregate%as_Encoded(bool8)%3#0",
         "tmp%0#0",
         "tmp%1#0",
-        "tmp%2#0",
-        "tmp%3#0"
+        "tmp%2#0"
       ],
       "stack_out": [
         "tmp%0#0",
         "tmp%2#0",
         "tmp%1#0",
-        "tmp%3#0"
+        "aggregate%as_Encoded(bool8)%3#0"
       ]
     },
     "26": {
       "op": "cover 2",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0",
+        "tmp%2#0",
+        "tmp%3#0"
+      ],
       "stack_out": [
         "tmp%0#0",
         "tmp%3#0",

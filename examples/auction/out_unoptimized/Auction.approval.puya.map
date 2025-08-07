@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAiBQ;AAAmB;AAAnB;AACA;AAAoB;AAApB;AACA;AAAkB;AAAlB;AACA;;AAAW;AAAX;AACuB;;AAAvB;AAAA;AAAA;;AAGR;;;AAGe;;AAAc;;AAAd;AAAP;AAEO;AAAA;;AAAA;AAAA;AAAe;AAAf;AAAP;AAEA;;AAAA;;AAAA;AAGA;AACmB;;AACJ;;;;;;AAFf;;;AAAA;;;AAAA;;AAKR;;;AAOe;;AAAc;;AAAd;AAAP;AAGO;AAAA;AAAA;AAAA;AAAoB;AAApB;AAAP;AAII;;AAAA;;AAAwB;;AAAxB;AADJ;AAKkB;;AAAA;;AAAlB;AAAA;AAAA;AACmB;;AAAA;;AAAA;AAAnB;AAAA;AAAA;AACA;AAAA;;AAAA;;;AAMR;;;AAGe;;AAA0B;AAAA;AAAA;AAAA;AAA1B;AAAP;AAGO;;AAAA;;AAAc;;AAAd;AAAP;AACO;;AAAA;;AAAa;AAAA;AAAA;AAAA;AAAb;AAAP;AAGoB;;AAAA;;AAApB;AAAA;AAAA;AACuB;;AAAA;;AAAvB;AAAA;AAAA;AAGoC;;AAAA;;AAAd;;AAAtB;;AAAA;;AAAA;;AAER;;;AAEyD;;AAAtB;AAAA;;AAAA;AAAA;AAA3B;;AAGG;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAX;;;AACsB;AAAA;AAAA;AAAA;AAAV;;AAAA;AAAA;;;;;;;;AAEJ;AAEa;;;;;;AAFb;;;AAAA;;;AAAA;AAKoC;;AAAA;;AAAA;AAAd;;AAAtB;;AAAA;;AAAA;;AAER;;;AAEe;;AAA0B;AAAA;AAAA;AAAA;AAA1B;AAAP;AAEA;AACe;;AACI;AAAA;AAAA;AAAA;AACA;AAAA;AAAA;AAAA;AACF;AAAA;AAAA;AAAA;;;;;;;;;AAJjB;;;AAAA;;;AAAA;;AArFR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;;;;;AAAA;;AAiFK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAjFL;;;AAAA;AAiFK;;;AAAA;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAhBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAlDL;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAkDK;;;AAAA;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAtBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAxBL;;;AAAA;AAAA;;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAwBK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AATL;;;AAAA;AASK;;;AAAA;;;;AATL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAiBQ;AAAmB;AAAnB;AACA;AAAoB;AAApB;AACA;AAAkB;AAAlB;AACA;;AAAW;AAAX;AACuB;;AAAvB;AAAA;AAAA;;AAGR;;;AAGe;;AAAc;;AAAd;AAAP;AAEO;AAAA;;AAAA;AAAA;AAAe;AAAf;AAAP;AAEA;;AAAA;;AAAA;AAGA;AACmB;;AACJ;;;;;;AAFf;;;AAAA;;;AAAA;;AAKR;;;AAOe;;AAAc;;AAAd;AAAP;AAGO;AAAA;AAAA;AAAA;AAAoB;AAApB;AAAP;AAII;;AAAA;;AAAwB;;AAAxB;AADJ;AAKkB;;AAAA;;AAAlB;AAAA;AAAA;AACmB;;AAAA;;AAAA;AAAnB;AAAA;AAAA;AACA;AAAA;;AAAA;;;AAMR;;;AAGe;;AAA0B;AAAA;AAAA;AAAA;AAA1B;AAAP;AAGO;;AAAA;;AAAc;;AAAd;AAAP;AACO;;AAAA;;AAAa;AAAA;AAAA;AAAA;AAAb;AAAP;AAGoB;;AAAA;;AAApB;AAAA;AAAA;AACuB;;AAAA;;AAAvB;AAAA;AAAA;AAGoC;;AAAA;;AAAd;;AAAtB;;AAAA;;AAAA;;AAER;;;AAEyD;;AAAtB;AAAA;;AAAA;AAAA;AAA3B;;AAGG;;AAAc;AAAA;AAAA;AAAA;AAAd;AAAX;;;AACsB;AAAA;AAAA;AAAA;AAAV;;AAAA;AAAA;;;;;;;;AAEJ;AAEa;;;;;;AAFb;;;AAAA;;;AAAA;AAKoC;;AAAA;;AAAA;AAAd;;AAAtB;;AAAA;;AAAA;;AAER;;;AAEe;;AAA0B;AAAA;AAAA;AAAA;AAA1B;AAAP;AAEA;AACe;;AACI;AAAA;AAAA;AAAA;AACA;AAAA;AAAA;AAAA;AACF;AAAA;AAAA;AAAA;;;;;;;;;AAJjB;;;AAAA;;;AAAA;;;;;;;AArFR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;;;;;AAAA;;;;;;;AAiFK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAjFL;;;AAAA;AAiFK;;;AAAA;;;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAhBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAlDL;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAkDK;;;AAAA;;;;;;AAJA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAtBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAxBL;;;AAAA;AAAA;;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAwBK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AATL;;;AAAA;AASK;;;AAAA;;;;;;AATL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -1015,8 +1015,7 @@
     "250": {
       "op": "dupn 2",
       "defined_out": [
-        "amount#0",
-        "original_amount#0"
+        "amount#0"
       ],
       "stack_out": [
         "original_amount#0",
@@ -1028,7 +1027,6 @@
       "op": "txn Sender",
       "defined_out": [
         "amount#0",
-        "original_amount#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -1054,7 +1052,6 @@
         "\"previous_bidder\"",
         "0",
         "amount#0",
-        "original_amount#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -1072,7 +1069,6 @@
         "amount#0",
         "maybe_exists%1#0",
         "maybe_value%1#0",
-        "original_amount#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -1099,8 +1095,6 @@
       "op": "==",
       "defined_out": [
         "amount#0",
-        "amount#5",
-        "original_amount#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -1201,21 +1195,19 @@
     "269": {
       "op": "-",
       "defined_out": [
-        "amount#0",
-        "amount#5"
+        "amount#0"
       ],
       "stack_out": [
         "original_amount#0",
         "amount#0",
         "amount#5",
-        "amount#5"
+        "amount#0"
       ]
     },
     "270": {
       "op": "frame_bury 2",
       "defined_out": [
-        "amount#0",
-        "amount#5"
+        "amount#0"
       ],
       "stack_out": [
         "original_amount#0",
@@ -1232,29 +1224,35 @@
       ],
       "op": "frame_dig 2",
       "defined_out": [
-        "amount#0"
+        "amount#5"
       ],
       "stack_out": [
         "original_amount#0",
         "amount#0",
         "amount#5",
-        "amount#0"
+        "amount#5"
       ]
     },
     "274": {
       "op": "dup",
+      "defined_out": [
+        "amount#0",
+        "amount#0 (copy)",
+        "amount#5"
+      ],
       "stack_out": [
         "original_amount#0",
         "amount#0",
         "amount#5",
         "amount#0",
-        "amount#0"
+        "amount#0 (copy)"
       ]
     },
     "275": {
       "op": "frame_bury 1",
       "defined_out": [
-        "amount#0"
+        "amount#0",
+        "amount#5"
       ],
       "stack_out": [
         "original_amount#0",
@@ -1267,6 +1265,7 @@
       "op": "itxn_begin",
       "defined_out": [
         "amount#0",
+        "amount#5",
         "inner_txn_params%0%%param_Amount_idx_0#0"
       ],
       "stack_out": [
@@ -1280,6 +1279,7 @@
       "op": "txn Sender",
       "defined_out": [
         "amount#0",
+        "amount#5",
         "inner_txn_params%0%%param_Amount_idx_0#0",
         "inner_txn_params%0%%param_Receiver_idx_0#0"
       ],
@@ -1312,6 +1312,7 @@
       "op": "intc_1 // pay",
       "defined_out": [
         "amount#0",
+        "amount#5",
         "pay"
       ],
       "stack_out": [
@@ -1753,63 +1754,85 @@
     "346": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "349": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "351": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "348": {
+    "353": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "349": {
+    "354": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "350": {
+    "355": {
       "op": "bz approval_program_bare_routing@11",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "353": {
+    "358": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "356": {
+    "361": {
       "op": "pushbytes 0xd8f62d9a // method \"opt_into_asset(uint64)void\"",
       "defined_out": [
         "Method(opt_into_asset(uint64)void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(opt_into_asset(uint64)void)"
       ]
     },
-    "362": {
+    "367": {
       "op": "pushbytes 0xf0aa7023 // method \"start_auction(uint64,uint64,axfer)void\"",
       "defined_out": [
         "Method(opt_into_asset(uint64)void)",
@@ -1817,12 +1840,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(opt_into_asset(uint64)void)",
         "Method(start_auction(uint64,uint64,axfer)void)"
       ]
     },
-    "368": {
+    "373": {
       "op": "pushbytes 0x30c6d58a // method \"opt_in()void\"",
       "defined_out": [
         "Method(opt_in()void)",
@@ -1831,13 +1855,14 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(opt_into_asset(uint64)void)",
         "Method(start_auction(uint64,uint64,axfer)void)",
         "Method(opt_in()void)"
       ]
     },
-    "374": {
+    "379": {
       "op": "pushbytes 0xdb7fe843 // method \"bid(pay)void\"",
       "defined_out": [
         "Method(bid(pay)void)",
@@ -1847,6 +1872,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(opt_into_asset(uint64)void)",
         "Method(start_auction(uint64,uint64,axfer)void)",
@@ -1854,7 +1880,7 @@
         "Method(bid(pay)void)"
       ]
     },
-    "380": {
+    "385": {
       "op": "pushbytes 0xe654625b // method \"claim_bids()void\"",
       "defined_out": [
         "Method(bid(pay)void)",
@@ -1865,6 +1891,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(opt_into_asset(uint64)void)",
         "Method(start_auction(uint64,uint64,axfer)void)",
@@ -1873,7 +1900,7 @@
         "Method(claim_bids()void)"
       ]
     },
-    "386": {
+    "391": {
       "op": "pushbytes 0x59b2ab26 // method \"claim_asset(uint64)void\"",
       "defined_out": [
         "Method(bid(pay)void)",
@@ -1885,6 +1912,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(opt_into_asset(uint64)void)",
         "Method(start_auction(uint64,uint64,axfer)void)",
@@ -1894,9 +1922,10 @@
         "Method(claim_asset(uint64)void)"
       ]
     },
-    "392": {
+    "397": {
       "op": "uncover 6",
       "stack_out": [
+        "tmp%0#0",
         "Method(opt_into_asset(uint64)void)",
         "Method(start_auction(uint64,uint64,axfer)void)",
         "Method(opt_in()void)",
@@ -1906,345 +1935,428 @@
         "tmp%2#0"
       ]
     },
-    "394": {
+    "399": {
       "op": "match approval_program_opt_into_asset_route@3 approval_program_start_auction_route@4 approval_program_opt_in_route@5 approval_program_bid_route@6 approval_program_claim_bids_route@7 approval_program_claim_asset_route@8",
-      "stack_out": []
-    },
-    "408": {
-      "block": "approval_program_after_if_else@17",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "409": {
+    "413": {
+      "block": "approval_program_after_if_else@17",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "414": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "416": {
       "block": "approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "410": {
+    "418": {
+      "op": "swap"
+    },
+    "419": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "420": {
       "block": "approval_program_claim_asset_route@8",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%28#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0"
       ]
     },
-    "412": {
+    "422": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%28#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "NoOp"
       ]
     },
-    "413": {
+    "423": {
       "op": "==",
       "defined_out": [
         "tmp%29#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%29#0"
       ]
     },
-    "414": {
+    "424": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "415": {
+    "425": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%30#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%30#0"
       ]
     },
-    "417": {
+    "427": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%30#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%30#0",
         "0"
       ]
     },
-    "418": {
+    "428": {
       "op": "!=",
       "defined_out": [
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0"
       ]
     },
-    "419": {
+    "429": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "420": {
+    "430": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%3#0"
       ]
     },
-    "423": {
+    "433": {
       "op": "btoi",
       "defined_out": [
         "tmp%32#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%32#0"
       ]
     },
-    "424": {
+    "434": {
       "callsub": "examples.auction.contract.Auction.claim_asset",
       "op": "callsub claim_asset",
-      "stack_out": []
-    },
-    "427": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "428": {
+    "437": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "438": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "440": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     },
-    "431": {
+    "443": {
       "block": "approval_program_claim_bids_route@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0"
       ]
     },
-    "433": {
+    "445": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0",
         "NoOp"
       ]
     },
-    "434": {
+    "446": {
       "op": "==",
       "defined_out": [
         "tmp%25#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%25#0"
       ]
     },
-    "435": {
+    "447": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "436": {
+    "448": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0"
       ]
     },
-    "438": {
+    "450": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0",
         "0"
       ]
     },
-    "439": {
+    "451": {
       "op": "!=",
       "defined_out": [
         "tmp%27#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%27#0"
       ]
     },
-    "440": {
+    "452": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "441": {
-      "callsub": "examples.auction.contract.Auction.claim_bids",
-      "op": "callsub claim_bids"
-    },
-    "444": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "445": {
+    "453": {
+      "callsub": "examples.auction.contract.Auction.claim_bids",
+      "op": "callsub claim_bids"
+    },
+    "456": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "457": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "459": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     },
-    "448": {
+    "462": {
       "block": "approval_program_bid_route@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "450": {
+    "464": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0",
         "NoOp"
       ]
     },
-    "451": {
+    "465": {
       "op": "==",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "452": {
+    "466": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "453": {
+    "467": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "455": {
+    "469": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "0"
       ]
     },
-    "456": {
+    "470": {
       "op": "!=",
       "defined_out": [
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0"
       ]
     },
-    "457": {
+    "471": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "458": {
+    "472": {
       "op": "txn GroupIndex",
       "defined_out": [
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0"
       ]
     },
-    "460": {
+    "474": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0",
         "1"
       ]
     },
-    "461": {
+    "475": {
       "op": "-",
       "defined_out": [
         "gtxn_idx%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%1#0"
       ]
     },
-    "462": {
+    "476": {
       "op": "dup",
       "defined_out": [
         "gtxn_idx%1#0",
         "gtxn_idx%1#0 (copy)"
       ],
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%1#0",
         "gtxn_idx%1#0 (copy)"
       ]
     },
-    "463": {
+    "477": {
       "op": "gtxns TypeEnum",
       "defined_out": [
         "gtxn_idx%1#0",
         "gtxn_type%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%1#0",
         "gtxn_type%1#0"
       ]
     },
-    "465": {
+    "479": {
       "op": "intc_1 // pay",
       "defined_out": [
         "gtxn_idx%1#0",
@@ -2252,243 +2364,292 @@
         "pay"
       ],
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%1#0",
         "gtxn_type%1#0",
         "pay"
       ]
     },
-    "466": {
+    "480": {
       "op": "==",
       "defined_out": [
         "gtxn_idx%1#0",
         "gtxn_type_matches%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%1#0",
         "gtxn_type_matches%1#0"
       ]
     },
-    "467": {
+    "481": {
       "error": "transaction type is pay",
       "op": "assert // transaction type is pay",
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%1#0"
       ]
     },
-    "468": {
+    "482": {
       "callsub": "examples.auction.contract.Auction.bid",
       "op": "callsub bid",
-      "stack_out": []
-    },
-    "471": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "472": {
+    "485": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "486": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "488": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     },
-    "475": {
+    "491": {
       "block": "approval_program_opt_in_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "477": {
+    "493": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "NoOp"
       ]
     },
-    "478": {
+    "494": {
       "op": "==",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "479": {
+    "495": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "480": {
+    "496": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "482": {
+    "498": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "0"
       ]
     },
-    "483": {
+    "499": {
       "op": "!=",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "484": {
+    "500": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "485": {
-      "callsub": "examples.auction.contract.Auction.opt_in",
-      "op": "callsub opt_in"
-    },
-    "488": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "489": {
+    "501": {
+      "callsub": "examples.auction.contract.Auction.opt_in",
+      "op": "callsub opt_in"
+    },
+    "504": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "505": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "507": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     },
-    "492": {
+    "510": {
       "block": "approval_program_start_auction_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "494": {
+    "512": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "NoOp"
       ]
     },
-    "495": {
+    "513": {
       "op": "==",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "496": {
+    "514": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "497": {
+    "515": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "499": {
+    "517": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0",
         "0"
       ]
     },
-    "500": {
+    "518": {
       "op": "!=",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "501": {
+    "519": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "502": {
+    "520": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%1#0"
       ]
     },
-    "505": {
+    "523": {
       "op": "btoi",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "506": {
+    "524": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(uint64)%2#0",
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "reinterpret_Encoded(uint64)%2#0"
       ]
     },
-    "509": {
+    "527": {
       "op": "btoi",
       "defined_out": [
         "tmp%12#0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0"
       ]
     },
-    "510": {
+    "528": {
       "op": "txn GroupIndex",
       "defined_out": [
         "tmp%12#0",
@@ -2496,12 +2657,13 @@
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "tmp%14#0"
       ]
     },
-    "512": {
+    "530": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -2510,13 +2672,14 @@
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "tmp%14#0",
         "1"
       ]
     },
-    "513": {
+    "531": {
       "op": "-",
       "defined_out": [
         "gtxn_idx%0#0",
@@ -2524,12 +2687,13 @@
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0"
       ]
     },
-    "514": {
+    "532": {
       "op": "dup",
       "defined_out": [
         "gtxn_idx%0#0",
@@ -2538,13 +2702,14 @@
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0",
         "gtxn_idx%0#0 (copy)"
       ]
     },
-    "515": {
+    "533": {
       "op": "gtxns TypeEnum",
       "defined_out": [
         "gtxn_idx%0#0",
@@ -2553,13 +2718,14 @@
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0",
         "gtxn_type%0#0"
       ]
     },
-    "517": {
+    "535": {
       "op": "intc_2 // axfer",
       "defined_out": [
         "axfer",
@@ -2569,6 +2735,7 @@
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0",
@@ -2576,7 +2743,7 @@
         "axfer"
       ]
     },
-    "518": {
+    "536": {
       "op": "==",
       "defined_out": [
         "gtxn_idx%0#0",
@@ -2585,253 +2752,318 @@
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0",
         "gtxn_type_matches%0#0"
       ]
     },
-    "519": {
+    "537": {
       "error": "transaction type is axfer",
       "op": "assert // transaction type is axfer",
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0"
       ]
     },
-    "520": {
+    "538": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "gtxn_idx%0#0",
         "tmp%12#0"
       ]
     },
-    "522": {
+    "540": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "gtxn_idx%0#0",
         "tmp%12#0",
         "tmp%13#0"
       ]
     },
-    "524": {
+    "542": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "tmp%13#0",
         "gtxn_idx%0#0"
       ]
     },
-    "526": {
+    "544": {
       "callsub": "examples.auction.contract.Auction.start_auction",
       "op": "callsub start_auction",
-      "stack_out": []
-    },
-    "529": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "530": {
+    "547": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "548": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "550": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     },
-    "533": {
+    "553": {
       "block": "approval_program_opt_into_asset_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "535": {
+    "555": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "536": {
+    "556": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "537": {
+    "557": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "538": {
+    "558": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "540": {
+    "560": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "541": {
+    "561": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "542": {
+    "562": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "543": {
+    "563": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "546": {
+    "566": {
       "op": "btoi",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "547": {
+    "567": {
       "callsub": "examples.auction.contract.Auction.opt_into_asset",
       "op": "callsub opt_into_asset",
-      "stack_out": []
-    },
-    "550": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "551": {
+    "570": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "571": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "573": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     },
-    "554": {
+    "576": {
       "block": "approval_program_bare_routing@11",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%33#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%33#0"
       ]
     },
-    "556": {
+    "578": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%33#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%33#0",
         "0"
       ]
     },
-    "557": {
+    "579": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%33#0"
       ]
     },
-    "558": {
+    "580": {
       "op": "match approval_program___algopy_default_create@12",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "562": {
+    "584": {
       "block": "approval_program_switch_case_next@16",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@17"
     },
-    "565": {
+    "587": {
       "block": "approval_program___algopy_default_create@12",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%34#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%34#0"
       ]
     },
-    "567": {
+    "589": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%34#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%34#0",
         "0"
       ]
     },
-    "568": {
+    "590": {
       "op": "==",
       "defined_out": [
         "tmp%35#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%35#0"
       ]
     },
-    "569": {
+    "591": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "570": {
-      "block": "approval_program_after_inlined_examples.auction.contract.Auction.__algopy_default_create@14",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "571": {
+    "592": {
+      "block": "approval_program_after_inlined_examples.auction.contract.Auction.__algopy_default_create@14",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "examples.auction.contract.Auction.__puya_arc4_router__%0#0"
+      ]
+    },
+    "593": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "595": {
       "op": "b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18"
     }
   }

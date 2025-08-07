@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": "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",
+  "mappings": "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",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -14,7 +14,7 @@
       "op": "intcblock 0 2 1 8"
     },
     "7": {
-      "op": "bytecblock \"box\" \"modified\" 0x \"glob\" \"loc\" \"map\" \"baz\""
+      "op": "bytecblock \"box\" 0x \"modified\" \"glob\" \"loc\" \"map\" \"baz\""
     },
     "40": {
       "block": "main_block@0",
@@ -66,7 +66,7 @@
       "op": "proto 4 1"
     },
     "55": {
-      "op": "bytec_2 // \"\"",
+      "op": "bytec_1 // \"\"",
       "stack_out": [
         "tmp%8#0"
       ]
@@ -76,10 +76,8 @@
       "stack_in": [
         "tmp%8#0"
       ],
-      "op": "bytec_2 // 0x",
-      "defined_out": [
-        "new_head#0"
-      ],
+      "op": "bytec_1 // 0x",
+      "defined_out": [],
       "stack_out": [
         "tmp%8#0",
         "new_head#0"
@@ -88,7 +86,6 @@
     "57": {
       "op": "frame_dig -2",
       "defined_out": [
-        "new_head#0",
         "new_items_count#0 (copy)"
       ],
       "stack_out": [
@@ -101,7 +98,6 @@
       "op": "intc_1 // 2",
       "defined_out": [
         "2",
-        "new_head#0",
         "new_items_count#0 (copy)"
       ],
       "stack_out": [
@@ -113,10 +109,7 @@
     },
     "60": {
       "op": "*",
-      "defined_out": [
-        "item_offset_adjustment#0",
-        "new_head#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "tmp%8#0",
         "new_head#0",
@@ -126,9 +119,7 @@
     "61": {
       "op": "frame_dig -4",
       "defined_out": [
-        "array_items_count#0 (copy)",
-        "item_offset_adjustment#0",
-        "new_head#0"
+        "array_items_count#0 (copy)"
       ],
       "stack_out": [
         "tmp%8#0",
@@ -150,8 +141,6 @@
     "64": {
       "op": "*",
       "defined_out": [
-        "item_offset_adjustment#0",
-        "new_head#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -183,12 +172,6 @@
     },
     "67": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "head_offset#0",
-        "item_offset_adjustment#0",
-        "new_head#0",
-        "tmp%1#0"
-      ],
       "stack_out": [
         "tmp%8#0",
         "new_head#0",
@@ -411,13 +394,19 @@
     },
     "91": {
       "op": "concat",
+      "defined_out": [
+        "head_offset#0",
+        "item_offset_adjustment#0",
+        "new_head#0",
+        "tmp%6#0"
+      ],
       "stack_out": [
         "tmp%8#0",
         "new_head#0",
         "item_offset_adjustment#0",
         "tmp%1#0",
         "head_offset#0",
-        "new_head#0"
+        "tmp%6#0"
       ]
     },
     "92": {
@@ -525,7 +514,7 @@
     "105": {
       "op": "len",
       "defined_out": [
-        "item_offset_adjustment#0"
+        "tmp%7#0"
       ],
       "stack_out": [
         "tmp%8#0",
@@ -533,14 +522,12 @@
         "item_offset_adjustment#0",
         "tmp%1#0",
         "head_offset#0",
-        "item_offset_adjustment#0"
+        "tmp%7#0"
       ]
     },
     "106": {
       "op": "frame_bury 2",
-      "defined_out": [
-        "item_offset_adjustment#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "tmp%8#0",
         "new_head#0",
@@ -552,7 +539,6 @@
     "108": {
       "op": "frame_dig -2",
       "defined_out": [
-        "item_offset_adjustment#0",
         "new_items_count#0 (copy)"
       ],
       "stack_out": [
@@ -568,7 +554,6 @@
       "op": "intc_1 // 2",
       "defined_out": [
         "2",
-        "item_offset_adjustment#0",
         "new_items_count#0 (copy)"
       ],
       "stack_out": [
@@ -584,7 +569,6 @@
     "111": {
       "op": "*",
       "defined_out": [
-        "item_offset_adjustment#0",
         "tmp%8#0"
       ],
       "stack_out": [
@@ -599,7 +583,6 @@
     "112": {
       "op": "frame_bury 0",
       "defined_out": [
-        "item_offset_adjustment#0",
         "tmp%8#0"
       ],
       "stack_out": [
@@ -634,25 +617,18 @@
     },
     "116": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "head_offset#0",
-        "item_offset_adjustment#0",
-        "tmp%8#0"
-      ],
       "stack_out": [
         "tmp%8#0",
         "new_head#0",
         "item_offset_adjustment#0",
         "tmp%1#0",
         "head_offset#0",
-        "head_offset#0"
+        "0"
       ]
     },
     "117": {
       "op": "frame_bury 4",
       "defined_out": [
-        "head_offset#0",
-        "item_offset_adjustment#0",
         "tmp%8#0"
       ],
       "stack_out": [
@@ -877,13 +853,19 @@
     },
     "142": {
       "op": "concat",
+      "defined_out": [
+        "head_offset#0",
+        "item_offset_adjustment#0",
+        "new_head#0",
+        "tmp%13#0"
+      ],
       "stack_out": [
         "tmp%8#0",
         "new_head#0",
         "item_offset_adjustment#0",
         "tmp%1#0",
         "head_offset#0",
-        "new_head#0"
+        "tmp%13#0"
       ]
     },
     "143": {
@@ -1859,14 +1841,14 @@
       "defined_out": [
         "end_of_tail#0",
         "end_offset#0",
-        "original_item_length#0",
-        "original_offset#0"
+        "original_offset#0",
+        "tmp%9#0"
       ],
       "stack_out": [
         "original_offset#0",
         "end_of_tail#0",
         "end_offset#0",
-        "original_item_length#0"
+        "tmp%9#0"
       ]
     },
     "267": {
@@ -1874,7 +1856,6 @@
       "defined_out": [
         "end_of_tail#0",
         "end_offset#0",
-        "original_item_length#0",
         "original_offset#0"
       ],
       "stack_out": [
@@ -1890,7 +1871,6 @@
         "end_of_tail#0",
         "end_offset#0",
         "new_item#0 (copy)",
-        "original_item_length#0",
         "original_offset#0"
       ],
       "stack_out": [
@@ -1906,16 +1886,15 @@
       "defined_out": [
         "end_of_tail#0",
         "end_offset#0",
-        "new_item_length#0",
-        "original_item_length#0",
-        "original_offset#0"
+        "original_offset#0",
+        "tmp%10#0"
       ],
       "stack_out": [
         "original_item_length#0",
         "original_offset#0",
         "end_of_tail#0",
         "end_offset#0",
-        "new_item_length#0"
+        "tmp%10#0"
       ]
     },
     "272": {
@@ -1923,8 +1902,6 @@
       "defined_out": [
         "end_of_tail#0",
         "end_offset#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "original_offset#0"
       ],
       "stack_out": [
@@ -1975,8 +1952,6 @@
       "defined_out": [
         "end_of_tail#0",
         "end_offset#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%11#0"
       ],
       "stack_out": [
@@ -2003,8 +1978,6 @@
       "defined_out": [
         "end_of_tail#0",
         "end_offset#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%12#0"
       ],
       "stack_out": [
@@ -2051,8 +2024,6 @@
     "289": {
       "op": "substring3",
       "defined_out": [
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%12#0",
         "tmp%13#0"
       ],
@@ -2065,11 +2036,7 @@
     },
     "290": {
       "op": "concat",
-      "defined_out": [
-        "new_head_and_tail#0",
-        "new_item_length#0",
-        "original_item_length#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "original_item_length#0",
         "new_item_length#0",
@@ -2098,9 +2065,6 @@
     "294": {
       "op": "*",
       "defined_out": [
-        "new_head_and_tail#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%15#0"
       ],
       "stack_out": [
@@ -2134,9 +2098,6 @@
     "298": {
       "op": "+",
       "defined_out": [
-        "new_head_and_tail#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%15#0",
         "tmp%16#0"
       ],
@@ -2162,9 +2123,6 @@
     "300": {
       "op": "*",
       "defined_out": [
-        "new_head_and_tail#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%15#0",
         "tmp%17#0"
       ],
@@ -2191,10 +2149,6 @@
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "defined_out": [
-        "head_offset#0",
-        "new_head_and_tail#0",
-        "new_item_length#0",
-        "original_item_length#0",
         "tmp%15#0"
       ],
       "stack_out": [
@@ -2399,6 +2353,12 @@
     },
     "322": {
       "op": "+",
+      "defined_out": [
+        "head_offset#0",
+        "new_head_and_tail#0",
+        "new_item_length#0",
+        "tail_offset#0"
+      ],
       "stack_out": [
         "original_item_length#0",
         "new_item_length#0",
@@ -2433,6 +2393,13 @@
     },
     "325": {
       "op": "-",
+      "defined_out": [
+        "head_offset#0",
+        "new_head_and_tail#0",
+        "new_item_length#0",
+        "original_item_length#0",
+        "tail_offset#0"
+      ],
       "stack_out": [
         "original_item_length#0",
         "new_item_length#0",
@@ -2525,13 +2492,20 @@
     },
     "335": {
       "op": "replace3",
+      "defined_out": [
+        "head_offset#0",
+        "new_head_and_tail#0",
+        "new_item_length#0",
+        "original_item_length#0",
+        "tmp%23#0"
+      ],
       "stack_out": [
         "original_item_length#0",
         "new_item_length#0",
         "new_head_and_tail#0",
         "tmp%15#0",
         "head_offset#0",
-        "new_head_and_tail#0"
+        "tmp%23#0"
       ]
     },
     "336": {
@@ -2701,7 +2675,7 @@
       ]
     },
     "362": {
-      "op": "bytec_2 // 0x",
+      "op": "bytec_1 // 0x",
       "defined_out": [
         "0x",
         "tmp%0#0"
@@ -3321,7 +3295,7 @@
       ]
     },
     "456": {
-      "op": "bytec_2 // 0x",
+      "op": "bytec_1 // 0x",
       "defined_out": [
         "0x",
         "aggregate%offset_as_uint16%0#0",
@@ -3715,7 +3689,7 @@
       ]
     },
     "499": {
-      "op": "bytec_2 // 0x",
+      "op": "bytec_1 // 0x",
       "stack_out": [
         "struct#0",
         "tmp%2#0",
@@ -4054,7 +4028,7 @@
       ]
     },
     "540": {
-      "op": "bytec_2 // 0x",
+      "op": "bytec_1 // 0x",
       "stack_out": [
         "struct#0",
         "extract_uint16%2#0",
@@ -4466,7 +4440,7 @@
       ]
     },
     "587": {
-      "op": "bytec_2 // 0x",
+      "op": "bytec_1 // 0x",
       "stack_out": [
         "struct#0",
         "box_prefixed_key%0#0",
@@ -4615,7 +4589,7 @@
       "params": {},
       "block": "modify_block@0",
       "stack_in": [],
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "defined_out": [
         "\"modified\""
       ],
@@ -4651,7 +4625,7 @@
       ]
     },
     "615": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "aggregate%length_uint16%0#0",
         "\"modified\""
@@ -5481,7 +5455,7 @@
       "stack_out": []
     },
     "702": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "\"modified\""
       ]
@@ -5514,7 +5488,7 @@
       ]
     },
     "708": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "aggregate%length_uint16%1#0",
         "\"modified\""
@@ -6440,7 +6414,7 @@
       "stack_out": []
     },
     "802": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "\"modified\""
       ]
@@ -6473,7 +6447,7 @@
       ]
     },
     "808": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "aggregate%length_uint16%2#0",
         "\"modified\""
@@ -7295,7 +7269,7 @@
       "stack_out": []
     },
     "897": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "\"modified\""
       ]
@@ -7328,7 +7302,7 @@
       ]
     },
     "903": {
-      "op": "bytec_1 // \"modified\"",
+      "op": "bytec_2 // \"modified\"",
       "stack_out": [
         "aggregate%length_uint16%3#0",
         "\"modified\""
@@ -8627,63 +8601,85 @@
     "1037": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "1040": {
+      "op": "bytec_1 // \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1041": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "1039": {
+    "1043": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "1040": {
+    "1044": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "1041": {
+    "1045": {
       "op": "bz approval_program_bare_routing@8",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "1044": {
+    "1048": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "1047": {
+    "1051": {
       "op": "pushbytes 0x526e8bbf // method \"append()void\"",
       "defined_out": [
         "Method(append()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(append()void)"
       ]
     },
-    "1053": {
+    "1057": {
       "op": "pushbytes 0x95fef13d // method \"modify()void\"",
       "defined_out": [
         "Method(append()void)",
@@ -8691,12 +8687,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(append()void)",
         "Method(modify()void)"
       ]
     },
-    "1059": {
+    "1063": {
       "op": "pushbytes 0x0c29444b // method \"get()(uint64,string)[]\"",
       "defined_out": [
         "Method(append()void)",
@@ -8705,494 +8702,626 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(append()void)",
         "Method(modify()void)",
         "Method(get()(uint64,string)[])"
       ]
     },
-    "1065": {
+    "1069": {
       "op": "uncover 3",
       "stack_out": [
+        "tmp%0#0",
         "Method(append()void)",
         "Method(modify()void)",
         "Method(get()(uint64,string)[])",
         "tmp%2#0"
       ]
     },
-    "1067": {
+    "1071": {
       "op": "match approval_program_append_route@3 approval_program_modify_route@4 approval_program_get_route@5",
-      "stack_out": []
-    },
-    "1075": {
-      "block": "approval_program_after_if_else@15",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "1076": {
+    "1079": {
+      "block": "approval_program_after_if_else@15",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1080": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1082": {
       "block": "approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "1077": {
+    "1084": {
+      "op": "swap"
+    },
+    "1085": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "1086": {
       "block": "approval_program_get_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "1079": {
+    "1088": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "NoOp"
       ]
     },
-    "1080": {
+    "1089": {
       "op": "==",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "1081": {
+    "1090": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "1082": {
+    "1091": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "1084": {
+    "1093": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "0"
       ]
     },
-    "1085": {
+    "1094": {
       "op": "!=",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "1086": {
+    "1095": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "1087": {
+    "1096": {
       "callsub": "test_cases.state_mutations.contract.Contract.get",
       "op": "callsub get",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "1090": {
+    "1099": {
       "op": "pushbytes 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "0x151f7c75"
       ]
     },
-    "1096": {
+    "1105": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%15#0"
       ]
     },
-    "1097": {
+    "1106": {
       "op": "concat",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "1098": {
+    "1107": {
       "op": "log",
-      "stack_out": []
-    },
-    "1099": {
-      "op": "intc_2 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "1100": {
+    "1108": {
+      "op": "intc_2 // 1",
+      "defined_out": [
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1109": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1111": {
       "op": "b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16"
     },
-    "1103": {
+    "1114": {
       "block": "approval_program_modify_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "1105": {
+    "1116": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "1106": {
+    "1117": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "1107": {
+    "1118": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "1108": {
+    "1119": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "1110": {
+    "1121": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "1111": {
+    "1122": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "1112": {
+    "1123": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "1113": {
-      "callsub": "test_cases.state_mutations.contract.Contract.modify",
-      "op": "callsub modify"
-    },
-    "1116": {
-      "op": "intc_2 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "1117": {
+    "1124": {
+      "callsub": "test_cases.state_mutations.contract.Contract.modify",
+      "op": "callsub modify"
+    },
+    "1127": {
+      "op": "intc_2 // 1",
+      "defined_out": [
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1128": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1130": {
       "op": "b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16"
     },
-    "1120": {
+    "1133": {
       "block": "approval_program_append_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "1122": {
+    "1135": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "1123": {
+    "1136": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "1124": {
+    "1137": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "1125": {
+    "1138": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
-      ]
-    },
-    "1127": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0",
-        "0"
-      ]
-    },
-    "1128": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%6#0"
-      ],
-      "stack_out": [
-        "tmp%6#0"
-      ]
-    },
-    "1129": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "1130": {
-      "callsub": "test_cases.state_mutations.contract.Contract.append",
-      "op": "callsub append"
-    },
-    "1133": {
-      "op": "intc_2 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "tmp%0#0"
-      ]
-    },
-    "1134": {
-      "op": "b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16"
-    },
-    "1137": {
-      "block": "approval_program_bare_routing@8",
-      "stack_in": [],
-      "op": "txn OnCompletion",
-      "defined_out": [
-        "tmp%17#0"
-      ],
-      "stack_out": [
-        "tmp%17#0"
-      ]
-    },
-    "1139": {
-      "op": "intc_2 // 1",
-      "defined_out": [
-        "1",
-        "tmp%17#0"
-      ],
-      "stack_out": [
-        "tmp%17#0",
-        "1"
       ]
     },
     "1140": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%5#0",
+        "0"
+      ]
+    },
+    "1141": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%6#0"
+      ]
+    },
+    "1142": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1143": {
+      "callsub": "test_cases.state_mutations.contract.Contract.append",
+      "op": "callsub append"
+    },
+    "1146": {
+      "op": "intc_2 // 1",
+      "defined_out": [
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1147": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1149": {
+      "op": "b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16"
+    },
+    "1152": {
+      "block": "approval_program_bare_routing@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%17#0"
+      ]
+    },
+    "1154": {
+      "op": "intc_2 // 1",
+      "defined_out": [
         "1",
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
+        "tmp%17#0",
+        "1"
+      ]
+    },
+    "1155": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "1",
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "1",
         "0"
       ]
     },
-    "1141": {
+    "1156": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "1",
         "0",
         "tmp%17#0"
       ]
     },
-    "1143": {
+    "1158": {
       "op": "match approval_program_opt_in@9 approval_program___algopy_default_create@10",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "1149": {
+    "1164": {
       "block": "approval_program_switch_case_next@14",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@15"
     },
-    "1152": {
+    "1167": {
       "block": "approval_program___algopy_default_create@10",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "1154": {
+    "1169": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0",
         "0"
       ]
     },
-    "1155": {
+    "1170": {
       "op": "==",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "1156": {
+    "1171": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "1157": {
-      "block": "approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__algopy_default_create@12",
-      "stack_in": [],
-      "op": "intc_2 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "1158": {
+    "1172": {
+      "block": "approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__algopy_default_create@12",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_2 // 1",
+      "defined_out": [
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1173": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1175": {
       "op": "b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16"
     },
-    "1161": {
+    "1178": {
       "block": "approval_program_opt_in@9",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "1163": {
+    "1180": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0",
         "0"
       ]
     },
-    "1164": {
+    "1181": {
       "op": "!=",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "1165": {
+    "1182": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "1166": {
-      "callsub": "test_cases.state_mutations.contract.Contract.opt_in",
-      "op": "callsub opt_in"
-    },
-    "1169": {
-      "op": "intc_2 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "1170": {
+    "1183": {
+      "callsub": "test_cases.state_mutations.contract.Contract.opt_in",
+      "op": "callsub opt_in"
+    },
+    "1186": {
+      "op": "intc_2 // 1",
+      "defined_out": [
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_mutations.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1187": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "1189": {
       "op": "b approval_program_after_inlined_test_cases.state_mutations.contract.Contract.__puya_arc4_router__@16"
     }
   }

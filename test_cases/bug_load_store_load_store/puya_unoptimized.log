@@ -638,7 +638,6 @@ debug: Inserted main_if_body@6.ops[6]: 'l-store-copy val#0 0'
 debug: Replaced main_if_body@6.ops[8]: 'v-load val#0' with 'l-load val#0'
 debug: Inserted main_after_if_else@7.ops[1]: 'l-store-copy val#0 0'
 debug: Replaced main_after_if_else@7.ops[3]: 'v-load val#0' with 'l-load val#0'
-debug: Found 7 edge set/s for test_cases.bug_load_store_load_store.contract.MyContract.approval_program
 debug: test_cases.bug_load_store_load_store.contract.MyContract.approval_program f-stack entry: ['val#11']
 debug: test_cases.bug_load_store_load_store.contract.MyContract.approval_program f-stack on first store: ['val#0', '_idx#0']
 bug_load_store_load_store/contract.py:10 debug: optimizing TEAL subroutine ops test_cases.bug_load_store_load_store.contract.MyContract.approval_program() -> uint64:

@@ -74,6 +74,8 @@ greet_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    pushbytes ""
 
 approval_program_block@0:
 
@@ -103,8 +105,11 @@ approval_program_after_if_else@12:
     // compile/apps.py:58
     // class HelloTmpl(HelloBase):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_greet_route@5:
@@ -136,6 +141,7 @@ approval_program_greet_route@5:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13
 
 approval_program_delete_route@4:
@@ -151,6 +157,7 @@ approval_program_delete_route@4:
     assert // can only call when not creating
     callsub delete
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13
 
 approval_program_create_route@3:
@@ -166,6 +173,7 @@ approval_program_create_route@3:
     assert // can only call when creating
     callsub create
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13
 
 approval_program_bare_routing@8:
@@ -190,4 +198,5 @@ approval_program_update@9:
     assert // can only call when not creating
     callsub update
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.compile.apps.HelloTmpl.__puya_arc4_router__@13

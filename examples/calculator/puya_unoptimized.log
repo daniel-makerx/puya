@@ -944,14 +944,7 @@ debug: Inserted mul_block@0.ops[3]: 'l-store-copy tmp%0#0 0'
 debug: Replaced mul_block@0.ops[5]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
 debug: Inserted div_block@0.ops[3]: 'l-store-copy tmp%0#0 0'
 debug: Replaced div_block@0.ops[5]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
-debug: Found 2 edge set/s for examples.calculator.contract.MyContract.approval_program
-debug: Allocated 1 variable/s to x-stack: b#0
-debug: shared x-stack for main_if_body@1 -> main_after_if_else@3: b#0
-debug: shared x-stack for main_else_body@2 -> main_after_if_else@3: b#0
-debug: Found 1 edge set/s for examples.calculator.contract.itoa
-debug: Found 4 edge set/s for examples.calculator.contract.MyContract.op
-debug: Found 4 edge set/s for examples.calculator.contract.MyContract.do_calc
-debug: examples.calculator.contract.MyContract.approval_program f-stack entry: ['a#0', 'action#0']
+debug: examples.calculator.contract.MyContract.approval_program f-stack entry: ['a#0', 'action#0', 'b#0']
 debug: examples.calculator.contract.MyContract.approval_program f-stack on first store: ['num_args#0']
 debug: examples.calculator.contract.itoa f-stack entry: []
 debug: examples.calculator.contract.itoa f-stack on first store: ['radix#0']

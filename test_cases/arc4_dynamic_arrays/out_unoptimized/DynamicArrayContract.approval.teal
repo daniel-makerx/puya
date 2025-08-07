@@ -5,6 +5,7 @@
 main:
     intcblock 2 0 1 4
     bytecblock 0x "a" "bee" "Hello World"
+    bytec_0 // ""
 
 main_block@0:
 
@@ -37,8 +38,10 @@ main_after_if_else@15:
     // arc4_dynamic_arrays/contract.py:38
     // class DynamicArrayContract(ARC4Contract):
     intc_1 // 0
+    bury 1
 
 main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16:
+    dup
     return
 
 main_test_nested_tuple_modification_route@8:
@@ -54,6 +57,7 @@ main_test_nested_tuple_modification_route@8:
     assert // can only call when not creating
     callsub test_nested_tuple_modification
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 main_test_nested_struct_replacement_route@7:
@@ -69,6 +73,7 @@ main_test_nested_struct_replacement_route@7:
     assert // can only call when not creating
     callsub test_nested_struct_replacement
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 main_test_mixed_multiple_dynamic_elements_route@6:
@@ -84,6 +89,7 @@ main_test_mixed_multiple_dynamic_elements_route@6:
     assert // can only call when not creating
     callsub test_mixed_multiple_dynamic_elements
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 main_test_mixed_single_dynamic_elements_route@5:
@@ -99,6 +105,7 @@ main_test_mixed_single_dynamic_elements_route@5:
     assert // can only call when not creating
     callsub test_mixed_single_dynamic_elements
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 main_test_dynamic_elements_route@4:
@@ -114,6 +121,7 @@ main_test_dynamic_elements_route@4:
     assert // can only call when not creating
     callsub test_dynamic_elements
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 main_test_static_elements_route@3:
@@ -129,6 +137,7 @@ main_test_static_elements_route@3:
     assert // can only call when not creating
     callsub test_static_elements
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 main_bare_routing@11:
@@ -154,6 +163,7 @@ main_block@17:
 
 main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__algopy_default_create@18:
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.__puya_arc4_router__@16
 
 
@@ -649,6 +659,10 @@ get_u16_arr2_block@0:
 
 // test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.test_static_elements() -> void:
 test_static_elements:
+    // arc4_dynamic_arrays/contract.py:39-40
+    // @arc4.abimethod()
+    // def test_static_elements(self) -> None:
+    proto 0 0
 
 test_static_elements_block@0:
     // arc4_dynamic_arrays/contract.py:41
@@ -753,7 +767,7 @@ test_static_elements_block@0:
     // assert array.pop() == struct1
     pushint 10 // 10
     callsub dynamic_array_pop_fixed_size
-    pop
+    cover 2
     ==
     assert
     retsub
@@ -1046,6 +1060,10 @@ test_dynamic_elements_block@0:
 
 // test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.test_mixed_single_dynamic_elements() -> void:
 test_mixed_single_dynamic_elements:
+    // arc4_dynamic_arrays/contract.py:74-75
+    // @arc4.abimethod()
+    // def test_mixed_single_dynamic_elements(self) -> None:
+    proto 0 0
 
 test_mixed_single_dynamic_elements_block@0:
     // arc4_dynamic_arrays/contract.py:76
@@ -1257,7 +1275,7 @@ test_mixed_single_dynamic_elements_block@0:
     // arc4_dynamic_arrays/contract.py:89
     // assert array.pop() == struct1
     callsub dynamic_array_pop_dynamic_element
-    pop
+    cover 4
     dig 3
     ==
     assert
@@ -1415,6 +1433,10 @@ test_mixed_single_dynamic_elements_block@0:
 
 // test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.test_mixed_multiple_dynamic_elements() -> void:
 test_mixed_multiple_dynamic_elements:
+    // arc4_dynamic_arrays/contract.py:97-98
+    // @arc4.abimethod()
+    // def test_mixed_multiple_dynamic_elements(self) -> None:
+    proto 0 0
 
 test_mixed_multiple_dynamic_elements_block@0:
     // arc4_dynamic_arrays/contract.py:100
@@ -1630,7 +1652,7 @@ test_mixed_multiple_dynamic_elements_block@0:
     // arc4_dynamic_arrays/contract.py:112
     // assert array.pop() == struct1
     callsub dynamic_array_pop_dynamic_element
-    pop
+    cover 2
     ==
     assert
     retsub
@@ -1936,6 +1958,10 @@ test_nested_struct_replacement_block@0:
 
 // test_cases.arc4_dynamic_arrays.contract.DynamicArrayContract.test_nested_tuple_modification() -> void:
 test_nested_tuple_modification:
+    // arc4_dynamic_arrays/contract.py:141-142
+    // @arc4.abimethod()
+    // def test_nested_tuple_modification(self) -> None:
+    proto 0 0
 
 test_nested_tuple_modification_block@0:
     // arc4_dynamic_arrays/contract.py:143
@@ -2240,7 +2266,8 @@ test_nested_tuple_modification_block@0:
     substring3
     intc_0 // 2
     callsub dynamic_array_pop_fixed_size
-    bury 1
+    swap
+    cover 3
     dig 1
     pushint 22 // 22
     extract_uint16

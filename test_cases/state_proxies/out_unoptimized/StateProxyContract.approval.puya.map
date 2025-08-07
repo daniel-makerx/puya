@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AA6DQ;;;;;AAAJ;AACO;;;;;AAAP;AAKI;;;;;;;;;AAAJ;AACO;;AAAP;AAKI;;;;;;;;;AAAJ;AACO;AAAP;AArDsD;;;;AAAf;AAAnC;AAGO;;AAAA;AAAA;AAC0B;;;;;;AAFL;;;;;;;AAAxB;;AAAA;AAIe;;AAAnB;;AAKA;AAAqB;AAArB;AACY;;AAAZ;AAA0B;;AAA1B;AACY;;AAAZ;AAA0B;;AAA1B;;AAII;AAAJ;AACgB;;AAAZ;AAAJ;AACgB;;AAAZ;AAAJ;AACiB;;;AAAb;AAAA;AAAA;AAAJ;;;AAI+B;;;AAAzB;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACQ;AAAP;AAAP;;AAIsB;;;AAAuB;;;AAAA;AAAvC;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACQ;AAAP;AAAP;;AAIuB;;;AAAjB;AAAA;AAAA;AAAoC;;;AAAA;AAApC;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACQ;AAAP;AAAP;;AAxCR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;;;AAAA;;AAqCK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAPA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AANA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AA6DQ;;;;;AAAJ;AACO;;;;;AAAP;AAKI;;;;;;;;;AAAJ;AACO;;AAAP;AAKI;;;;;;;;;AAAJ;AACO;AAAP;AArDsD;;;;AAAf;AAAnC;AAGO;;AAAA;AAAA;AAC0B;;;;;;AAFL;;;;;;;AAAxB;;AAAA;AAIe;;AAAnB;;AAKA;AAAqB;AAArB;AACY;;AAAZ;AAA0B;;AAA1B;AACY;;AAAZ;AAA0B;;AAA1B;;AAII;AAAJ;AACgB;;AAAZ;AAAJ;AACgB;;AAAZ;AAAJ;AACiB;;;AAAb;AAAA;AAAA;AAAJ;;;AAI+B;;;AAAzB;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACQ;AAAP;AAAP;;AAIsB;;;AAAuB;;;AAAA;AAAvC;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACQ;AAAP;AAAP;;AAIuB;;;AAAjB;AAAA;AAAA;AAAoC;;;AAAA;AAApC;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AACQ;AAAP;AAAP;;;;;;;AAxCR;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;;;AAAA;;;;;;;AAqCK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAPA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AANA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -902,63 +902,85 @@
     "200": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "203": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "205": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "202": {
+    "207": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "203": {
+    "208": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "204": {
+    "209": {
       "op": "bz approval_program_bare_routing@10",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "207": {
+    "212": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "210": {
+    "215": {
       "op": "pushbytes 0x4c5c61ba // method \"create()void\"",
       "defined_out": [
         "Method(create()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)"
       ]
     },
-    "216": {
+    "221": {
       "op": "pushbytes 0x44977246 // method \"clear()void\"",
       "defined_out": [
         "Method(clear()void)",
@@ -966,12 +988,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)",
         "Method(clear()void)"
       ]
     },
-    "222": {
+    "227": {
       "op": "pushbytes 0xbd8868b9 // method \"order_of_eval_global()void\"",
       "defined_out": [
         "Method(clear()void)",
@@ -980,13 +1003,14 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)",
         "Method(clear()void)",
         "Method(order_of_eval_global()void)"
       ]
     },
-    "228": {
+    "233": {
       "op": "pushbytes 0xd0e289b0 // method \"order_of_eval_local()void\"",
       "defined_out": [
         "Method(clear()void)",
@@ -996,6 +1020,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)",
         "Method(clear()void)",
@@ -1003,7 +1028,7 @@
         "Method(order_of_eval_local()void)"
       ]
     },
-    "234": {
+    "239": {
       "op": "pushbytes 0x74445702 // method \"order_of_eval_box()void\"",
       "defined_out": [
         "Method(clear()void)",
@@ -1014,6 +1039,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create()void)",
         "Method(clear()void)",
@@ -1022,9 +1048,10 @@
         "Method(order_of_eval_box()void)"
       ]
     },
-    "240": {
+    "245": {
       "op": "uncover 5",
       "stack_out": [
+        "tmp%0#0",
         "Method(create()void)",
         "Method(clear()void)",
         "Method(order_of_eval_global()void)",
@@ -1033,465 +1060,589 @@
         "tmp%2#0"
       ]
     },
-    "242": {
+    "247": {
       "op": "match approval_program_create_route@3 approval_program_clear_route@4 approval_program_order_of_eval_global_route@5 approval_program_order_of_eval_local_route@6 approval_program_order_of_eval_box_route@7",
-      "stack_out": []
-    },
-    "254": {
-      "block": "approval_program_after_if_else@11",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "255": {
+    "259": {
+      "block": "approval_program_after_if_else@11",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "260": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "262": {
       "block": "approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "256": {
+    "264": {
+      "op": "swap"
+    },
+    "265": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "266": {
       "block": "approval_program_order_of_eval_box_route@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "258": {
+    "268": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0",
         "NoOp"
       ]
     },
-    "259": {
+    "269": {
       "op": "==",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "260": {
+    "270": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "261": {
+    "271": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "263": {
+    "273": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "0"
       ]
     },
-    "264": {
+    "274": {
       "op": "!=",
       "defined_out": [
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0"
       ]
     },
-    "265": {
+    "275": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "266": {
-      "callsub": "test_cases.state_proxies.contract.StateProxyContract.order_of_eval_box",
-      "op": "callsub order_of_eval_box"
-    },
-    "269": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "270": {
+    "276": {
+      "callsub": "test_cases.state_proxies.contract.StateProxyContract.order_of_eval_box",
+      "op": "callsub order_of_eval_box"
+    },
+    "279": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "280": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "282": {
       "op": "b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12"
     },
-    "273": {
+    "285": {
       "block": "approval_program_order_of_eval_local_route@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "275": {
+    "287": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "NoOp"
       ]
     },
-    "276": {
+    "288": {
       "op": "==",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "277": {
+    "289": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "278": {
+    "290": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "280": {
+    "292": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "0"
       ]
     },
-    "281": {
+    "293": {
       "op": "!=",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "282": {
+    "294": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "283": {
-      "callsub": "test_cases.state_proxies.contract.StateProxyContract.order_of_eval_local",
-      "op": "callsub order_of_eval_local"
-    },
-    "286": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "287": {
+    "295": {
+      "callsub": "test_cases.state_proxies.contract.StateProxyContract.order_of_eval_local",
+      "op": "callsub order_of_eval_local"
+    },
+    "298": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "299": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "301": {
       "op": "b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12"
     },
-    "290": {
+    "304": {
       "block": "approval_program_order_of_eval_global_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "292": {
+    "306": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "NoOp"
       ]
     },
-    "293": {
+    "307": {
       "op": "==",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "294": {
+    "308": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "295": {
+    "309": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "297": {
+    "311": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "0"
       ]
     },
-    "298": {
+    "312": {
       "op": "!=",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "299": {
+    "313": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "300": {
-      "callsub": "test_cases.state_proxies.contract.StateProxyContract.order_of_eval_global",
-      "op": "callsub order_of_eval_global"
-    },
-    "303": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "304": {
+    "314": {
+      "callsub": "test_cases.state_proxies.contract.StateProxyContract.order_of_eval_global",
+      "op": "callsub order_of_eval_global"
+    },
+    "317": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "318": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "320": {
       "op": "b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12"
     },
-    "307": {
+    "323": {
       "block": "approval_program_clear_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "309": {
+    "325": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "310": {
+    "326": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "311": {
+    "327": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "312": {
+    "328": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "314": {
+    "330": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "315": {
+    "331": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "316": {
+    "332": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "317": {
-      "callsub": "test_cases.state_proxies.contract.StateProxyContract.clear",
-      "op": "callsub clear"
-    },
-    "320": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "321": {
+    "333": {
+      "callsub": "test_cases.state_proxies.contract.StateProxyContract.clear",
+      "op": "callsub clear"
+    },
+    "336": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "337": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "339": {
       "op": "b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12"
     },
-    "324": {
+    "342": {
       "block": "approval_program_create_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "326": {
+    "344": {
       "op": "intc_1 // OptIn",
       "defined_out": [
         "OptIn",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "OptIn"
       ]
     },
-    "327": {
+    "345": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "328": {
+    "346": {
       "error": "OnCompletion is not OptIn",
       "op": "assert // OnCompletion is not OptIn",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "329": {
+    "347": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "331": {
+    "349": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "332": {
+    "350": {
       "op": "==",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "333": {
+    "351": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "334": {
-      "callsub": "test_cases.state_proxies.contract.StateProxyContract.create",
-      "op": "callsub create"
-    },
-    "337": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "338": {
+    "352": {
+      "callsub": "test_cases.state_proxies.contract.StateProxyContract.create",
+      "op": "callsub create"
+    },
+    "355": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "356": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "358": {
       "op": "b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12"
     },
-    "341": {
+    "361": {
       "block": "approval_program_bare_routing@10",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@11"
     }
   }

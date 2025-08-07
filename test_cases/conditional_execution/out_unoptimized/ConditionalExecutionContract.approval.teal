@@ -37,6 +37,11 @@ __init___block@0:
 
 // test_cases.conditional_execution.contract.ConditionalExecutionContract.approval_program() -> uint64:
 approval_program:
+    // conditional_execution/contract.py:9
+    // def approval_program(self) -> bool:
+    proto 0 1
+    pushbytes ""
+    dupn 10
 
 approval_program_block@0:
     // conditional_execution/contract.py:10-11
@@ -76,12 +81,14 @@ approval_program_and_contd@5:
 
 approval_program_bool_true@6:
     intc_1 // 1
+    frame_bury 0
 
 approval_program_bool_merge@8:
     // conditional_execution/contract.py:12-14
     // self.assert_and_reset(
     //     self.did_execute_a and not self.did_execute_b,
     // )
+    frame_dig 0
     callsub assert_and_reset
     // conditional_execution/contract.py:16-17
     // # 'or' executes rhs if lhs is False
@@ -120,12 +127,14 @@ approval_program_and_contd@13:
 
 approval_program_bool_true@14:
     intc_1 // 1
+    frame_bury 1
 
 approval_program_bool_merge@16:
     // conditional_execution/contract.py:18-20
     // self.assert_and_reset(
     //     self.did_execute_a and self.did_execute_b,
     // )
+    frame_dig 1
     callsub assert_and_reset
     // conditional_execution/contract.py:22-23
     // # 'and' won't execute rhs if lhs is False
@@ -164,12 +173,14 @@ approval_program_and_contd@21:
 
 approval_program_bool_true@22:
     intc_1 // 1
+    frame_bury 2
 
 approval_program_bool_merge@24:
     // conditional_execution/contract.py:24-26
     // self.assert_and_reset(
     //     self.did_execute_a and not self.did_execute_b,
     // )
+    frame_dig 2
     callsub assert_and_reset
     // conditional_execution/contract.py:28-29
     // # 'and' executes rhs if lhs is True
@@ -208,22 +219,24 @@ approval_program_and_contd@29:
 
 approval_program_bool_true@30:
     intc_1 // 1
+    frame_bury 3
 
 approval_program_bool_merge@32:
     // conditional_execution/contract.py:30-32
     // self.assert_and_reset(
     //     self.did_execute_a and self.did_execute_b,
     // )
+    frame_dig 3
     callsub assert_and_reset
     // conditional_execution/contract.py:34-35
     // # Tuples are fully evaluated before indexing is done
     // (self.func_a(True), self.func_b(True))[0]
     intc_1 // 1
     callsub func_a
-    pop
+    frame_bury 9
     intc_1 // 1
     callsub func_b
-    pop
+    frame_bury 10
     // conditional_execution/contract.py:37
     // self.did_execute_a and self.did_execute_b,
     intc_0 // 0
@@ -243,12 +256,14 @@ approval_program_and_contd@33:
 
 approval_program_bool_true@34:
     intc_1 // 1
+    frame_bury 4
 
 approval_program_bool_merge@36:
     // conditional_execution/contract.py:36-38
     // self.assert_and_reset(
     //     self.did_execute_a and self.did_execute_b,
     // )
+    frame_dig 4
     callsub assert_and_reset
     // conditional_execution/contract.py:40-41
     // # Ternary condition won't execute <false expr> if condition is True
@@ -263,7 +278,7 @@ approval_program_ternary_true@37:
     // self.func_a(True) if self.func_c(True) else self.func_b(True)
     intc_1 // 1
     callsub func_a
-    pop
+    frame_bury 7
 
 approval_program_ternary_merge@39:
     // conditional_execution/contract.py:43
@@ -285,12 +300,14 @@ approval_program_and_contd@40:
 
 approval_program_bool_true@41:
     intc_1 // 1
+    frame_bury 5
 
 approval_program_bool_merge@43:
     // conditional_execution/contract.py:42-44
     // self.assert_and_reset(
     //     self.did_execute_a and not self.did_execute_b,
     // )
+    frame_dig 5
     callsub assert_and_reset
     // conditional_execution/contract.py:46-47
     // # Ternary condition won't execute <true expr> if condition is False
@@ -305,7 +322,7 @@ approval_program_ternary_true@44:
     // self.func_a(True) if self.func_c(False) else self.func_b(True)
     intc_1 // 1
     callsub func_a
-    pop
+    frame_bury 8
 
 approval_program_ternary_merge@46:
     // conditional_execution/contract.py:49
@@ -327,20 +344,24 @@ approval_program_and_contd@47:
 
 approval_program_bool_true@48:
     intc_1 // 1
+    frame_bury 6
 
 approval_program_bool_merge@50:
     // conditional_execution/contract.py:48-50
     // self.assert_and_reset(
     //     not self.did_execute_a and self.did_execute_b,
     // )
+    frame_dig 6
     callsub assert_and_reset
     // conditional_execution/contract.py:52
     // return True
     intc_1 // 1
+    frame_bury 0
     retsub
 
 approval_program_bool_false@49:
     intc_0 // 0
+    frame_bury 6
     b approval_program_bool_merge@50
 
 approval_program_ternary_false@45:
@@ -349,11 +370,12 @@ approval_program_ternary_false@45:
     // self.func_a(True) if self.func_c(False) else self.func_b(True)
     intc_1 // 1
     callsub func_b
-    pop
+    frame_bury 8
     b approval_program_ternary_merge@46
 
 approval_program_bool_false@42:
     intc_0 // 0
+    frame_bury 5
     b approval_program_bool_merge@43
 
 approval_program_ternary_false@38:
@@ -362,15 +384,17 @@ approval_program_ternary_false@38:
     // self.func_a(True) if self.func_c(True) else self.func_b(True)
     intc_1 // 1
     callsub func_b
-    pop
+    frame_bury 7
     b approval_program_ternary_merge@39
 
 approval_program_bool_false@35:
     intc_0 // 0
+    frame_bury 4
     b approval_program_bool_merge@36
 
 approval_program_bool_false@31:
     intc_0 // 0
+    frame_bury 3
     b approval_program_bool_merge@32
 
 approval_program_bool_false@27:
@@ -378,6 +402,7 @@ approval_program_bool_false@27:
 
 approval_program_bool_false@23:
     intc_0 // 0
+    frame_bury 2
     b approval_program_bool_merge@24
 
 approval_program_bool_false@19:
@@ -385,6 +410,7 @@ approval_program_bool_false@19:
 
 approval_program_bool_false@15:
     intc_0 // 0
+    frame_bury 1
     b approval_program_bool_merge@16
 
 approval_program_bool_false@11:
@@ -392,6 +418,7 @@ approval_program_bool_false@11:
 
 approval_program_bool_false@7:
     intc_0 // 0
+    frame_bury 0
     b approval_program_bool_merge@8
 
 approval_program_bool_false@3:

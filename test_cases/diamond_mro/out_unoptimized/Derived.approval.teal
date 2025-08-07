@@ -135,6 +135,8 @@ test_cases.diamond_mro.gp.GP.method_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    pushbytes ""
 
 approval_program_block@0:
 
@@ -163,8 +165,11 @@ approval_program_after_if_else@8:
     // diamond_mro/derived.py:7
     // class Derived(Base1, Base2):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.diamond_mro.derived.Derived.__puya_arc4_router__@9:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_create_route@4:
@@ -180,6 +185,7 @@ approval_program_create_route@4:
     assert // can only call when creating
     callsub create
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.diamond_mro.derived.Derived.__puya_arc4_router__@9
 
 approval_program_method_route@3:
@@ -195,6 +201,7 @@ approval_program_method_route@3:
     assert // can only call when not creating
     callsub method
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.diamond_mro.derived.Derived.__puya_arc4_router__@9
 
 approval_program_bare_routing@7:

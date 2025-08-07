@@ -618,7 +618,6 @@ debug: Inserted test_cases.chained_assignment.contract.BaseContract.__init___blo
 debug: Replaced test_cases.chained_assignment.contract.BaseContract.__init___block@0.ops[6]: 'v-load awst_tmp%0#0' with 'l-load awst_tmp%0#0'
 debug: Inserted test_cases.chained_assignment.contract.BaseContract.__init___block@0.ops[7]: 'l-store-copy awst_tmp%0#0 1'
 debug: Replaced test_cases.chained_assignment.contract.BaseContract.__init___block@0.ops[10]: 'v-load awst_tmp%0#0' with 'l-load awst_tmp%0#0'
-debug: Found 1 edge set/s for test_cases.chained_assignment.contract.ChainedAssignment.__algopy_entrypoint_with_init
 debug: optimizing TEAL subroutine ops test_cases.chained_assignment.contract.ChainedAssignment.__algopy_entrypoint_with_init() -> uint64:
 chained_assignment/contract.py:27 debug: optimizing TEAL subroutine ops test_cases.chained_assignment.contract.join_log_and_return(left: bytes, right: bytes) -> bytes:
 chained_assignment/contract.py:17 debug: optimizing TEAL subroutine ops test_cases.chained_assignment.contract.ChainedAssignment.__init__() -> void:

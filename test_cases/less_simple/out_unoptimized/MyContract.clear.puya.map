@@ -22,9 +22,7 @@
         "sum_of_squares#10"
       ],
       "op": "pushint 0 // 0",
-      "defined_out": [
-        "sum_of_squares#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0"
@@ -33,8 +31,7 @@
     "5": {
       "op": "pushint 1 // 1",
       "defined_out": [
-        "1",
-        "sum_of_squares#0"
+        "1"
       ],
       "stack_out": [
         "sum_of_squares#10",
@@ -52,10 +49,7 @@
     },
     "8": {
       "op": "pushint 1 // 1",
-      "defined_out": [
-        "i#0",
-        "sum_of_squares#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0",
@@ -112,14 +106,14 @@
       "defined_out": [
         "continue_looping%0#0",
         "i#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0",
         "i#0",
         "continue_looping%0#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ]
     },
     "16": {
@@ -127,7 +121,7 @@
       "defined_out": [
         "continue_looping%0#0",
         "i#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ],
       "stack_out": [
         "sum_of_squares#10",
@@ -225,7 +219,7 @@
       "op": "dig 2",
       "defined_out": [
         "i#0",
-        "sum_of_squares#10",
+        "sum_of_squares#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -233,14 +227,14 @@
         "sum_of_squares#0",
         "i#0",
         "tmp%2#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ]
     },
     "29": {
       "op": "bury 4",
       "defined_out": [
         "i#0",
-        "sum_of_squares#10",
+        "sum_of_squares#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -282,22 +276,20 @@
       "op": "+",
       "defined_out": [
         "i#0",
-        "sum_of_squares#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0",
         "i#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ]
     },
     "36": {
       "op": "bury 3",
       "defined_out": [
         "i#0",
-        "sum_of_squares#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ],
       "stack_out": [
         "sum_of_squares#10",
@@ -314,29 +306,35 @@
       ],
       "op": "dig 2",
       "defined_out": [
-        "sum_of_squares#0"
+        "sum_of_squares#10"
       ],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0",
         "i#0",
-        "sum_of_squares#0"
+        "sum_of_squares#10"
       ]
     },
     "40": {
       "op": "dup",
+      "defined_out": [
+        "sum_of_squares#0",
+        "sum_of_squares#0 (copy)",
+        "sum_of_squares#10"
+      ],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0",
         "i#0",
         "sum_of_squares#0",
-        "sum_of_squares#0"
+        "sum_of_squares#0 (copy)"
       ]
     },
     "41": {
       "op": "bury 3",
       "defined_out": [
-        "sum_of_squares#0"
+        "sum_of_squares#0",
+        "sum_of_squares#10"
       ],
       "stack_out": [
         "sum_of_squares#10",
@@ -349,7 +347,8 @@
       "op": "pushint 200 // 200",
       "defined_out": [
         "200",
-        "sum_of_squares#0"
+        "sum_of_squares#0",
+        "sum_of_squares#10"
       ],
       "stack_out": [
         "sum_of_squares#10",
@@ -363,6 +362,7 @@
       "op": ">",
       "defined_out": [
         "sum_of_squares#0",
+        "sum_of_squares#10",
         "tmp%4#0"
       ],
       "stack_out": [
@@ -389,19 +389,19 @@
       ],
       "op": "dig 1",
       "defined_out": [
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ],
       "stack_out": [
         "sum_of_squares#10",
         "sum_of_squares#0",
         "i#0",
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ]
     },
     "52": {
       "op": "bury 3",
       "defined_out": [
-        "sum_of_squares#10"
+        "sum_of_squares#0"
       ],
       "stack_out": [
         "sum_of_squares#10",
@@ -418,7 +418,8 @@
       ],
       "op": "dig 2",
       "defined_out": [
-        "sum_of_squares#0"
+        "sum_of_squares#0",
+        "sum_of_squares#10"
       ],
       "stack_out": [
         "sum_of_squares#10",

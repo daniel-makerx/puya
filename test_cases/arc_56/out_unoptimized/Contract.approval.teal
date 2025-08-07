@@ -118,7 +118,7 @@ struct_return_block@0:
     uncover 2
     substring3
     callsub echo
-    pop
+    cover 2
     ==
     assert // this won't error
     // arc_56/contract.py:98
@@ -132,6 +132,7 @@ struct_return_block@0:
     uncover 2
     uncover 2
     substring3
+    swap
     retsub
 
 
@@ -355,6 +356,8 @@ with_constant_defaults:
     //     i: UInt64,
     // ) -> None:
     proto 10 0
+    bytec_0 // ""
+    dup
 
 with_constant_defaults_block@0:
     // arc_56/contract.py:157
@@ -399,10 +402,12 @@ with_constant_defaults_or_contd@1:
 
 with_constant_defaults_bool_true@2:
     intc_1 // 1
+    frame_bury 0
 
 with_constant_defaults_bool_merge@4:
     // arc_56/contract.py:160
     // assert d.x or d.y
+    frame_dig 0
     assert
     // arc_56/contract.py:161
     // assert e[0] or e[1]
@@ -422,10 +427,12 @@ with_constant_defaults_or_contd@5:
 
 with_constant_defaults_bool_true@6:
     intc_1 // 1
+    frame_bury 1
 
 with_constant_defaults_bool_merge@8:
     // arc_56/contract.py:161
     // assert e[0] or e[1]
+    frame_dig 1
     assert
     // arc_56/contract.py:162
     // assert f[0] == "hi"
@@ -482,15 +489,19 @@ with_constant_defaults_bool_merge@8:
 
 with_constant_defaults_bool_false@7:
     intc_0 // 0
+    frame_bury 1
     b with_constant_defaults_bool_merge@8
 
 with_constant_defaults_bool_false@3:
     intc_0 // 0
+    frame_bury 0
     b with_constant_defaults_bool_merge@4
 
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_0 // ""
 
 approval_program_block@0:
 
@@ -525,8 +536,11 @@ approval_program_after_if_else@18:
     // arc_56/contract.py:54
     // class Contract(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_with_constant_defaults_route@10:
@@ -610,6 +624,7 @@ approval_program_with_constant_defaults_route@10:
     uncover 9
     callsub with_constant_defaults
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_template_value_route@9:
@@ -667,6 +682,7 @@ approval_program_template_value_route@9:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_conditional_emit_route@8:
@@ -689,6 +705,7 @@ approval_program_conditional_emit_route@8:
     // @arc4.abimethod()
     callsub conditional_emit
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_emitter_route@7:
@@ -704,6 +721,7 @@ approval_program_emitter_route@7:
     assert // can only call when not creating
     callsub emitter
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_emits_error_route@6:
@@ -724,6 +742,7 @@ approval_program_emits_error_route@6:
     // @arc4.abimethod(name="emits_error", readonly=True)
     callsub errors
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_struct_return_route@5:
@@ -748,6 +767,7 @@ approval_program_struct_return_route@5:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_struct_arg_route@4:
@@ -774,6 +794,7 @@ approval_program_struct_arg_route@4:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_create_route@3:
@@ -788,6 +809,7 @@ approval_program_create_route@3:
     assert // OnCompletion is not one of NoOp, OptIn
     callsub create
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_bare_routing@13:
@@ -814,6 +836,7 @@ approval_program_transient@15:
     assert // can only call when creating
     callsub transient
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19
 
 approval_program_bare_create@14:
@@ -821,4 +844,5 @@ approval_program_bare_create@14:
     // @arc4.baremethod(create="allow", allow_actions=["NoOp", "OptIn"])
     callsub bare_create
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.arc_56.contract.Contract.__puya_arc4_router__@19

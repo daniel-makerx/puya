@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;AAKQ;;;;AACoB;AAAV;;;AAAV;;AACI;AAAJ;AACO;AAAA;AAAA;;;AAAK;AAAW;AAAX;AAAL;;;;AAAP;AACoB;AAAV;;;AAAV;AAAA;;AACI;AAAA;AAAJ;AACO;AAAA;AAAA;;;AAAK;;AAAW;AAAX;AAAL;;;;AAAP;AACe;;AAAW;;AAA1B;;;;AACoD;AAA7C;;;AAA2D;;AAA3D;AAAP;AACgD;AAAhD;;;;AACA;;;AACA;;;AAEyB;AAAa;;AAAa;AAA1C;;;AAAA;AACG;AAAL;AAAP;AACY;;AAAL;AAAP;AACyB;AAAa;;AAAa;AAA1C;;;AAAA;AACG;;AAAL;AAAP;AACY;AAAL;AAAP;AAEO;AAAP;;;;;;;;;AAMR;;;AAEQ;AACE;;AAAI;AAAJ;AAAV;;;AACW;;AAAI;;AAAJ;AAAW;AAAX;AAAX;;;AACY;;;AACG;;AAAI;;AAAJ;AAAJ;AAAA;AAAX;;;AAGI;;AAAA;AAAA;AADI;;AAAK;AAAL;AAAA;;;;;AAIR;;;AAEQ;AACA;AACE;;AAAI;AAAJ;AAAV;;;AACQ;;AACA;;AAAA;;AACA;;AACI;;AAAI;AAAJ;AAAJ;;;;;AACJ;AAGJ;;;AAEQ;AACA;AACE;;AAAI;AAAJ;AAAV;;;AACc;;AAAI;AAAJ;AAAd;;;AACY;;AACA;;AAAA;;AACA;;AACI;;AAAI;AAAJ;AAAJ;;;;;AACA;;AAAI;AAAJ;AAAJ;;;;;AACJ;AAGJ;;;AAEiB;AAAjB;AAAiB;AAAA;;AAAA;;AAAA;AAAjB;;;AACQ;;AAAA;;AAAA;;AADS;;AAAA;AAAA;AAAA;;;;;;;AAEb;;AAAA;;AAAA;;AAAA;AAGJ;;;;;;;;;AAEU;AAAV;;;AACY;;AAAI;AAAJ;;AAAJ;;AACQ;;AAAL;AAAX;;;;;;;;;;;;AAEI;AAAA;;;;AAGJ;;;AAEQ;;AAAI;AAAJ;AAAJ;;AACM;AAAV;;;AACW;;AAAK;AAAL;AAAX;;;AAEI;;AAAA;;;;AAKM;AAAV;;;AACW;;;AAAA;AAAA;AAAX;;;;;;;AAMW;AAAP;AAGJ;;;AAEI;;AAAA;;AAAA;AAKI;;;AAAQ;;AAAR;AACA;;;AAAQ;;;AAAR;AACG;;;AAAA;AACK;;;AAAL;AAAP;AACY;;AAAL;AAAP;",
+  "mappings": ";;;;;;;;;;;;;AAKQ;;;;AACoB;AAAV;;;AAAV;;AACI;AAAJ;AACO;AAAA;AAAA;;;AAAK;AAAW;AAAX;AAAL;;;;;;AAAP;;AAAA;AACoB;AAAV;;;AAAV;AAAA;;AACI;AAAA;AAAJ;AACO;AAAA;AAAA;;;AAAK;;AAAW;AAAX;AAAL;;;;;;AAAP;;AAAA;AACe;;AAAW;;AAA1B;;;;AACoD;AAA7C;;;AAA2D;;AAA3D;AAAP;AACgD;AAAhD;;;;AACA;;;AACA;;;AAEyB;AAAa;;AAAa;AAA1C;;;AAAA;AACG;AAAL;AAAP;AACY;;AAAL;AAAP;AACyB;AAAa;;AAAa;AAA1C;;;AAAA;AACG;;AAAL;AAAP;AACY;AAAL;AAAP;AAEO;AAAP;;;;;;;;;;;;;AAMR;;;AAEQ;AACE;;AAAI;AAAJ;AAAV;;;AACW;;AAAI;;AAAJ;AAAW;AAAX;AAAX;;;AACY;;;AACG;;AAAI;;AAAJ;AAAJ;AAAA;AAAX;;;AAGI;;AAAA;AAAA;AADI;;AAAK;AAAL;AAAA;;;;;AAIR;;;AAEQ;AACA;AACE;;AAAI;AAAJ;AAAV;;;AACQ;;AACA;;AAAA;;AACA;;AACI;;AAAI;AAAJ;AAAJ;;;;;AACJ;AAGJ;;;AAEQ;AACA;AACE;;AAAI;AAAJ;AAAV;;;AACc;;AAAI;AAAJ;AAAd;;;AACY;;AACA;;AAAA;;AACA;;AACI;;AAAI;AAAJ;AAAJ;;;;;AACA;;AAAI;AAAJ;AAAJ;;;;;AACJ;AAGJ;;;;;AAEiB;AAAjB;AAAiB;AAAA;;AAAA;;AAAA;AAAjB;;;AACQ;;AAAA;;AAAA;;AAAA;;AADS;;AAAA;AAAA;AAAA;;;;;;;;;AAEb;;AAAA;;AAAA;;AAAA;;AAAA;AAGJ;;;;;;;;;AAEU;AAAV;;;AACY;;AAAI;AAAJ;;AAAJ;;AACQ;;AAAL;AAAX;;;;;;;;;;;;AAEI;AAAA;;;;AAGJ;;;AAEQ;;AAAI;AAAJ;AAAJ;;AACM;AAAV;;;AACW;;AAAK;AAAL;AAAX;;;AAEI;;AAAA;;;;AAKM;AAAV;;;AACW;;;AAAA;AAAA;AAAX;;;;;;;AAMW;AAAP;AAGJ;;;AAEI;;AAAA;;AAAA;AAKI;;;AAAQ;;AAAR;AACA;;;AAAQ;;;AAAR;AACG;;;AAAA;AACK;;;AAAL;AAAP;AACY;;AAAL;AAAP;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -16,12 +16,22 @@
     "9": {
       "op": "pushbytes \"\"",
       "stack_out": [
-        "result2#0"
+        "and_result%0#0"
       ]
     },
     "11": {
+      "op": "dupn 2",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0"
+      ]
+    },
+    "13": {
       "block": "main_block@0",
       "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0"
       ],
       "callsub": "test_cases.unssa.contract.test_self_ref_phi",
@@ -30,102 +40,124 @@
         "{test_self_ref_phi}"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "{test_self_ref_phi}"
       ]
     },
-    "14": {
+    "16": {
       "op": "pop",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0"
       ]
     },
-    "15": {
+    "17": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "1"
       ]
     },
-    "16": {
+    "18": {
       "callsub": "test_cases.unssa.contract.test_swap",
       "op": "callsub test_swap",
       "defined_out": [
-        "result1#0"
+        "tmp%0#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
-        "result1#0"
+        "tmp%0#0"
       ]
     },
-    "19": {
+    "21": {
       "op": "dupn 2",
       "defined_out": [
         "result1#0",
         "result1#0 (copy)"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result1#0",
         "result1#0 (copy)"
       ]
     },
-    "21": {
+    "23": {
       "op": "itob",
       "defined_out": [
         "result1#0",
         "tmp%1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result1#0",
         "tmp%1#0"
       ]
     },
-    "22": {
+    "24": {
       "op": "log",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result1#0"
       ]
     },
-    "23": {
+    "25": {
       "op": "intc_0 // 1",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result1#0",
         "1"
       ]
     },
-    "24": {
+    "26": {
       "op": ">=",
       "defined_out": [
         "result1#0",
         "tmp%2#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%2#0"
       ]
     },
-    "25": {
+    "27": {
       "op": "bz main_bool_false@3",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "28": {
+    "30": {
       "block": "main_and_contd@1",
       "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ],
@@ -134,185 +166,251 @@
         "result1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result1#0"
       ]
     },
-    "29": {
+    "31": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
         "result1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result1#0",
         "2"
       ]
     },
-    "30": {
+    "32": {
       "op": "<=",
       "defined_out": [
         "result1#0",
         "tmp%3#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%3#0"
       ]
     },
-    "31": {
+    "33": {
       "op": "bz main_bool_false@3",
       "stack_out": [
-        "result2#0",
-        "result1#0"
-      ]
-    },
-    "34": {
-      "block": "main_bool_true@2",
-      "stack_in": [
-        "result2#0",
-        "result1#0"
-      ],
-      "op": "intc_0 // 1",
-      "defined_out": [
-        "and_result%0#0"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "and_result%0#0"
-      ]
-    },
-    "35": {
-      "block": "main_bool_merge@4",
-      "stack_in": [
-        "result2#0",
-        "result1#0",
-        "and_result%0#0"
-      ],
-      "op": "assert",
-      "defined_out": [],
-      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
     "36": {
-      "op": "intc_2 // 2",
+      "block": "main_bool_true@2",
+      "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ],
+      "op": "intc_0 // 1",
       "defined_out": [
-        "2"
+        "1"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "2"
+        "1"
       ]
     },
     "37": {
-      "callsub": "test_cases.unssa.contract.test_swap",
-      "op": "callsub test_swap",
-      "defined_out": [
-        "result2#0"
-      ],
+      "op": "bury 4",
+      "defined_out": [],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
-        "result1#0",
-        "result2#0"
+        "result1#0"
       ]
     },
-    "40": {
-      "op": "dup",
+    "39": {
+      "block": "main_bool_merge@4",
+      "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ],
+      "op": "dig 3",
+      "defined_out": [
+        "and_result%0#0"
+      ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "result2#0",
-        "result2#0"
+        "and_result%0#0"
       ]
     },
     "41": {
-      "op": "bury 3",
+      "op": "assert",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ]
+    },
+    "42": {
+      "op": "intc_2 // 2",
       "defined_out": [
-        "result2#0"
+        "2",
+        "and_result%0#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "result2#0"
+        "2"
       ]
     },
     "43": {
-      "op": "dup",
+      "callsub": "test_cases.unssa.contract.test_swap",
+      "op": "callsub test_swap",
       "defined_out": [
-        "result2#0",
-        "result2#0 (copy)"
+        "and_result%0#0",
+        "tmp%4#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "result2#0",
-        "result2#0 (copy)"
-      ]
-    },
-    "44": {
-      "op": "itob",
-      "defined_out": [
-        "result2#0",
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "result2#0",
-        "tmp%5#0"
-      ]
-    },
-    "45": {
-      "op": "log",
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "result2#0"
+        "tmp%4#0"
       ]
     },
     "46": {
-      "op": "intc_0 // 1",
+      "op": "dup",
       "defined_out": [
-        "1",
+        "and_result%0#0",
+        "result2#0",
+        "result2#0 (copy)"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "result2#0",
+        "result2#0 (copy)"
+      ]
+    },
+    "47": {
+      "op": "bury 3",
+      "defined_out": [
+        "and_result%0#0",
         "result2#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "result2#0"
+      ]
+    },
+    "49": {
+      "op": "dup",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "result2#0",
+        "result2#0 (copy)"
+      ]
+    },
+    "50": {
+      "op": "itob",
+      "defined_out": [
+        "and_result%0#0",
+        "result2#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "result2#0",
+        "tmp%5#0"
+      ]
+    },
+    "51": {
+      "op": "log",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "result2#0"
+      ]
+    },
+    "52": {
+      "op": "intc_0 // 1",
+      "defined_out": [
+        "1",
+        "and_result%0#0",
+        "result2#0"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result2#0",
         "1"
       ]
     },
-    "47": {
+    "53": {
       "op": ">=",
       "defined_out": [
+        "and_result%0#0",
         "result2#0",
         "tmp%6#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%6#0"
       ]
     },
-    "48": {
+    "54": {
       "op": "bz main_bool_false@7",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "51": {
+    "57": {
       "block": "main_and_contd@5",
       "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ],
@@ -321,349 +419,453 @@
         "result2#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result2#0"
       ]
     },
-    "53": {
+    "59": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
         "result2#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "result2#0",
         "2"
       ]
     },
-    "54": {
+    "60": {
       "op": "<=",
       "defined_out": [
         "result2#0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%7#0"
       ]
     },
-    "55": {
+    "61": {
       "op": "bz main_bool_false@7",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "58": {
+    "64": {
       "block": "main_bool_true@6",
       "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ],
       "op": "intc_0 // 1",
       "defined_out": [
-        "and_result%1#0"
+        "1"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "and_result%1#0"
+        "1"
       ]
     },
-    "59": {
-      "block": "main_bool_merge@8",
-      "stack_in": [
-        "result2#0",
-        "result1#0",
-        "and_result%1#0"
-      ],
-      "op": "assert",
+    "65": {
+      "op": "bury 3",
       "defined_out": [],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "60": {
-      "op": "pushint 7 // 7",
+    "67": {
+      "block": "main_bool_merge@8",
+      "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ],
+      "op": "dig 2",
       "defined_out": [
-        "7"
+        "and_result%1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "and_result%1#0"
+      ]
+    },
+    "69": {
+      "op": "assert",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ]
+    },
+    "70": {
+      "op": "pushint 7 // 7",
+      "defined_out": [
+        "7",
+        "and_result%1#0"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "7"
       ]
     },
-    "62": {
+    "72": {
       "op": "pushint 11 // 11",
       "defined_out": [
         "11",
-        "7"
+        "7",
+        "and_result%1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "7",
         "11"
       ]
     },
-    "64": {
+    "74": {
       "callsub": "test_cases.unssa.contract.test_swap_loop",
       "op": "callsub test_swap_loop",
       "defined_out": [
+        "and_result%1#0",
         "{test_swap_loop}"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "{test_swap_loop}"
       ]
     },
-    "67": {
+    "77": {
       "op": "pop",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "68": {
+    "78": {
       "op": "intc_1 // 0",
       "defined_out": [
-        "0"
+        "0",
+        "and_result%1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "0"
       ]
     },
-    "69": {
+    "79": {
       "callsub": "test_cases.unssa.contract.test_param_update_with_reentrant_entry_block",
       "op": "callsub test_param_update_with_reentrant_entry_block",
       "defined_out": [
+        "and_result%1#0",
         "tmp%8#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%8#0"
       ]
     },
-    "72": {
+    "82": {
       "op": "pushint 10 // 10",
       "defined_out": [
         "10",
+        "and_result%1#0",
         "tmp%8#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%8#0",
         "10"
       ]
     },
-    "74": {
+    "84": {
       "op": "==",
       "defined_out": [
+        "and_result%1#0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%9#0"
       ]
     },
-    "75": {
+    "85": {
       "op": "assert",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "76": {
+    "86": {
       "op": "intc_1 // 0",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "0"
       ]
     },
-    "77": {
+    "87": {
       "callsub": "test_cases.unssa.contract.test_param_update_with_reentrant_entry_block_v2",
       "op": "callsub test_param_update_with_reentrant_entry_block_v2",
       "defined_out": [
+        "and_result%1#0",
         "{test_param_update_with_reentrant_entry_block_v2}"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "{test_param_update_with_reentrant_entry_block_v2}"
       ]
     },
-    "80": {
+    "90": {
       "op": "pop",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "81": {
+    "91": {
       "callsub": "test_cases.unssa.contract.test_param_update_with_reentrant_entry_block_v3",
       "op": "callsub test_param_update_with_reentrant_entry_block_v3"
     },
-    "84": {
+    "94": {
       "callsub": "test_cases.unssa.contract.test_swap_args",
       "op": "callsub test_swap_args"
     },
-    "87": {
-      "op": "intc_3 // 100",
-      "defined_out": [
-        "100"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "100"
-      ]
-    },
-    "88": {
-      "op": "intc 4 // 200",
-      "defined_out": [
-        "100",
-        "200"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "100",
-        "200"
-      ]
-    },
-    "90": {
-      "op": "intc_1 // 0",
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "100",
-        "200",
-        "0"
-      ]
-    },
-    "91": {
-      "callsub": "test_cases.unssa.contract.test_tuple_swap",
-      "op": "callsub test_tuple_swap",
-      "defined_out": [
-        "tmp%10#0",
-        "tmp%11#0"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "tmp%10#0",
-        "tmp%11#0"
-      ]
-    },
-    "94": {
-      "op": "swap",
-      "defined_out": [
-        "a#0",
-        "b#0"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "b#0",
-        "a#0"
-      ]
-    },
-    "95": {
-      "op": "intc_3 // 100",
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "b#0",
-        "a#0",
-        "100"
-      ]
-    },
-    "96": {
-      "op": "==",
-      "defined_out": [
-        "b#0",
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "result2#0",
-        "result1#0",
-        "b#0",
-        "tmp%12#0"
-      ]
-    },
     "97": {
-      "op": "assert",
+      "op": "intc_3 // 100",
+      "defined_out": [
+        "100",
+        "and_result%1#0"
+      ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "b#0"
+        "100"
       ]
     },
     "98": {
       "op": "intc 4 // 200",
+      "defined_out": [
+        "100",
+        "200",
+        "and_result%1#0"
+      ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "100",
+        "200"
+      ]
+    },
+    "100": {
+      "op": "intc_1 // 0",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "100",
+        "200",
+        "0"
+      ]
+    },
+    "101": {
+      "callsub": "test_cases.unssa.contract.test_tuple_swap",
+      "op": "callsub test_tuple_swap",
+      "defined_out": [
+        "and_result%1#0",
+        "tmp%10#0",
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "tmp%10#0",
+        "tmp%11#0"
+      ]
+    },
+    "104": {
+      "op": "swap",
+      "defined_out": [
+        "a#0",
+        "and_result%1#0",
+        "b#0"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "b#0",
+        "a#0"
+      ]
+    },
+    "105": {
+      "op": "intc_3 // 100",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "b#0",
+        "a#0",
+        "100"
+      ]
+    },
+    "106": {
+      "op": "==",
+      "defined_out": [
+        "and_result%1#0",
+        "b#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "b#0",
+        "tmp%12#0"
+      ]
+    },
+    "107": {
+      "op": "assert",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0",
+        "b#0"
+      ]
+    },
+    "108": {
+      "op": "intc 4 // 200",
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "b#0",
         "200"
       ]
     },
-    "100": {
+    "110": {
       "op": "==",
       "defined_out": [
+        "and_result%1#0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%13#0"
       ]
     },
-    "101": {
+    "111": {
       "op": "assert",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "102": {
+    "112": {
       "op": "intc_3 // 100",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "100"
       ]
     },
-    "103": {
+    "113": {
       "op": "intc 4 // 200",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "100",
         "200"
       ]
     },
-    "105": {
+    "115": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
         "100",
-        "200"
+        "200",
+        "and_result%1#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "100",
@@ -671,32 +873,39 @@
         "1"
       ]
     },
-    "106": {
+    "116": {
       "callsub": "test_cases.unssa.contract.test_tuple_swap",
       "op": "callsub test_tuple_swap",
       "defined_out": [
+        "and_result%1#0",
         "tmp%14#0",
         "tmp%15#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%14#0",
         "tmp%15#0"
       ]
     },
-    "109": {
+    "119": {
       "op": "swap",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "b#0",
         "a#0"
       ]
     },
-    "110": {
+    "120": {
       "op": "intc 4 // 200",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "b#0",
@@ -704,126 +913,168 @@
         "200"
       ]
     },
-    "112": {
+    "122": {
       "op": "==",
       "defined_out": [
+        "and_result%1#0",
         "b#0",
         "tmp%16#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "b#0",
         "tmp%16#0"
       ]
     },
-    "113": {
+    "123": {
       "op": "assert",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "b#0"
       ]
     },
-    "114": {
+    "124": {
       "op": "intc_3 // 100",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "b#0",
         "100"
       ]
     },
-    "115": {
+    "125": {
       "op": "==",
       "defined_out": [
+        "and_result%1#0",
         "tmp%17#0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "tmp%17#0"
       ]
     },
-    "116": {
+    "126": {
       "op": "assert",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "117": {
+    "127": {
       "op": "intc_0 // 1",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
         "1"
       ]
     },
-    "118": {
+    "128": {
       "op": "return",
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ]
     },
-    "119": {
+    "129": {
       "block": "main_bool_false@7",
       "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ],
       "op": "intc_1 // 0",
       "defined_out": [
-        "and_result%1#0"
+        "0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "and_result%1#0"
+        "0"
       ]
     },
-    "120": {
+    "130": {
+      "op": "bury 3",
+      "defined_out": [],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ]
+    },
+    "132": {
       "op": "b main_bool_merge@8"
     },
-    "123": {
+    "135": {
       "block": "main_bool_false@3",
       "stack_in": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0"
       ],
       "op": "intc_1 // 0",
       "defined_out": [
-        "and_result%0#0"
+        "0"
       ],
       "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
         "result2#0",
         "result1#0",
-        "and_result%0#0"
+        "0"
       ]
     },
-    "124": {
+    "136": {
+      "op": "bury 4",
+      "defined_out": [],
+      "stack_out": [
+        "and_result%0#0",
+        "and_result%1#0",
+        "result2#0",
+        "result1#0"
+      ]
+    },
+    "138": {
       "op": "b main_bool_merge@4"
     },
-    "127": {
+    "141": {
       "subroutine": "test_cases.unssa.contract.test_self_ref_phi",
       "params": {},
       "block": "test_self_ref_phi",
       "stack_in": [],
       "op": "proto 0 1"
     },
-    "130": {
+    "144": {
       "block": "test_self_ref_phi_block@0",
       "stack_in": [],
       "op": "intc_0 // 1",
-      "defined_out": [
-        "a#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0"
       ]
     },
-    "131": {
+    "145": {
       "block": "test_self_ref_phi_while_top@1",
       "stack_in": [
         "a#0"
@@ -837,7 +1088,7 @@
         "a#0"
       ]
     },
-    "133": {
+    "147": {
       "op": "intc_3 // 100",
       "defined_out": [
         "100",
@@ -849,7 +1100,7 @@
         "100"
       ]
     },
-    "134": {
+    "148": {
       "op": "<",
       "defined_out": [
         "a#0",
@@ -860,13 +1111,13 @@
         "tmp%0#0"
       ]
     },
-    "135": {
+    "149": {
       "op": "bz test_self_ref_phi_after_while@7",
       "stack_out": [
         "a#0"
       ]
     },
-    "138": {
+    "152": {
       "block": "test_self_ref_phi_while_body@2",
       "stack_in": [
         "a#0"
@@ -880,7 +1131,7 @@
         "a#0"
       ]
     },
-    "140": {
+    "154": {
       "op": "pushint 105 // 105",
       "defined_out": [
         "105",
@@ -892,7 +1143,7 @@
         "105"
       ]
     },
-    "142": {
+    "156": {
       "op": "%",
       "defined_out": [
         "a#0",
@@ -903,7 +1154,7 @@
         "tmp%1#0"
       ]
     },
-    "143": {
+    "157": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -916,7 +1167,7 @@
         "0"
       ]
     },
-    "144": {
+    "158": {
       "op": "==",
       "defined_out": [
         "a#0",
@@ -927,20 +1178,20 @@
         "tmp%2#0"
       ]
     },
-    "145": {
+    "159": {
       "op": "bz test_self_ref_phi_after_if_else@4",
       "stack_out": [
         "a#0"
       ]
     },
-    "148": {
+    "162": {
       "block": "test_self_ref_phi_if_body@3",
       "stack_in": [
         "a#0"
       ],
       "op": "b test_self_ref_phi_while_top@1"
     },
-    "151": {
+    "165": {
       "block": "test_self_ref_phi_after_if_else@4",
       "stack_in": [
         "a#0"
@@ -954,7 +1205,7 @@
         "a#0"
       ]
     },
-    "153": {
+    "167": {
       "op": "pushint 21 // 21",
       "defined_out": [
         "21",
@@ -966,7 +1217,7 @@
         "21"
       ]
     },
-    "155": {
+    "169": {
       "op": "%",
       "defined_out": [
         "a#0",
@@ -977,7 +1228,7 @@
         "tmp%3#0"
       ]
     },
-    "156": {
+    "170": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -990,7 +1241,7 @@
         "0"
       ]
     },
-    "157": {
+    "171": {
       "op": "==",
       "defined_out": [
         "a#0",
@@ -1001,13 +1252,13 @@
         "tmp%4#0"
       ]
     },
-    "158": {
+    "172": {
       "op": "bz test_self_ref_phi_after_if_else@6",
       "stack_out": [
         "a#0"
       ]
     },
-    "161": {
+    "175": {
       "block": "test_self_ref_phi_after_while@7",
       "stack_in": [
         "a#0"
@@ -1021,14 +1272,14 @@
         "a#0"
       ]
     },
-    "163": {
+    "177": {
       "op": "swap"
     },
-    "164": {
+    "178": {
       "retsub": true,
       "op": "retsub"
     },
-    "165": {
+    "179": {
       "block": "test_self_ref_phi_after_if_else@6",
       "stack_in": [
         "a#0"
@@ -1042,7 +1293,7 @@
         "a#0"
       ]
     },
-    "167": {
+    "181": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1054,14 +1305,18 @@
         "1"
       ]
     },
-    "168": {
+    "182": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "tmp%5#0"
+      ],
       "stack_out": [
         "a#0",
-        "a#0"
+        "tmp%5#0"
       ]
     },
-    "169": {
+    "183": {
       "op": "frame_bury 0",
       "defined_out": [
         "a#0"
@@ -1070,10 +1325,10 @@
         "a#0"
       ]
     },
-    "171": {
+    "185": {
       "op": "b test_self_ref_phi_while_top@1"
     },
-    "174": {
+    "188": {
       "subroutine": "test_cases.unssa.contract.test_swap",
       "params": {
         "i#0": "uint64"
@@ -1082,29 +1337,24 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "177": {
+    "191": {
       "block": "test_swap_block@0",
       "stack_in": [],
       "op": "intc_0 // 1",
-      "defined_out": [
-        "x#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "x#0"
       ]
     },
-    "178": {
+    "192": {
       "op": "intc_2 // 2",
-      "defined_out": [
-        "x#0",
-        "y#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "179": {
+    "193": {
       "block": "test_swap_while_top@1",
       "stack_in": [
         "x#0",
@@ -1120,7 +1370,7 @@
         "i#0 (copy)"
       ]
     },
-    "181": {
+    "195": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -1133,7 +1383,7 @@
         "0"
       ]
     },
-    "182": {
+    "196": {
       "op": ">",
       "defined_out": [
         "tmp%0#0"
@@ -1144,14 +1394,14 @@
         "tmp%0#0"
       ]
     },
-    "183": {
+    "197": {
       "op": "bz test_swap_after_while@3",
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "186": {
+    "200": {
       "block": "test_swap_while_body@2",
       "stack_in": [
         "x#0",
@@ -1159,7 +1409,8 @@
       ],
       "op": "frame_dig 0",
       "defined_out": [
-        "tmp#0"
+        "tmp#0",
+        "x#0"
       ],
       "stack_out": [
         "x#0",
@@ -1167,32 +1418,34 @@
         "tmp#0"
       ]
     },
-    "188": {
+    "202": {
       "op": "frame_dig 1",
       "defined_out": [
         "tmp#0",
-        "x#0"
+        "x#0",
+        "y#0"
       ],
       "stack_out": [
         "x#0",
         "y#0",
         "tmp#0",
-        "x#0"
+        "y#0"
       ]
     },
-    "190": {
+    "204": {
       "op": "frame_bury 0",
       "defined_out": [
+        "tmp#0",
         "x#0",
         "y#0"
       ],
       "stack_out": [
         "x#0",
         "y#0",
-        "y#0"
+        "tmp#0"
       ]
     },
-    "192": {
+    "206": {
       "op": "frame_bury 1",
       "defined_out": [
         "x#0",
@@ -1203,7 +1456,7 @@
         "y#0"
       ]
     },
-    "194": {
+    "208": {
       "op": "frame_dig -1",
       "defined_out": [
         "i#0 (copy)",
@@ -1216,7 +1469,7 @@
         "i#0 (copy)"
       ]
     },
-    "196": {
+    "210": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1231,7 +1484,7 @@
         "1"
       ]
     },
-    "197": {
+    "211": {
       "op": "-",
       "defined_out": [
         "tmp%1#0",
@@ -1244,17 +1497,17 @@
         "tmp%1#0"
       ]
     },
-    "198": {
+    "212": {
       "op": "frame_bury -1",
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "200": {
+    "214": {
       "op": "b test_swap_while_top@1"
     },
-    "203": {
+    "217": {
       "block": "test_swap_after_while@3",
       "stack_in": [
         "x#0",
@@ -1271,7 +1524,7 @@
         "x#0"
       ]
     },
-    "204": {
+    "218": {
       "subroutine": "test_cases.unssa.contract.test_swap_loop",
       "params": {
         "i#0": "uint64",
@@ -1281,29 +1534,24 @@
       "stack_in": [],
       "op": "proto 2 1"
     },
-    "207": {
+    "221": {
       "block": "test_swap_loop_block@0",
       "stack_in": [],
       "op": "intc_0 // 1",
-      "defined_out": [
-        "x#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "x#0"
       ]
     },
-    "208": {
+    "222": {
       "op": "intc_2 // 2",
-      "defined_out": [
-        "x#0",
-        "y#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "209": {
+    "223": {
       "block": "test_swap_loop_while_top@1",
       "stack_in": [
         "x#0",
@@ -1319,7 +1567,7 @@
         "i#0 (copy)"
       ]
     },
-    "211": {
+    "225": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -1332,7 +1580,7 @@
         "0"
       ]
     },
-    "212": {
+    "226": {
       "op": ">",
       "defined_out": [
         "tmp%0#0"
@@ -1343,14 +1591,14 @@
         "tmp%0#0"
       ]
     },
-    "213": {
+    "227": {
       "op": "bz test_swap_loop_after_while@6",
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "216": {
+    "230": {
       "block": "test_swap_loop_while_top@3",
       "stack_in": [
         "x#0",
@@ -1366,7 +1614,7 @@
         "j#0 (copy)"
       ]
     },
-    "218": {
+    "232": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -1379,7 +1627,7 @@
         "0"
       ]
     },
-    "219": {
+    "233": {
       "op": ">",
       "defined_out": [
         "tmp%1#0"
@@ -1390,14 +1638,14 @@
         "tmp%1#0"
       ]
     },
-    "220": {
+    "234": {
       "op": "bz test_swap_loop_after_while@5",
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "223": {
+    "237": {
       "block": "test_swap_loop_while_body@4",
       "stack_in": [
         "x#0",
@@ -1405,7 +1653,8 @@
       ],
       "op": "frame_dig 0",
       "defined_out": [
-        "tmp#0"
+        "tmp#0",
+        "x#0"
       ],
       "stack_out": [
         "x#0",
@@ -1413,32 +1662,34 @@
         "tmp#0"
       ]
     },
-    "225": {
+    "239": {
       "op": "frame_dig 1",
       "defined_out": [
         "tmp#0",
-        "x#0"
+        "x#0",
+        "y#0"
       ],
       "stack_out": [
         "x#0",
         "y#0",
         "tmp#0",
-        "x#0"
+        "y#0"
       ]
     },
-    "227": {
+    "241": {
       "op": "frame_bury 0",
       "defined_out": [
+        "tmp#0",
         "x#0",
         "y#0"
       ],
       "stack_out": [
         "x#0",
         "y#0",
-        "y#0"
+        "tmp#0"
       ]
     },
-    "229": {
+    "243": {
       "op": "frame_bury 1",
       "defined_out": [
         "x#0",
@@ -1449,7 +1700,7 @@
         "y#0"
       ]
     },
-    "231": {
+    "245": {
       "op": "frame_dig -1",
       "defined_out": [
         "j#0 (copy)",
@@ -1462,7 +1713,7 @@
         "j#0 (copy)"
       ]
     },
-    "233": {
+    "247": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1477,7 +1728,7 @@
         "1"
       ]
     },
-    "234": {
+    "248": {
       "op": "-",
       "defined_out": [
         "tmp%2#0",
@@ -1490,17 +1741,17 @@
         "tmp%2#0"
       ]
     },
-    "235": {
+    "249": {
       "op": "frame_bury -1",
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "237": {
+    "251": {
       "op": "b test_swap_loop_while_top@3"
     },
-    "240": {
+    "254": {
       "block": "test_swap_loop_after_while@5",
       "stack_in": [
         "x#0",
@@ -1516,7 +1767,7 @@
         "i#0 (copy)"
       ]
     },
-    "242": {
+    "256": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1529,7 +1780,7 @@
         "1"
       ]
     },
-    "243": {
+    "257": {
       "op": "-",
       "defined_out": [
         "tmp%3#0"
@@ -1540,17 +1791,17 @@
         "tmp%3#0"
       ]
     },
-    "244": {
+    "258": {
       "op": "frame_bury -2",
       "stack_out": [
         "x#0",
         "y#0"
       ]
     },
-    "246": {
+    "260": {
       "op": "b test_swap_loop_while_top@1"
     },
-    "249": {
+    "263": {
       "block": "test_swap_loop_after_while@6",
       "stack_in": [
         "x#0",
@@ -1567,7 +1818,7 @@
         "x#0"
       ]
     },
-    "250": {
+    "264": {
       "subroutine": "test_cases.unssa.contract.test_tuple_swap",
       "params": {
         "a#0": "uint64",
@@ -1578,167 +1829,204 @@
       "stack_in": [],
       "op": "proto 3 2"
     },
-    "253": {
+    "267": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "a#2"
+      ]
+    },
+    "269": {
       "block": "test_tuple_swap_block@0",
-      "stack_in": [],
+      "stack_in": [
+        "a#2"
+      ],
       "op": "intc_0 // 1",
       "defined_out": [
         "1"
       ],
       "stack_out": [
+        "a#2",
         "1"
       ]
     },
-    "254": {
+    "270": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
-      "stack_out": []
-    },
-    "255": {
-      "op": "intc_1 // 0",
-      "defined_out": [
-        "_item#0"
-      ],
       "stack_out": [
+        "a#2"
+      ]
+    },
+    "271": {
+      "op": "intc_1 // 0",
+      "defined_out": [],
+      "stack_out": [
+        "a#2",
         "_item#0"
       ]
     },
-    "256": {
+    "272": {
       "block": "test_tuple_swap_for_header@1",
       "stack_in": [
+        "a#2",
         "_item#0"
       ],
-      "op": "frame_dig 0",
+      "op": "frame_dig 1",
       "defined_out": [
         "_item#0"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
         "_item#0"
       ]
     },
-    "258": {
+    "274": {
       "op": "frame_dig -1",
       "defined_out": [
         "_item#0",
         "i#0 (copy)"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
         "_item#0",
         "i#0 (copy)"
       ]
     },
-    "260": {
+    "276": {
       "op": "<",
       "defined_out": [
         "_item#0",
         "continue_looping%0#0"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
         "continue_looping%0#0"
       ]
     },
-    "261": {
+    "277": {
       "op": "bz test_tuple_swap_after_for@4",
       "stack_out": [
+        "a#2",
         "_item#0"
       ]
     },
-    "264": {
+    "280": {
       "block": "test_tuple_swap_for_body@2",
       "stack_in": [
+        "a#2",
         "_item#0"
       ],
       "op": "frame_dig -2",
       "defined_out": [
-        "a#2"
+        "b#0 (copy)"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
-        "a#2"
+        "b#0 (copy)"
       ]
     },
-    "266": {
+    "282": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "a#2",
+        "_item#0"
+      ]
+    },
+    "284": {
       "op": "frame_dig -3",
       "defined_out": [
-        "a#0 (copy)",
-        "a#2"
+        "a#0 (copy)"
       ],
       "stack_out": [
-        "_item#0",
         "a#2",
+        "_item#0",
         "a#0 (copy)"
       ]
     },
-    "268": {
+    "286": {
       "op": "frame_bury -2",
       "stack_out": [
-        "_item#0",
-        "a#2"
-      ]
-    },
-    "270": {
-      "block": "test_tuple_swap_for_footer@3",
-      "stack_in": [
-        "_item#0",
-        "a#2"
-      ],
-      "op": "frame_dig 0",
-      "defined_out": [
-        "_item#0"
-      ],
-      "stack_out": [
-        "_item#0",
         "a#2",
         "_item#0"
       ]
     },
-    "272": {
+    "288": {
+      "block": "test_tuple_swap_for_footer@3",
+      "stack_in": [
+        "a#2",
+        "_item#0"
+      ],
+      "op": "frame_dig 1",
+      "defined_out": [
+        "_item#0"
+      ],
+      "stack_out": [
+        "a#2",
+        "_item#0",
+        "_item#0"
+      ]
+    },
+    "290": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
         "_item#0"
       ],
       "stack_out": [
-        "_item#0",
         "a#2",
+        "_item#0",
         "_item#0",
         "1"
       ]
     },
-    "273": {
+    "291": {
       "op": "+",
       "stack_out": [
+        "a#2",
         "_item#0",
+        "_item#0"
+      ]
+    },
+    "292": {
+      "op": "frame_bury 1",
+      "defined_out": [
+        "_item#0"
+      ],
+      "stack_out": [
         "a#2",
         "_item#0"
       ]
     },
-    "274": {
-      "op": "frame_bury 0",
+    "294": {
+      "op": "frame_dig 0",
       "defined_out": [
         "_item#0",
         "a#2"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
         "a#2"
       ]
     },
-    "276": {
+    "296": {
       "op": "frame_bury -3",
       "stack_out": [
+        "a#2",
         "_item#0"
       ]
     },
-    "278": {
+    "298": {
       "op": "b test_tuple_swap_for_header@1"
     },
-    "281": {
+    "301": {
       "block": "test_tuple_swap_after_for@4",
       "stack_in": [
+        "a#2",
         "_item#0"
       ],
       "op": "frame_dig -3",
@@ -1746,30 +2034,35 @@
         "a#0 (copy)"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
         "a#0 (copy)"
       ]
     },
-    "283": {
+    "303": {
       "op": "frame_dig -2",
       "defined_out": [
         "a#0 (copy)",
         "b#0 (copy)"
       ],
       "stack_out": [
+        "a#2",
         "_item#0",
         "a#0 (copy)",
         "b#0 (copy)"
       ]
     },
-    "285": {
-      "op": "uncover 2"
+    "305": {
+      "op": "uncover 3"
     },
-    "287": {
+    "307": {
+      "op": "uncover 3"
+    },
+    "309": {
       "retsub": true,
       "op": "retsub"
     },
-    "288": {
+    "310": {
       "subroutine": "test_cases.unssa.contract.test_param_update_with_reentrant_entry_block",
       "params": {
         "x#0": "uint64"
@@ -1778,53 +2071,50 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "291": {
+    "313": {
       "op": "pushbytes \"\"",
       "stack_out": [
         "x#9"
       ]
     },
-    "293": {
+    "315": {
       "block": "test_param_update_with_reentrant_entry_block_while_top@1",
       "stack_in": [
         "x#9"
       ],
       "op": "frame_dig -1",
       "defined_out": [
-        "x#9"
+        "x#0 (copy)"
       ],
       "stack_out": [
         "x#9",
-        "x#9"
+        "x#0 (copy)"
       ]
     },
-    "295": {
+    "317": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "x#9"
-      ],
+      "defined_out": [],
       "stack_out": [
         "x#9"
       ]
     },
-    "297": {
+    "319": {
       "op": "intc_0 // 1",
       "defined_out": [
-        "1",
-        "x#9"
+        "1"
       ],
       "stack_out": [
         "x#9",
         "1"
       ]
     },
-    "298": {
+    "320": {
       "op": "bz test_param_update_with_reentrant_entry_block_after_while@5",
       "stack_out": [
         "x#9"
       ]
     },
-    "301": {
+    "323": {
       "block": "test_param_update_with_reentrant_entry_block_while_body@2",
       "stack_in": [
         "x#9"
@@ -1838,7 +2128,7 @@
         "x#0 (copy)"
       ]
     },
-    "303": {
+    "325": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1850,7 +2140,7 @@
         "1"
       ]
     },
-    "304": {
+    "326": {
       "op": "+",
       "defined_out": [
         "tmp%0#0"
@@ -1860,17 +2150,17 @@
         "tmp%0#0"
       ]
     },
-    "305": {
+    "327": {
       "op": "dup"
     },
-    "306": {
+    "328": {
       "op": "frame_bury -1",
       "stack_out": [
         "x#9",
         "x#0 (copy)"
       ]
     },
-    "308": {
+    "330": {
       "op": "pushint 10 // 10",
       "defined_out": [
         "10",
@@ -1882,7 +2172,7 @@
         "10"
       ]
     },
-    "310": {
+    "332": {
       "op": ">=",
       "defined_out": [
         "tmp%1#0"
@@ -1892,36 +2182,34 @@
         "tmp%1#0"
       ]
     },
-    "311": {
+    "333": {
       "op": "bz test_param_update_with_reentrant_entry_block_after_if_else@4",
       "stack_out": [
         "x#9"
       ]
     },
-    "314": {
+    "336": {
       "block": "test_param_update_with_reentrant_entry_block_if_body@3",
       "stack_in": [
         "x#9"
       ],
       "op": "frame_dig -1",
       "defined_out": [
-        "x#9"
+        "x#0 (copy)"
       ],
       "stack_out": [
         "x#9",
-        "x#9"
+        "x#0 (copy)"
       ]
     },
-    "316": {
+    "338": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "x#9"
-      ],
+      "defined_out": [],
       "stack_out": [
         "x#9"
       ]
     },
-    "318": {
+    "340": {
       "block": "test_param_update_with_reentrant_entry_block_after_while@5",
       "stack_in": [
         "x#9"
@@ -1935,10 +2223,10 @@
         "x#9"
       ]
     },
-    "320": {
+    "342": {
       "op": "dup"
     },
-    "321": {
+    "343": {
       "op": "frame_bury -1",
       "defined_out": [
         "x#0 (copy)",
@@ -1949,21 +2237,21 @@
         "x#0 (copy)"
       ]
     },
-    "323": {
+    "345": {
       "op": "swap"
     },
-    "324": {
+    "346": {
       "retsub": true,
       "op": "retsub"
     },
-    "325": {
+    "347": {
       "block": "test_param_update_with_reentrant_entry_block_after_if_else@4",
       "stack_in": [
         "x#9"
       ],
       "op": "b test_param_update_with_reentrant_entry_block_while_top@1"
     },
-    "328": {
+    "350": {
       "subroutine": "test_cases.unssa.contract.test_param_update_with_reentrant_entry_block_v2",
       "params": {
         "x#0": "uint64"
@@ -1972,7 +2260,7 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "331": {
+    "353": {
       "block": "test_param_update_with_reentrant_entry_block_v2_block@0",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -1983,7 +2271,7 @@
         "x#0 (copy)"
       ]
     },
-    "333": {
+    "355": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -1994,7 +2282,7 @@
         "1"
       ]
     },
-    "334": {
+    "356": {
       "op": "+",
       "defined_out": [
         "tmp%0#0"
@@ -2003,11 +2291,11 @@
         "tmp%0#0"
       ]
     },
-    "335": {
+    "357": {
       "op": "frame_bury -1",
       "stack_out": []
     },
-    "337": {
+    "359": {
       "block": "test_param_update_with_reentrant_entry_block_v2_while_top@1",
       "stack_in": [],
       "op": "intc_0 // 1",
@@ -2018,11 +2306,11 @@
         "1"
       ]
     },
-    "338": {
+    "360": {
       "op": "bz test_param_update_with_reentrant_entry_block_v2_after_while@5",
       "stack_out": []
     },
-    "341": {
+    "363": {
       "block": "test_param_update_with_reentrant_entry_block_v2_while_body@2",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -2033,7 +2321,7 @@
         "x#0 (copy)"
       ]
     },
-    "343": {
+    "365": {
       "op": "intc_0 // 1",
       "defined_out": [
         "1",
@@ -2044,7 +2332,7 @@
         "1"
       ]
     },
-    "344": {
+    "366": {
       "op": ">=",
       "defined_out": [
         "tmp%1#0"
@@ -2053,11 +2341,11 @@
         "tmp%1#0"
       ]
     },
-    "345": {
+    "367": {
       "op": "bz test_param_update_with_reentrant_entry_block_v2_after_if_else@4",
       "stack_out": []
     },
-    "348": {
+    "370": {
       "block": "test_param_update_with_reentrant_entry_block_v2_after_while@5",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -2068,16 +2356,16 @@
         "x#0 (copy)"
       ]
     },
-    "350": {
+    "372": {
       "retsub": true,
       "op": "retsub"
     },
-    "351": {
+    "373": {
       "block": "test_param_update_with_reentrant_entry_block_v2_after_if_else@4",
       "stack_in": [],
       "op": "b test_param_update_with_reentrant_entry_block_v2_while_top@1"
     },
-    "354": {
+    "376": {
       "subroutine": "test_cases.unssa.contract.test_param_update_with_reentrant_entry_block_v3",
       "params": {},
       "block": "test_param_update_with_reentrant_entry_block_v3_while_top@1",
@@ -2090,11 +2378,11 @@
         "1"
       ]
     },
-    "355": {
+    "377": {
       "op": "bz test_param_update_with_reentrant_entry_block_v3_after_while@5",
       "stack_out": []
     },
-    "358": {
+    "380": {
       "block": "test_param_update_with_reentrant_entry_block_v3_while_body@2",
       "stack_in": [],
       "callsub": "test_cases.unssa.contract.one",
@@ -2106,7 +2394,7 @@
         "tmp%0#0"
       ]
     },
-    "361": {
+    "383": {
       "op": "intc_1 // 0",
       "defined_out": [
         "0",
@@ -2117,7 +2405,7 @@
         "0"
       ]
     },
-    "362": {
+    "384": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
@@ -2126,22 +2414,22 @@
         "tmp%1#0"
       ]
     },
-    "363": {
+    "385": {
       "op": "bz test_param_update_with_reentrant_entry_block_v3_after_if_else@4",
       "stack_out": []
     },
-    "366": {
+    "388": {
       "block": "test_param_update_with_reentrant_entry_block_v3_after_while@5",
       "stack_in": [],
       "retsub": true,
       "op": "retsub"
     },
-    "367": {
+    "389": {
       "block": "test_param_update_with_reentrant_entry_block_v3_after_if_else@4",
       "stack_in": [],
       "op": "b test_param_update_with_reentrant_entry_block_v3_while_top@1"
     },
-    "370": {
+    "392": {
       "subroutine": "test_cases.unssa.contract.one",
       "params": {},
       "block": "one_block@0",
@@ -2154,11 +2442,11 @@
         "1"
       ]
     },
-    "371": {
+    "393": {
       "retsub": true,
       "op": "retsub"
     },
-    "372": {
+    "394": {
       "subroutine": "test_cases.unssa.contract.swap_args",
       "params": {
         "a#0": "uint64",
@@ -2168,7 +2456,7 @@
       "stack_in": [],
       "op": "proto 2 2"
     },
-    "375": {
+    "397": {
       "block": "swap_args_block@0",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -2179,7 +2467,7 @@
         "b#0 (copy)"
       ]
     },
-    "377": {
+    "399": {
       "op": "frame_dig -2",
       "defined_out": [
         "a#0 (copy)",
@@ -2190,11 +2478,11 @@
         "a#0 (copy)"
       ]
     },
-    "379": {
+    "401": {
       "retsub": true,
       "op": "retsub"
     },
-    "380": {
+    "402": {
       "subroutine": "test_cases.unssa.contract.test_swap_args",
       "params": {},
       "block": "test_swap_args_block@0",
@@ -2208,7 +2496,7 @@
         "tmp%0#0"
       ]
     },
-    "383": {
+    "405": {
       "op": "pushint 123 // 123",
       "defined_out": [
         "123",
@@ -2219,7 +2507,7 @@
         "123"
       ]
     },
-    "385": {
+    "407": {
       "op": "+",
       "defined_out": [
         "a#0"
@@ -2228,7 +2516,7 @@
         "a#0"
       ]
     },
-    "386": {
+    "408": {
       "callsub": "test_cases.unssa.contract.one",
       "op": "callsub one",
       "defined_out": [
@@ -2240,7 +2528,7 @@
         "tmp%2#0"
       ]
     },
-    "389": {
+    "411": {
       "op": "pushint 234 // 234",
       "defined_out": [
         "234",
@@ -2253,7 +2541,7 @@
         "234"
       ]
     },
-    "392": {
+    "414": {
       "op": "+",
       "defined_out": [
         "a#0",
@@ -2264,7 +2552,7 @@
         "b#0"
       ]
     },
-    "393": {
+    "415": {
       "callsub": "test_cases.unssa.contract.swap_args",
       "op": "callsub swap_args",
       "defined_out": [
@@ -2276,14 +2564,14 @@
         "tmp%5#0"
       ]
     },
-    "396": {
+    "418": {
       "op": "swap",
       "stack_out": [
         "b#0",
         "a#0"
       ]
     },
-    "397": {
+    "419": {
       "op": "pushint 235 // 235",
       "defined_out": [
         "235",
@@ -2296,7 +2584,7 @@
         "235"
       ]
     },
-    "400": {
+    "422": {
       "op": "==",
       "defined_out": [
         "b#0",
@@ -2307,14 +2595,14 @@
         "tmp%6#0"
       ]
     },
-    "401": {
+    "423": {
       "error": "a == 235",
       "op": "assert // a == 235",
       "stack_out": [
         "b#0"
       ]
     },
-    "402": {
+    "424": {
       "op": "pushint 124 // 124",
       "defined_out": [
         "124",
@@ -2325,7 +2613,7 @@
         "124"
       ]
     },
-    "404": {
+    "426": {
       "op": "==",
       "defined_out": [
         "tmp%7#0"
@@ -2334,12 +2622,12 @@
         "tmp%7#0"
       ]
     },
-    "405": {
+    "427": {
       "error": "b = 124",
       "op": "assert // b = 124",
       "stack_out": []
     },
-    "406": {
+    "428": {
       "retsub": true,
       "op": "retsub"
     }

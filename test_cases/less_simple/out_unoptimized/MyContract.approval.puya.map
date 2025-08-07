@@ -17,19 +17,14 @@
       "block": "main_block@0",
       "stack_in": [],
       "op": "intc_1 // 1",
-      "defined_out": [
-        "a#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0"
       ]
     },
     "6": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "a#0",
-        "sum_of_evens#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "sum_of_evens#0"
@@ -37,11 +32,7 @@
     },
     "7": {
       "op": "dup",
-      "defined_out": [
-        "a#0",
-        "product_of_odds#0",
-        "sum_of_evens#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "sum_of_evens#0",
@@ -441,11 +432,16 @@
     },
     "58": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "sum_of_evens#0",
+        "tmp%7#0"
+      ],
       "stack_out": [
         "a#0",
         "sum_of_evens#0",
         "product_of_odds#0",
-        "sum_of_evens#0"
+        "tmp%7#0"
       ]
     },
     "59": {
@@ -494,11 +490,15 @@
     },
     "64": {
       "op": "+",
+      "defined_out": [
+        "a#0",
+        "tmp%10#0"
+      ],
       "stack_out": [
         "a#0",
         "sum_of_evens#0",
         "product_of_odds#0",
-        "a#0"
+        "tmp%10#0"
       ]
     },
     "65": {
@@ -577,19 +577,19 @@
       ],
       "op": "dig 2",
       "defined_out": [
-        "product_of_odds#0"
+        "a#0"
       ],
       "stack_out": [
         "a#0",
         "sum_of_evens#0",
         "product_of_odds#0",
-        "product_of_odds#0"
+        "a#0"
       ]
     },
     "78": {
       "op": "bury 1",
       "defined_out": [
-        "product_of_odds#0"
+        "a#0"
       ],
       "stack_out": [
         "a#0",
@@ -640,11 +640,16 @@
     },
     "86": {
       "op": "*",
+      "defined_out": [
+        "a#0",
+        "product_of_odds#0",
+        "tmp%9#0"
+      ],
       "stack_out": [
         "a#0",
         "sum_of_evens#0",
         "product_of_odds#0",
-        "product_of_odds#0"
+        "tmp%9#0"
       ]
     },
     "87": {

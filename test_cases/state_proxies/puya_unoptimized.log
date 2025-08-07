@@ -989,15 +989,8 @@ debug: Inserted approval_program_order_of_eval_box_route@7.ops[22]: 'l-store-cop
 debug: Replaced approval_program_order_of_eval_box_route@7.ops[24]: 'v-load test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0' with 'l-load test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@11.ops[1]: 'l-store-copy test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@11.ops[3]: 'v-load test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0' with 'l-load test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.state_proxies.contract.StateProxyContract.__algopy_entrypoint_with_init
-debug: Found 6 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create_route@3 -> approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for approval_program_clear_route@4 -> approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for approval_program_order_of_eval_global_route@5 -> approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for approval_program_order_of_eval_local_route@6 -> approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for approval_program_order_of_eval_box_route@7 -> approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@11 -> approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.state_proxies.contract.StateProxyContract.__algopy_entrypoint_with_init() -> uint64:
 state_proxies/contract.py:60 debug: optimizing TEAL subroutine ops test_cases.state_proxies.contract.get_key() -> bytes:
 state_proxies/contract.py:66 debug: optimizing TEAL subroutine ops test_cases.state_proxies.contract.get_account() -> bytes:

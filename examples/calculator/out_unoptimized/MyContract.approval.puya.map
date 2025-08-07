@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;AAmBmB;;AAAX;AACe;AAAZ;AAAX;;;AACgB;AAAJ;;AACI;AACK;AAAT;;AAFI;AAGA;AAAJ;AAFI;AAGA;AAAJ;AAYK;;AAAA;AAAA;;AAAA;AAAA;;AAAA;;AAAA;AAAA;;AAAA;;;AAAT;;AACW;;;AAAU;AAAA;;;AAAV;AAA4B;AAAA;;;AAA5B;AAAsC;;;;;AAAtC;AAA+C;AAAA;;;AAA/C;AACX;AACO;AAAP;AAbW;AAAY;AAAZ;AAAP;AACW;;;AACF;AAAT;;AACU;;;AACA;;;AACV;;AAAA;AACA;AAAA;AACI;AAAA;AAAJ;;AACI;;;;AA3BhB;;;AAEa;AACD;AAAR;AACG;;AAAA;AAAP;;;AAFa;AAGE;;AAAA;AAAA;AAAP;AAAA;AACQ;;AAAA;;AAAA;AAAA;;AAAA;AAAL;;;AAAA;AAA0B;;AAAA;AAAA;AAJxB;AAIiB;AAAA;AAAA;AAAnB;AAAP;AAAA;AA4BJ;;;AAEW;;AAAU;AAAV;AAAX;;;AACmB;;;;;AAAP;AACC;;AAAU;AAAV;AAAb;;;AACmB;AAAP;AACC;;AAAU;AAAV;AAAb;;;AACmB;;;;;AAAP;AACC;;AAAU;;AAAV;AAAb;;;AACmB;;;;;;AAAP;AAEO;AAAP;AAEZ;;;AAEW;;AAAgB;AAAhB;AAAX;;;AACmB;;AAAA;;AAAA;;;AAAP;AACC;;AAAgB;AAAhB;AAAb;;;AACmB;;AAAA;;AAAA;;;AAAP;AACC;;AAAgB;AAAhB;AAAb;;;AACmB;;AAAA;;AAAA;;;AAAP;AACC;;AAAgB;;AAAhB;AAAb;;;AACmB;;AAAA;;AAAA;;;AAAP;AAEA;AAEZ;;;AAEe;;AAAA;;AAAA;AAAP;AAER;;;AAEe;;AAAA;;AAAA;AAAP;AAER;;;AAEe;;AAAA;;AAAA;AAAP;AAER;;;AAEe;;AAAA;;AAAA;AAAP",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;AAmBmB;;AAAX;AACe;AAAZ;AAAX;;;AACgB;AAAJ;;AACI;AAAJ;;AACS;AAAT;;AAFI;AAGA;AAAJ;AAFI;AAGA;AAAJ;AAYK;;AAAA;AAAA;;AAAA;AAAA;;AAAA;;AAAA;AAAA;;AAAA;;;AAAT;;AACW;;;AAAU;AAAA;;;AAAV;AAA4B;AAAA;;;AAA5B;AAAsC;;;;;AAAtC;AAA+C;AAAA;;;AAA/C;AACX;AACO;AAAP;AAbW;AAAY;AAAZ;AAAP;AACW;;;AACF;AAAT;;AACU;;;AACA;;;AACV;;AAAA;AACA;AAAA;AACI;AAAA;AAAJ;;AACI;AAAJ;;;;;AA3BZ;;;AAEa;AACD;AAAR;AACG;;AAAA;AAAP;;;AAFa;AAGE;;AAAA;AAAA;AAAP;AAAA;AACQ;;AAAA;;AAAA;AAAA;;AAAA;AAAL;;;AAAA;AAA0B;;AAAA;AAAA;AAJxB;AAIiB;AAAA;AAAA;AAAnB;AAAP;AAAA;AA4BJ;;;AAEW;;AAAU;AAAV;AAAX;;;AACmB;;;;;AAAP;AACC;;AAAU;AAAV;AAAb;;;AACmB;AAAP;AACC;;AAAU;AAAV;AAAb;;;AACmB;;;;;AAAP;AACC;;AAAU;;AAAV;AAAb;;;AACmB;;;;;;AAAP;AAEO;AAAP;AAEZ;;;AAEW;;AAAgB;AAAhB;AAAX;;;AACmB;;AAAA;;AAAA;;;AAAP;AACC;;AAAgB;AAAhB;AAAb;;;AACmB;;AAAA;;AAAA;;;AAAP;AACC;;AAAgB;AAAhB;AAAb;;;AACmB;;AAAA;;AAAA;;;AAAP;AACC;;AAAgB;;AAAhB;AAAb;;;AACmB;;AAAA;;AAAA;;;AAAP;AAEA;AAEZ;;;AAEe;;AAAA;;AAAA;AAAP;AAER;;;AAEe;;AAAA;;AAAA;AAAP;AAER;;;AAEe;;AAAA;;AAAA;AAAP;AAER;;;AAEe;;AAAA;;AAAA;AAAP",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -23,29 +23,32 @@
       ]
     },
     "26": {
-      "op": "dup",
+      "op": "dupn 2",
       "stack_out": [
         "a#0",
-        "action#0"
+        "action#0",
+        "b#0"
       ]
     },
-    "27": {
+    "28": {
       "block": "main_block@0",
       "stack_in": [
         "a#0",
-        "action#0"
+        "action#0",
+        "b#0"
       ],
       "op": "txn NumAppArgs",
       "defined_out": [
-        "num_args#0"
+        "tmp%0#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0"
+        "b#0",
+        "tmp%0#0"
       ]
     },
-    "29": {
+    "30": {
       "op": "dup",
       "defined_out": [
         "num_args#0"
@@ -53,21 +56,23 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "num_args#0"
       ]
     },
-    "30": {
+    "31": {
       "op": "intc_0 // 0",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "num_args#0",
         "0"
       ]
     },
-    "31": {
+    "32": {
       "op": "==",
       "defined_out": [
         "num_args#0",
@@ -76,87 +81,68 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "tmp%1#0"
       ]
     },
-    "32": {
+    "33": {
       "op": "bz main_else_body@2",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ]
     },
-    "35": {
+    "36": {
       "block": "main_if_body@1",
       "stack_in": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ],
       "op": "intc_0 // 0",
       "defined_out": [
-        "a#0"
+        "0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
-        "a#0"
+        "0"
       ]
     },
-    "36": {
-      "op": "bury 3",
-      "defined_out": [
-        "a#0"
-      ],
+    "37": {
+      "op": "bury 4",
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
-      ]
-    },
-    "38": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "a#0",
-        "b#0"
-      ],
-      "stack_out": [
-        "a#0",
-        "action#0",
-        "num_args#0",
-        "b#0"
       ]
     },
     "39": {
-      "op": "dup",
-      "defined_out": [
-        "a#0",
-        "action#0",
-        "b#0"
-      ],
+      "op": "intc_0 // 0",
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
-        "action#0"
+        "num_args#0",
+        "0"
       ]
     },
     "40": {
-      "op": "bury 3",
-      "defined_out": [
-        "a#0",
-        "action#0",
-        "b#0"
-      ],
+      "op": "bury 2",
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
-        "b#0"
+        "b#0",
+        "num_args#0"
       ]
     },
     "42": {
@@ -164,34 +150,19 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "0"
       ]
     },
     "43": {
-      "op": "itob",
-      "defined_out": [
-        "a#0",
-        "action#0",
-        "b#0",
-        "tmp%2#0"
-      ],
+      "op": "bury 3",
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
-        "tmp%2#0"
-      ]
-    },
-    "44": {
-      "op": "log",
-      "stack_out": [
-        "a#0",
-        "action#0",
-        "num_args#0",
-        "b#0"
+        "num_args#0"
       ]
     },
     "45": {
@@ -199,25 +170,22 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "0"
       ]
     },
     "46": {
       "op": "itob",
       "defined_out": [
-        "a#0",
-        "action#0",
-        "b#0",
-        "tmp%3#0"
+        "tmp%2#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
-        "tmp%3#0"
+        "num_args#0",
+        "tmp%2#0"
       ]
     },
     "47": {
@@ -225,17 +193,49 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
-        "b#0"
+        "b#0",
+        "num_args#0"
       ]
     },
     "48": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0",
+        "0"
+      ]
+    },
+    "49": {
+      "op": "itob",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0",
+        "tmp%3#0"
+      ]
+    },
+    "50": {
+      "op": "log",
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0"
+      ]
+    },
+    "51": {
       "block": "main_after_if_else@3",
       "stack_in": [
         "a#0",
         "action#0",
-        "num_args#0",
-        "b#0"
+        "b#0",
+        "num_args#0"
       ],
       "op": "dig 2",
       "defined_out": [
@@ -244,12 +244,12 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "action#0"
       ]
     },
-    "50": {
+    "53": {
       "op": "dup",
       "defined_out": [
         "action#0",
@@ -258,13 +258,13 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "action#0",
         "action#0 (copy)"
       ]
     },
-    "51": {
+    "54": {
       "op": "dig 5",
       "defined_out": [
         "a#0",
@@ -274,14 +274,14 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "action#0",
         "action#0 (copy)",
         "a#0"
       ]
     },
-    "53": {
+    "56": {
       "op": "dup",
       "defined_out": [
         "a#0",
@@ -292,29 +292,29 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "action#0",
         "action#0 (copy)",
         "a#0 (copy)",
         "a#0 (copy)"
       ]
     },
-    "54": {
+    "57": {
       "op": "cover 2",
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
+        "num_args#0",
         "action#0",
         "a#0",
         "action#0 (copy)",
         "a#0 (copy)"
       ]
     },
-    "56": {
-      "op": "uncover 4",
+    "59": {
+      "op": "dig 5",
       "defined_out": [
         "a#0",
         "a#0 (copy)",
@@ -325,6 +325,7 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "action#0",
         "a#0",
@@ -333,18 +334,20 @@
         "b#0"
       ]
     },
-    "58": {
+    "61": {
       "op": "dup",
       "defined_out": [
         "a#0",
         "a#0 (copy)",
         "action#0",
         "action#0 (copy)",
+        "b#0",
         "b#0 (copy)"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "action#0",
         "a#0",
@@ -354,11 +357,12 @@
         "b#0 (copy)"
       ]
     },
-    "59": {
+    "62": {
       "op": "cover 5",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "b#0",
         "action#0",
@@ -368,9 +372,28 @@
         "b#0 (copy)"
       ]
     },
-    "61": {
+    "64": {
       "callsub": "examples.calculator.contract.MyContract.do_calc",
       "op": "callsub do_calc",
+      "defined_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0",
+        "b#0",
+        "action#0",
+        "a#0",
+        "tmp%11#0"
+      ]
+    },
+    "67": {
+      "op": "cover 3",
       "defined_out": [
         "a#0",
         "action#0",
@@ -380,18 +403,7 @@
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
         "b#0",
-        "action#0",
-        "a#0",
-        "result#0"
-      ]
-    },
-    "64": {
-      "op": "cover 3",
-      "stack_out": [
-        "a#0",
-        "action#0",
         "num_args#0",
         "result#0",
         "b#0",
@@ -399,7 +411,7 @@
         "a#0"
       ]
     },
-    "66": {
+    "69": {
       "callsub": "examples.calculator.contract.itoa",
       "op": "callsub itoa",
       "defined_out": [
@@ -412,6 +424,7 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "b#0",
@@ -419,11 +432,12 @@
         "tmp%12#0"
       ]
     },
-    "69": {
+    "72": {
       "op": "swap",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "b#0",
@@ -431,7 +445,7 @@
         "action#0"
       ]
     },
-    "70": {
+    "73": {
       "callsub": "examples.calculator.contract.MyContract.op",
       "op": "callsub op",
       "defined_out": [
@@ -445,6 +459,7 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "b#0",
@@ -452,7 +467,7 @@
         "tmp%13#0"
       ]
     },
-    "73": {
+    "76": {
       "op": "concat",
       "defined_out": [
         "a#0",
@@ -464,29 +479,32 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "b#0",
         "tmp%14#0"
       ]
     },
-    "74": {
+    "77": {
       "op": "swap",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "tmp%14#0",
         "b#0"
       ]
     },
-    "75": {
+    "78": {
       "callsub": "examples.calculator.contract.itoa",
       "op": "callsub itoa",
       "defined_out": [
         "a#0",
         "action#0",
+        "b#0",
         "result#0",
         "tmp%14#0",
         "tmp%15#0"
@@ -494,138 +512,155 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "tmp%14#0",
         "tmp%15#0"
       ]
     },
-    "78": {
+    "81": {
       "op": "concat",
       "defined_out": [
         "a#0",
         "action#0",
+        "b#0",
         "result#0",
         "tmp%16#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "tmp%16#0"
       ]
     },
-    "79": {
+    "82": {
       "op": "pushbytes 0x203d20",
       "defined_out": [
         "0x203d20",
         "a#0",
         "action#0",
+        "b#0",
         "result#0",
         "tmp%16#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "tmp%16#0",
         "0x203d20"
       ]
     },
-    "84": {
+    "87": {
       "op": "concat",
       "defined_out": [
         "a#0",
         "action#0",
+        "b#0",
         "result#0",
         "tmp%17#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result#0",
         "tmp%17#0"
       ]
     },
-    "85": {
+    "88": {
       "op": "swap",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "tmp%17#0",
         "result#0"
       ]
     },
-    "86": {
+    "89": {
       "callsub": "examples.calculator.contract.itoa",
       "op": "callsub itoa",
       "defined_out": [
         "a#0",
         "action#0",
+        "b#0",
         "tmp%17#0",
         "tmp%18#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "tmp%17#0",
         "tmp%18#0"
       ]
     },
-    "89": {
+    "92": {
       "op": "concat",
       "defined_out": [
         "a#0",
         "action#0",
+        "b#0",
         "result_b#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "result_b#0"
       ]
     },
-    "90": {
+    "93": {
       "op": "log",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ]
     },
-    "91": {
+    "94": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
         "a#0",
-        "action#0"
+        "action#0",
+        "b#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "1"
       ]
     },
-    "92": {
+    "95": {
       "op": "return",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ]
     },
-    "93": {
+    "96": {
       "block": "main_else_body@2",
       "stack_in": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ],
       "op": "dup",
@@ -635,11 +670,12 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "num_args#0"
       ]
     },
-    "94": {
+    "97": {
       "op": "intc_2 // 3",
       "defined_out": [
         "3",
@@ -648,12 +684,13 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "num_args#0",
         "3"
       ]
     },
-    "95": {
+    "98": {
       "op": "==",
       "defined_out": [
         "num_args#0",
@@ -662,20 +699,22 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "tmp%4#0"
       ]
     },
-    "96": {
+    "99": {
       "error": "Expected 3 args",
       "op": "assert // Expected 3 args",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ]
     },
-    "97": {
+    "100": {
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "action_b#0",
@@ -684,98 +723,100 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "action_b#0"
       ]
     },
-    "100": {
+    "103": {
       "op": "btoi",
       "defined_out": [
-        "action#0",
-        "num_args#0"
-      ],
-      "stack_out": [
-        "a#0",
-        "action#0",
         "num_args#0",
-        "action#0"
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0",
+        "tmp%6#0"
       ]
     },
-    "101": {
-      "op": "bury 2",
+    "104": {
+      "op": "bury 3",
       "defined_out": [
-        "action#0",
         "num_args#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0"
       ]
     },
-    "103": {
+    "106": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "a_bytes#0",
-        "action#0",
         "num_args#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "a_bytes#0"
       ]
     },
-    "106": {
+    "109": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "a_bytes#0",
-        "action#0",
         "b_bytes#0",
         "num_args#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
-        "a_bytes#0",
-        "b_bytes#0"
-      ]
-    },
-    "109": {
-      "op": "dig 1",
-      "defined_out": [
-        "a_bytes#0",
-        "a_bytes#0 (copy)",
-        "action#0",
-        "b_bytes#0",
-        "num_args#0"
-      ],
-      "stack_out": [
-        "a#0",
-        "action#0",
-        "num_args#0",
-        "a_bytes#0",
-        "b_bytes#0",
-        "a_bytes#0 (copy)"
-      ]
-    },
-    "111": {
-      "op": "log",
-      "stack_out": [
-        "a#0",
-        "action#0",
+        "b#0",
         "num_args#0",
         "a_bytes#0",
         "b_bytes#0"
       ]
     },
     "112": {
+      "op": "dig 1",
+      "defined_out": [
+        "a_bytes#0",
+        "a_bytes#0 (copy)",
+        "b_bytes#0",
+        "num_args#0"
+      ],
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0",
+        "a_bytes#0",
+        "b_bytes#0",
+        "a_bytes#0 (copy)"
+      ]
+    },
+    "114": {
+      "op": "log",
+      "stack_out": [
+        "a#0",
+        "action#0",
+        "b#0",
+        "num_args#0",
+        "a_bytes#0",
+        "b_bytes#0"
+      ]
+    },
+    "115": {
       "op": "dup",
       "defined_out": [
         "a_bytes#0",
-        "action#0",
         "b_bytes#0",
         "b_bytes#0 (copy)",
         "num_args#0"
@@ -783,76 +824,91 @@
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "a_bytes#0",
         "b_bytes#0",
         "b_bytes#0 (copy)"
       ]
     },
-    "113": {
+    "116": {
       "op": "log",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "a_bytes#0",
         "b_bytes#0"
       ]
     },
-    "114": {
+    "117": {
       "op": "swap",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "b_bytes#0",
         "a_bytes#0"
       ]
     },
-    "115": {
+    "118": {
       "op": "btoi",
       "defined_out": [
-        "a#0",
-        "action#0",
         "b_bytes#0",
-        "num_args#0"
+        "num_args#0",
+        "tmp%9#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "b_bytes#0",
-        "a#0"
+        "tmp%9#0"
       ]
     },
-    "116": {
-      "op": "bury 4",
+    "119": {
+      "op": "bury 5",
       "stack_out": [
         "a#0",
         "action#0",
+        "b#0",
         "num_args#0",
         "b_bytes#0"
       ]
     },
-    "118": {
+    "121": {
       "op": "btoi",
       "defined_out": [
+        "num_args#0",
+        "tmp%10#0"
+      ],
+      "stack_out": [
         "a#0",
         "action#0",
         "b#0",
+        "num_args#0",
+        "tmp%10#0"
+      ]
+    },
+    "122": {
+      "op": "bury 2",
+      "defined_out": [
         "num_args#0"
       ],
       "stack_out": [
         "a#0",
         "action#0",
-        "num_args#0",
-        "b#0"
+        "b#0",
+        "num_args#0"
       ]
     },
-    "119": {
+    "124": {
       "op": "b main_after_if_else@3"
     },
-    "122": {
+    "127": {
       "subroutine": "examples.calculator.contract.itoa",
       "params": {
         "i#0": "uint64"
@@ -861,7 +917,7 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "125": {
+    "130": {
       "block": "itoa_block@0",
       "stack_in": [],
       "op": "bytec_0 // 0x30313233343536373839",
@@ -872,16 +928,16 @@
         "0x30313233343536373839"
       ]
     },
-    "126": {
+    "131": {
       "op": "len",
       "defined_out": [
-        "radix#0"
+        "tmp%0#0"
       ],
       "stack_out": [
-        "radix#0"
+        "tmp%0#0"
       ]
     },
-    "127": {
+    "132": {
       "op": "dup",
       "defined_out": [
         "radix#0"
@@ -891,7 +947,7 @@
         "radix#0"
       ]
     },
-    "128": {
+    "133": {
       "op": "frame_dig -1",
       "defined_out": [
         "i#0 (copy)",
@@ -903,7 +959,7 @@
         "i#0 (copy)"
       ]
     },
-    "130": {
+    "135": {
       "op": ">",
       "defined_out": [
         "radix#0",
@@ -914,13 +970,13 @@
         "tmp%1#0"
       ]
     },
-    "131": {
+    "136": {
       "op": "bz itoa_after_if_else@2",
       "stack_out": [
         "radix#0"
       ]
     },
-    "134": {
+    "139": {
       "block": "itoa_if_body@1",
       "stack_in": [
         "radix#0"
@@ -934,7 +990,7 @@
         "0x30313233343536373839"
       ]
     },
-    "135": {
+    "140": {
       "op": "frame_dig -1",
       "defined_out": [
         "0x30313233343536373839",
@@ -946,7 +1002,7 @@
         "i#0 (copy)"
       ]
     },
-    "137": {
+    "142": {
       "op": "intc_1 // 1",
       "defined_out": [
         "0x30313233343536373839",
@@ -960,7 +1016,7 @@
         "1"
       ]
     },
-    "138": {
+    "143": {
       "op": "extract3",
       "defined_out": [
         "extract%0#0"
@@ -970,14 +1026,14 @@
         "extract%0#0"
       ]
     },
-    "139": {
+    "144": {
       "op": "swap"
     },
-    "140": {
+    "145": {
       "retsub": true,
       "op": "retsub"
     },
-    "141": {
+    "146": {
       "block": "itoa_after_if_else@2",
       "stack_in": [
         "radix#0"
@@ -991,7 +1047,7 @@
         "i#0 (copy)"
       ]
     },
-    "143": {
+    "148": {
       "op": "frame_dig 0",
       "defined_out": [
         "i#0 (copy)",
@@ -1003,7 +1059,7 @@
         "radix#0"
       ]
     },
-    "145": {
+    "150": {
       "op": "dup",
       "defined_out": [
         "i#0 (copy)",
@@ -1017,7 +1073,7 @@
         "radix#0 (copy)"
       ]
     },
-    "146": {
+    "151": {
       "op": "cover 2",
       "stack_out": [
         "radix#0",
@@ -1026,7 +1082,7 @@
         "radix#0 (copy)"
       ]
     },
-    "148": {
+    "153": {
       "op": "/",
       "defined_out": [
         "radix#0",
@@ -1038,7 +1094,7 @@
         "tmp%2#0"
       ]
     },
-    "149": {
+    "154": {
       "callsub": "examples.calculator.contract.itoa",
       "op": "callsub itoa",
       "defined_out": [
@@ -1051,7 +1107,7 @@
         "tmp%3#0"
       ]
     },
-    "152": {
+    "157": {
       "op": "swap",
       "stack_out": [
         "radix#0",
@@ -1059,7 +1115,7 @@
         "radix#0"
       ]
     },
-    "153": {
+    "158": {
       "op": "frame_dig -1",
       "stack_out": [
         "radix#0",
@@ -1068,7 +1124,7 @@
         "i#0 (copy)"
       ]
     },
-    "155": {
+    "160": {
       "op": "swap",
       "stack_out": [
         "radix#0",
@@ -1077,7 +1133,7 @@
         "radix#0"
       ]
     },
-    "156": {
+    "161": {
       "op": "%",
       "defined_out": [
         "radix#0",
@@ -1090,7 +1146,7 @@
         "tmp%4#0"
       ]
     },
-    "157": {
+    "162": {
       "op": "bytec_0 // 0x30313233343536373839",
       "defined_out": [
         "0x30313233343536373839",
@@ -1105,7 +1161,7 @@
         "0x30313233343536373839"
       ]
     },
-    "158": {
+    "163": {
       "op": "swap",
       "stack_out": [
         "radix#0",
@@ -1114,7 +1170,7 @@
         "tmp%4#0"
       ]
     },
-    "159": {
+    "164": {
       "op": "intc_1 // 1",
       "defined_out": [
         "0x30313233343536373839",
@@ -1131,7 +1187,7 @@
         "1"
       ]
     },
-    "160": {
+    "165": {
       "op": "extract3",
       "defined_out": [
         "extract%1#0",
@@ -1144,7 +1200,7 @@
         "extract%1#0"
       ]
     },
-    "161": {
+    "166": {
       "op": "concat",
       "defined_out": [
         "radix#0",
@@ -1155,14 +1211,14 @@
         "tmp%5#0"
       ]
     },
-    "162": {
+    "167": {
       "op": "swap"
     },
-    "163": {
+    "168": {
       "retsub": true,
       "op": "retsub"
     },
-    "164": {
+    "169": {
       "subroutine": "examples.calculator.contract.MyContract.op",
       "params": {
         "action#0": "uint64"
@@ -1171,7 +1227,7 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "167": {
+    "172": {
       "block": "op_block@0",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -1182,7 +1238,7 @@
         "action#0 (copy)"
       ]
     },
-    "169": {
+    "174": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -1193,7 +1249,7 @@
         "1"
       ]
     },
-    "170": {
+    "175": {
       "op": "==",
       "defined_out": [
         "tmp%0#0"
@@ -1202,11 +1258,11 @@
         "tmp%0#0"
       ]
     },
-    "171": {
+    "176": {
       "op": "bz op_else_body@2",
       "stack_out": []
     },
-    "174": {
+    "179": {
       "block": "op_if_body@1",
       "stack_in": [],
       "op": "pushbytes 0x202b20",
@@ -1217,11 +1273,11 @@
         "0x202b20"
       ]
     },
-    "179": {
+    "184": {
       "retsub": true,
       "op": "retsub"
     },
-    "180": {
+    "185": {
       "block": "op_else_body@2",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -1232,7 +1288,7 @@
         "action#0 (copy)"
       ]
     },
-    "182": {
+    "187": {
       "op": "intc_3 // 2",
       "defined_out": [
         "2",
@@ -1243,7 +1299,7 @@
         "2"
       ]
     },
-    "183": {
+    "188": {
       "op": "==",
       "defined_out": [
         "tmp%1#0"
@@ -1252,11 +1308,11 @@
         "tmp%1#0"
       ]
     },
-    "184": {
+    "189": {
       "op": "bz op_else_body@4",
       "stack_out": []
     },
-    "187": {
+    "192": {
       "block": "op_if_body@3",
       "stack_in": [],
       "op": "bytec_1 // 0x202d20",
@@ -1267,11 +1323,11 @@
         "0x202d20"
       ]
     },
-    "188": {
+    "193": {
       "retsub": true,
       "op": "retsub"
     },
-    "189": {
+    "194": {
       "block": "op_else_body@4",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -1282,7 +1338,7 @@
         "action#0 (copy)"
       ]
     },
-    "191": {
+    "196": {
       "op": "intc_2 // 3",
       "defined_out": [
         "3",
@@ -1293,7 +1349,7 @@
         "3"
       ]
     },
-    "192": {
+    "197": {
       "op": "==",
       "defined_out": [
         "tmp%2#0"
@@ -1302,11 +1358,11 @@
         "tmp%2#0"
       ]
     },
-    "193": {
+    "198": {
       "op": "bz op_else_body@6",
       "stack_out": []
     },
-    "196": {
+    "201": {
       "block": "op_if_body@5",
       "stack_in": [],
       "op": "pushbytes 0x202a20",
@@ -1317,11 +1373,11 @@
         "0x202a20"
       ]
     },
-    "201": {
+    "206": {
       "retsub": true,
       "op": "retsub"
     },
-    "202": {
+    "207": {
       "block": "op_else_body@6",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -1332,7 +1388,7 @@
         "action#0 (copy)"
       ]
     },
-    "204": {
+    "209": {
       "op": "pushint 4 // 4",
       "defined_out": [
         "4",
@@ -1343,7 +1399,7 @@
         "4"
       ]
     },
-    "206": {
+    "211": {
       "op": "==",
       "defined_out": [
         "tmp%3#0"
@@ -1352,11 +1408,11 @@
         "tmp%3#0"
       ]
     },
-    "207": {
+    "212": {
       "op": "bz op_else_body@8",
       "stack_out": []
     },
-    "210": {
+    "215": {
       "block": "op_if_body@7",
       "stack_in": [],
       "op": "pushbytes 0x202f2f20",
@@ -1367,11 +1423,11 @@
         "0x202f2f20"
       ]
     },
-    "216": {
+    "221": {
       "retsub": true,
       "op": "retsub"
     },
-    "217": {
+    "222": {
       "block": "op_else_body@8",
       "stack_in": [],
       "op": "bytec_1 // 0x202d20",
@@ -1382,11 +1438,11 @@
         "0x202d20"
       ]
     },
-    "218": {
+    "223": {
       "retsub": true,
       "op": "retsub"
     },
-    "219": {
+    "224": {
       "subroutine": "examples.calculator.contract.MyContract.do_calc",
       "params": {
         "maybe_action#0": "uint64",
@@ -1397,7 +1453,7 @@
       "stack_in": [],
       "op": "proto 3 1"
     },
-    "222": {
+    "227": {
       "block": "do_calc_block@0",
       "stack_in": [],
       "op": "frame_dig -3",
@@ -1408,7 +1464,7 @@
         "maybe_action#0 (copy)"
       ]
     },
-    "224": {
+    "229": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -1419,7 +1475,7 @@
         "1"
       ]
     },
-    "225": {
+    "230": {
       "op": "==",
       "defined_out": [
         "tmp%0#0"
@@ -1428,11 +1484,11 @@
         "tmp%0#0"
       ]
     },
-    "226": {
+    "231": {
       "op": "bz do_calc_else_body@2",
       "stack_out": []
     },
-    "229": {
+    "234": {
       "block": "do_calc_if_body@1",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1443,7 +1499,7 @@
         "a#0 (copy)"
       ]
     },
-    "231": {
+    "236": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1454,7 +1510,7 @@
         "b#0 (copy)"
       ]
     },
-    "233": {
+    "238": {
       "callsub": "examples.calculator.contract.MyContract.add",
       "op": "callsub add",
       "defined_out": [
@@ -1464,11 +1520,11 @@
         "tmp%1#0"
       ]
     },
-    "236": {
+    "241": {
       "retsub": true,
       "op": "retsub"
     },
-    "237": {
+    "242": {
       "block": "do_calc_else_body@2",
       "stack_in": [],
       "op": "frame_dig -3",
@@ -1479,7 +1535,7 @@
         "maybe_action#0 (copy)"
       ]
     },
-    "239": {
+    "244": {
       "op": "intc_3 // 2",
       "defined_out": [
         "2",
@@ -1490,7 +1546,7 @@
         "2"
       ]
     },
-    "240": {
+    "245": {
       "op": "==",
       "defined_out": [
         "tmp%2#0"
@@ -1499,11 +1555,11 @@
         "tmp%2#0"
       ]
     },
-    "241": {
+    "246": {
       "op": "bz do_calc_else_body@4",
       "stack_out": []
     },
-    "244": {
+    "249": {
       "block": "do_calc_if_body@3",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1514,7 +1570,7 @@
         "a#0 (copy)"
       ]
     },
-    "246": {
+    "251": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1525,7 +1581,7 @@
         "b#0 (copy)"
       ]
     },
-    "248": {
+    "253": {
       "callsub": "examples.calculator.contract.MyContract.sub",
       "op": "callsub sub",
       "defined_out": [
@@ -1535,11 +1591,11 @@
         "tmp%3#0"
       ]
     },
-    "251": {
+    "256": {
       "retsub": true,
       "op": "retsub"
     },
-    "252": {
+    "257": {
       "block": "do_calc_else_body@4",
       "stack_in": [],
       "op": "frame_dig -3",
@@ -1550,7 +1606,7 @@
         "maybe_action#0 (copy)"
       ]
     },
-    "254": {
+    "259": {
       "op": "intc_2 // 3",
       "defined_out": [
         "3",
@@ -1561,7 +1617,7 @@
         "3"
       ]
     },
-    "255": {
+    "260": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
@@ -1570,11 +1626,11 @@
         "tmp%4#0"
       ]
     },
-    "256": {
+    "261": {
       "op": "bz do_calc_else_body@6",
       "stack_out": []
     },
-    "259": {
+    "264": {
       "block": "do_calc_if_body@5",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1585,7 +1641,7 @@
         "a#0 (copy)"
       ]
     },
-    "261": {
+    "266": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1596,7 +1652,7 @@
         "b#0 (copy)"
       ]
     },
-    "263": {
+    "268": {
       "callsub": "examples.calculator.contract.MyContract.mul",
       "op": "callsub mul",
       "defined_out": [
@@ -1606,11 +1662,11 @@
         "tmp%5#0"
       ]
     },
-    "266": {
+    "271": {
       "retsub": true,
       "op": "retsub"
     },
-    "267": {
+    "272": {
       "block": "do_calc_else_body@6",
       "stack_in": [],
       "op": "frame_dig -3",
@@ -1621,7 +1677,7 @@
         "maybe_action#0 (copy)"
       ]
     },
-    "269": {
+    "274": {
       "op": "pushint 4 // 4",
       "defined_out": [
         "4",
@@ -1632,7 +1688,7 @@
         "4"
       ]
     },
-    "271": {
+    "276": {
       "op": "==",
       "defined_out": [
         "tmp%6#0"
@@ -1641,11 +1697,11 @@
         "tmp%6#0"
       ]
     },
-    "272": {
+    "277": {
       "op": "bz do_calc_else_body@8",
       "stack_out": []
     },
-    "275": {
+    "280": {
       "block": "do_calc_if_body@7",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1656,7 +1712,7 @@
         "a#0 (copy)"
       ]
     },
-    "277": {
+    "282": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1667,7 +1723,7 @@
         "b#0 (copy)"
       ]
     },
-    "279": {
+    "284": {
       "callsub": "examples.calculator.contract.MyContract.div",
       "op": "callsub div",
       "defined_out": [
@@ -1677,17 +1733,17 @@
         "tmp%7#0"
       ]
     },
-    "282": {
+    "287": {
       "retsub": true,
       "op": "retsub"
     },
-    "283": {
+    "288": {
       "block": "do_calc_else_body@8",
       "stack_in": [],
       "error": "unknown operation",
       "op": "err // unknown operation"
     },
-    "284": {
+    "289": {
       "subroutine": "examples.calculator.contract.MyContract.add",
       "params": {
         "a#0": "uint64",
@@ -1697,7 +1753,7 @@
       "stack_in": [],
       "op": "proto 2 1"
     },
-    "287": {
+    "292": {
       "block": "add_block@0",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1708,7 +1764,7 @@
         "a#0 (copy)"
       ]
     },
-    "289": {
+    "294": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1719,7 +1775,7 @@
         "b#0 (copy)"
       ]
     },
-    "291": {
+    "296": {
       "op": "+",
       "defined_out": [
         "tmp%0#0"
@@ -1728,11 +1784,11 @@
         "tmp%0#0"
       ]
     },
-    "292": {
+    "297": {
       "retsub": true,
       "op": "retsub"
     },
-    "293": {
+    "298": {
       "subroutine": "examples.calculator.contract.MyContract.sub",
       "params": {
         "a#0": "uint64",
@@ -1742,7 +1798,7 @@
       "stack_in": [],
       "op": "proto 2 1"
     },
-    "296": {
+    "301": {
       "block": "sub_block@0",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1753,7 +1809,7 @@
         "a#0 (copy)"
       ]
     },
-    "298": {
+    "303": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1764,7 +1820,7 @@
         "b#0 (copy)"
       ]
     },
-    "300": {
+    "305": {
       "op": "-",
       "defined_out": [
         "tmp%0#0"
@@ -1773,11 +1829,11 @@
         "tmp%0#0"
       ]
     },
-    "301": {
+    "306": {
       "retsub": true,
       "op": "retsub"
     },
-    "302": {
+    "307": {
       "subroutine": "examples.calculator.contract.MyContract.mul",
       "params": {
         "a#0": "uint64",
@@ -1787,7 +1843,7 @@
       "stack_in": [],
       "op": "proto 2 1"
     },
-    "305": {
+    "310": {
       "block": "mul_block@0",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1798,7 +1854,7 @@
         "a#0 (copy)"
       ]
     },
-    "307": {
+    "312": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1809,7 +1865,7 @@
         "b#0 (copy)"
       ]
     },
-    "309": {
+    "314": {
       "op": "*",
       "defined_out": [
         "tmp%0#0"
@@ -1818,11 +1874,11 @@
         "tmp%0#0"
       ]
     },
-    "310": {
+    "315": {
       "retsub": true,
       "op": "retsub"
     },
-    "311": {
+    "316": {
       "subroutine": "examples.calculator.contract.MyContract.div",
       "params": {
         "a#0": "uint64",
@@ -1832,7 +1888,7 @@
       "stack_in": [],
       "op": "proto 2 1"
     },
-    "314": {
+    "319": {
       "block": "div_block@0",
       "stack_in": [],
       "op": "frame_dig -2",
@@ -1843,7 +1899,7 @@
         "a#0 (copy)"
       ]
     },
-    "316": {
+    "321": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -1854,7 +1910,7 @@
         "b#0 (copy)"
       ]
     },
-    "318": {
+    "323": {
       "op": "/",
       "defined_out": [
         "tmp%0#0"
@@ -1863,7 +1919,7 @@
         "tmp%0#0"
       ]
     },
-    "319": {
+    "324": {
       "retsub": true,
       "op": "retsub"
     }

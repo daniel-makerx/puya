@@ -3599,34 +3599,20 @@ debug: Inserted approval_program_after_inlined_test_cases.marketplace_demo.marke
 debug: Replaced approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__algopy_default_create@17.ops[3]: 'v-load test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__%0#0' with 'l-load test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@20.ops[1]: 'l-store-copy test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@20.ops[3]: 'v-load test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__%0#0' with 'l-load test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__algopy_entrypoint_with_init
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.allow_asset
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.buy
-debug: Found 4 edge set/s for test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.withdraw
-debug: Found 2 edge set/s for test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.bid
-debug: Found 4 edge set/s for test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.accept_bid
-debug: Allocated 1 variable/s to x-stack: ternary_result%0#0
-debug: shared x-stack for accept_bid_ternary_true@1 -> accept_bid_ternary_merge@3: ternary_result%0#0
-debug: shared x-stack for accept_bid_ternary_false@2 -> accept_bid_ternary_merge@3: ternary_result%0#0
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_getListingsMbr_route@3 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_allowAsset_route@4 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_firstDeposit_route@5 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_deposit_route@6 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_setPrice_route@7 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_buy_route@8 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_withdraw_route@9 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_bid_route@10 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_acceptBid_route@11 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__algopy_default_create@17 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@20 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21: tmp%0#0
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.quantity_price f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.quantity_price f-stack on first store: ['tmp%7#0', 'tmp%6#0']
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.allow_asset f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.allow_asset f-stack on first store: ['tmp%1#0']
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.first_deposit f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.first_deposit f-stack on first store: ['_%0#0']
 debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.withdraw f-stack entry: []
 debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.withdraw f-stack on first store: ['key.owner#0', 'key.asset#0', 'key.nonce#0', 'listing.deposited#0', 'listing.bidder#0', 'listing.bid#0', 'listing.bidUnitaryPrice#0']
 debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.bid f-stack entry: []
 debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.bid f-stack on first store: ['key.owner#0', 'key.asset#0', 'key.nonce#0', 'listing.deposited#0', 'listing.unitaryPrice#0', 'listing.bidder#0', 'listing.bid#0', 'listing.bidUnitaryPrice#0']
-debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.accept_bid f-stack entry: ['min_quantity#0']
+debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.accept_bid f-stack entry: ['min_quantity#0', 'ternary_result%0#0']
 debug: test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.accept_bid f-stack on first store: ['key.owner#0', 'key.asset#0', 'key.nonce#0', 'listing.deposited#0', 'listing.unitaryPrice#0', 'listing.bidder#0', 'listing.bid#0', 'listing.bidUnitaryPrice#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__algopy_entrypoint_with_init() -> uint64:
 marketplace_demo/marketplace_with_tups.py:39 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__init__() -> void:
 marketplace_demo/marketplace_with_tups.py:43 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.listings_box_mbr() -> uint64:
@@ -5834,34 +5820,20 @@ debug: Inserted approval_program_after_inlined_test_cases.marketplace_demo.marke
 debug: Replaced approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__algopy_default_create@17.ops[3]: 'v-load test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__%0#0' with 'l-load test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@20.ops[1]: 'l-store-copy test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@20.ops[3]: 'v-load test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__%0#0' with 'l-load test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__algopy_entrypoint_with_init
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.allow_asset
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.buy
-debug: Found 4 edge set/s for test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.withdraw
-debug: Found 2 edge set/s for test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.bid
-debug: Found 4 edge set/s for test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.accept_bid
-debug: Allocated 1 variable/s to x-stack: ternary_result%0#0
-debug: shared x-stack for accept_bid_ternary_true@1 -> accept_bid_ternary_merge@3: ternary_result%0#0
-debug: shared x-stack for accept_bid_ternary_false@2 -> accept_bid_ternary_merge@3: ternary_result%0#0
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_getListingsMbr_route@3 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_allowAsset_route@4 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_firstDeposit_route@5 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_deposit_route@6 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_setPrice_route@7 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_buy_route@8 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_withdraw_route@9 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_bid_route@10 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_acceptBid_route@11 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__algopy_default_create@17 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@20 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__puya_arc4_router__@21: tmp%0#0
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.quantity_price f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.quantity_price f-stack on first store: ['tmp%7#0', 'tmp%6#0']
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.allow_asset f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.allow_asset f-stack on first store: ['tmp%1#0']
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.first_deposit f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.first_deposit f-stack on first store: ['_%0#0']
 debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.withdraw f-stack entry: []
 debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.withdraw f-stack on first store: ['key#0', 'listing#0']
 debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.bid f-stack entry: []
 debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.bid f-stack on first store: ['key#0', 'listing#0']
-debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.accept_bid f-stack entry: ['min_quantity#0']
+debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.accept_bid f-stack entry: ['min_quantity#0', 'ternary_result%0#0']
 debug: test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.accept_bid f-stack on first store: ['key#0', 'listing#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__algopy_entrypoint_with_init() -> uint64:
 marketplace_demo/marketplace_with_mutable_struct.py:38 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.__init__() -> void:
 marketplace_demo/marketplace_with_mutable_struct.py:42 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_mutable_struct.DigitalMarketplaceWithStruct.listings_box_mbr() -> uint64:
@@ -8069,34 +8041,20 @@ debug: Inserted approval_program_after_inlined_test_cases.marketplace_demo.marke
 debug: Replaced approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__algopy_default_create@17.ops[3]: 'v-load test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__%0#0' with 'l-load test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@20.ops[1]: 'l-store-copy test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@20.ops[3]: 'v-load test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__%0#0' with 'l-load test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__algopy_entrypoint_with_init
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.allow_asset
-debug: Found 1 edge set/s for test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.buy
-debug: Found 4 edge set/s for test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.withdraw
-debug: Found 2 edge set/s for test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.bid
-debug: Found 4 edge set/s for test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.accept_bid
-debug: Allocated 1 variable/s to x-stack: ternary_result%0#0
-debug: shared x-stack for accept_bid_ternary_true@1 -> accept_bid_ternary_merge@3: ternary_result%0#0
-debug: shared x-stack for accept_bid_ternary_false@2 -> accept_bid_ternary_merge@3: ternary_result%0#0
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_getListingsMbr_route@3 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_allowAsset_route@4 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_firstDeposit_route@5 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_deposit_route@6 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_setPrice_route@7 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_buy_route@8 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_withdraw_route@9 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_bid_route@10 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_acceptBid_route@11 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__algopy_default_create@17 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@20 -> approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__puya_arc4_router__@21: tmp%0#0
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.quantity_price f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.quantity_price f-stack on first store: ['tmp%7#0', 'tmp%6#0']
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.allow_asset f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.allow_asset f-stack on first store: ['tmp%1#0']
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.first_deposit f-stack entry: []
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.first_deposit f-stack on first store: ['_%0#0']
 debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.withdraw f-stack entry: []
 debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.withdraw f-stack on first store: ['key#0', 'listing#0']
 debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.bid f-stack entry: []
 debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.bid f-stack on first store: ['key#0', 'listing#0']
-debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.accept_bid f-stack entry: ['min_quantity#0']
+debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.accept_bid f-stack entry: ['min_quantity#0', 'ternary_result%0#0']
 debug: test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.accept_bid f-stack on first store: ['key#0', 'listing#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__algopy_entrypoint_with_init() -> uint64:
 marketplace_demo/marketplace_with_immutable_struct.py:38 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.__init__() -> void:
 marketplace_demo/marketplace_with_immutable_struct.py:42 debug: optimizing TEAL subroutine ops test_cases.marketplace_demo.marketplace_with_immutable_struct.DigitalMarketplaceWithImmStruct.listings_box_mbr() -> uint64:

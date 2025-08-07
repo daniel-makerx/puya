@@ -5,6 +5,8 @@
 main:
     intcblock 0 1 3 4
     bytecblock 0x00 0x "hello" "world"
+    bytec_1 // ""
+    dup
 
 main_block@0:
     // arc4_types/tuples.py:15
@@ -437,10 +439,12 @@ main_and_contd@6:
 
 main_bool_true@7:
     intc_1 // 1
+    bury 13
 
 main_bool_merge@9:
     // arc4_types/tuples.py:39
     // assert b and d and e and f and g and i and j, "b,d,e,f,g,i,j are true"
+    dig 12
     assert // b,d,e,f,g,i,j are true
     // arc4_types/tuples.py:40
     // assert not (c or h), "c and h are false"
@@ -465,10 +469,12 @@ main_or_contd@10:
 
 main_bool_true@11:
     intc_1 // 1
+    bury 12
 
 main_bool_merge@13:
     // arc4_types/tuples.py:40
     // assert not (c or h), "c and h are false"
+    dig 11
     !
     assert // c and h are false
     // arc4_types/tuples.py:41
@@ -669,10 +675,12 @@ main_bool_merge@13:
 
 main_bool_false@12:
     intc_0 // 0
+    bury 12
     b main_bool_merge@13
 
 main_bool_false@8:
     intc_0 // 0
+    bury 13
     b main_bool_merge@9
 
 

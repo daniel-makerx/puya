@@ -223,6 +223,8 @@ order_of_eval_box_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    pushbytes ""
 
 approval_program_block@0:
 
@@ -254,8 +256,11 @@ approval_program_after_if_else@11:
     // state_proxies/contract.py:17
     // class StateProxyContract(ARC4Contract, state_totals=StateTotals(global_uints=3)):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_order_of_eval_box_route@7:
@@ -271,6 +276,7 @@ approval_program_order_of_eval_box_route@7:
     assert // can only call when not creating
     callsub order_of_eval_box
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12
 
 approval_program_order_of_eval_local_route@6:
@@ -286,6 +292,7 @@ approval_program_order_of_eval_local_route@6:
     assert // can only call when not creating
     callsub order_of_eval_local
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12
 
 approval_program_order_of_eval_global_route@5:
@@ -301,6 +308,7 @@ approval_program_order_of_eval_global_route@5:
     assert // can only call when not creating
     callsub order_of_eval_global
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12
 
 approval_program_clear_route@4:
@@ -316,6 +324,7 @@ approval_program_clear_route@4:
     assert // can only call when not creating
     callsub clear
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12
 
 approval_program_create_route@3:
@@ -331,6 +340,7 @@ approval_program_create_route@3:
     assert // can only call when creating
     callsub create
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.state_proxies.contract.StateProxyContract.__puya_arc4_router__@12
 
 approval_program_bare_routing@10:

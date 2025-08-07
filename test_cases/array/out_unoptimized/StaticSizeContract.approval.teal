@@ -122,8 +122,9 @@ path_length:
     // @subroutine
     // def path_length(path: ReferenceArray[Point]) -> UInt64:
     proto 1 1
+    intc_0 // 0
     bytec_0 // ""
-    dup
+    dupn 2
 
 path_length_block@0:
     // array/static_size.py:167
@@ -161,8 +162,8 @@ path_length_block@0:
 path_length_for_header@1:
     // array/static_size.py:169
     // for point_idx in urange(1, path.length):
-    frame_dig 6
-    frame_dig 5
+    frame_dig 8
+    frame_dig 7
     <
     bz path_length_after_for@10
 
@@ -171,7 +172,7 @@ path_length_for_body@2:
     // point = path[point_idx]
     frame_dig -1
     loads
-    frame_dig 6
+    frame_dig 8
     intc 4 // 144
     *
     intc 4 // 144
@@ -188,85 +189,88 @@ path_length_for_body@2:
     swap
     dup
     cover 2
-    cover 2
-    frame_bury 1
+    frame_bury 0
+    frame_bury 3
     // array/static_size.py:171
     // if point.x < last_point.x:
-    frame_dig 2
+    frame_dig 4
     b<
     bz path_length_else_body@4
 
 path_length_if_body@3:
     // array/static_size.py:172
     // dx = last_point.x.native - point.x.native
-    frame_dig 2
+    frame_dig 4
     btoi
-    swap
+    frame_dig 0
     btoi
     -
-    frame_bury 0
+    frame_bury 1
 
 path_length_after_if_else@5:
     // array/static_size.py:175
     // if point.y < last_point.y:
-    frame_dig 1
     frame_dig 3
+    frame_dig 5
     <
     bz path_length_else_body@7
 
 path_length_if_body@6:
     // array/static_size.py:176
     // dy = last_point.y - point.y
+    frame_dig 5
     frame_dig 3
-    frame_dig 1
     -
+    frame_bury 2
 
 path_length_after_if_else@8:
     // array/static_size.py:179
     // length += op.sqrt(dx * dx + dy * dy)
-    frame_dig 0
+    frame_dig 1
     dup
     *
-    swap
+    frame_dig 2
     dup
     *
     +
     sqrt
-    frame_dig 4
+    frame_dig 6
     +
-    frame_bury 4
+    frame_bury 6
 
 path_length_for_footer@9:
     // array/static_size.py:169
     // for point_idx in urange(1, path.length):
-    frame_dig 6
+    frame_dig 8
     intc_1 // 1
     +
-    frame_bury 6
+    frame_bury 8
     b path_length_for_header@1
 
 path_length_else_body@7:
     // array/static_size.py:178
     // dy = point.y - last_point.y
-    frame_dig 1
     frame_dig 3
+    frame_dig 5
     -
+    frame_bury 2
     b path_length_after_if_else@8
 
 path_length_else_body@4:
     // array/static_size.py:174
     // dx = point.x.native - last_point.x.native
+    frame_dig 0
     btoi
-    frame_dig 2
+    frame_dig 4
     btoi
     -
-    frame_bury 0
+    frame_bury 1
     b path_length_after_if_else@5
 
 path_length_after_for@10:
     // array/static_size.py:180
     // return length
-    frame_dig 4
+    frame_dig 6
     frame_bury 0
     retsub
 
@@ -1509,6 +1513,8 @@ test_arc4_bool_after_for@4:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_0 // ""
 
 approval_program_block@0:
 
@@ -1542,8 +1548,11 @@ approval_program_after_if_else@18:
     // array/static_size.py:37
     // class StaticSizeContract(arc4.ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_test_arc4_bool_route@9:
@@ -1563,6 +1572,7 @@ approval_program_test_arc4_bool_route@9:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_sum_array_route@8:
@@ -1588,6 +1598,7 @@ approval_program_sum_array_route@8:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_test_arc4_conversion_route@7:
@@ -1613,6 +1624,7 @@ approval_program_test_arc4_conversion_route@7:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_test_bool_array_route@6:
@@ -1639,6 +1651,7 @@ approval_program_test_bool_array_route@6:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_test_extend_from_arc4_tuple_route@5:
@@ -1663,6 +1676,7 @@ approval_program_test_extend_from_arc4_tuple_route@5:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_test_extend_from_tuple_route@4:
@@ -1695,6 +1709,7 @@ approval_program_test_extend_from_tuple_route@4:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_test_array_route@3:
@@ -1729,6 +1744,7 @@ approval_program_test_array_route@3:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 approval_program_bare_routing@12:
@@ -1754,6 +1770,7 @@ approval_program_block@14:
 
 approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__algopy_default_create@15:
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.array.static_size.StaticSizeContract.__puya_arc4_router__@19
 
 

@@ -3,7 +3,7 @@
   "sources": [
     "../tuple_storage.py"
   ],
-  "mappings": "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",
+  "mappings": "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",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -1575,16 +1575,20 @@
     "237": {
       "op": "btoi",
       "defined_out": [
-        "tmp%0#0",
-        "tmp%1#0"
+        "aggregate%item1%0#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "tmp%0#0",
-        "tmp%1#0"
+        "aggregate%item1%0#0"
       ]
     },
     "238": {
       "op": "swap",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
       "stack_out": [
         "tmp%1#0",
         "tmp%0#0"
@@ -2129,16 +2133,20 @@
     "303": {
       "op": "btoi",
       "defined_out": [
-        "tmp%0#0",
-        "tmp%1#0"
+        "aggregate%item1%0#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "tmp%0#0",
-        "tmp%1#0"
+        "aggregate%item1%0#0"
       ]
     },
     "304": {
       "op": "swap",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
       "stack_out": [
         "tmp%1#0",
         "tmp%0#0"
@@ -2710,16 +2718,20 @@
     "374": {
       "op": "btoi",
       "defined_out": [
-        "tmp%0#0",
-        "tmp%1#0"
+        "aggregate%item1%0#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "tmp%0#0",
-        "tmp%1#0"
+        "aggregate%item1%0#0"
       ]
     },
     "375": {
       "op": "swap",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
       "stack_out": [
         "tmp%1#0",
         "tmp%0#0"
@@ -3320,18 +3332,23 @@
     "446": {
       "op": "btoi",
       "defined_out": [
+        "aggregate%item1%0#0",
         "tmp%0#0",
-        "tmp%1#0",
-        "tmp%2#0"
+        "tmp%1#0"
       ],
       "stack_out": [
         "tmp%0#0",
         "tmp%1#0",
-        "tmp%2#0"
+        "aggregate%item1%0#0"
       ]
     },
     "447": {
       "op": "swap",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%1#0",
+        "tmp%2#0"
+      ],
       "stack_out": [
         "tmp%0#0",
         "tmp%2#0",
@@ -3736,63 +3753,85 @@
     "491": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "494": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "495": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "493": {
+    "497": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "494": {
+    "498": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "495": {
+    "499": {
       "op": "bz approval_program_bare_routing@10",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "498": {
+    "502": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "501": {
+    "505": {
       "op": "pushbytes 0xbec76d87 // method \"bootstrap()void\"",
       "defined_out": [
         "Method(bootstrap()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(bootstrap()void)"
       ]
     },
-    "507": {
+    "511": {
       "op": "pushbytes 0xacc253ae // method \"mutate_tuple(uint64)void\"",
       "defined_out": [
         "Method(bootstrap()void)",
@@ -3800,12 +3839,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(bootstrap()void)",
         "Method(mutate_tuple(uint64)void)"
       ]
     },
-    "513": {
+    "517": {
       "op": "pushbytes 0xe844940c // method \"mutate_box(uint64)void\"",
       "defined_out": [
         "Method(bootstrap()void)",
@@ -3814,13 +3854,14 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(bootstrap()void)",
         "Method(mutate_tuple(uint64)void)",
         "Method(mutate_box(uint64)void)"
       ]
     },
-    "519": {
+    "523": {
       "op": "pushbytes 0x6222ef1a // method \"mutate_global(uint64)void\"",
       "defined_out": [
         "Method(bootstrap()void)",
@@ -3830,6 +3871,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(bootstrap()void)",
         "Method(mutate_tuple(uint64)void)",
@@ -3837,7 +3879,7 @@
         "Method(mutate_global(uint64)void)"
       ]
     },
-    "525": {
+    "529": {
       "op": "pushbytes 0x1b269b50 // method \"mutate_local(uint64)void\"",
       "defined_out": [
         "Method(bootstrap()void)",
@@ -3848,6 +3890,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(bootstrap()void)",
         "Method(mutate_tuple(uint64)void)",
@@ -3856,9 +3899,10 @@
         "Method(mutate_local(uint64)void)"
       ]
     },
-    "531": {
+    "535": {
       "op": "uncover 5",
       "stack_out": [
+        "tmp%0#0",
         "Method(bootstrap()void)",
         "Method(mutate_tuple(uint64)void)",
         "Method(mutate_box(uint64)void)",
@@ -3867,495 +3911,523 @@
         "tmp%2#0"
       ]
     },
-    "533": {
+    "537": {
       "op": "match approval_program_bootstrap_route@3 approval_program_mutate_tuple_route@4 approval_program_mutate_box_route@5 approval_program_mutate_global_route@6 approval_program_mutate_local_route@7",
-      "stack_out": []
-    },
-    "545": {
-      "block": "approval_program_after_if_else@16",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "546": {
+    "549": {
+      "block": "approval_program_after_if_else@16",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ]
+    },
+    "550": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "552": {
       "block": "approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "547": {
+    "554": {
+      "op": "swap"
+    },
+    "555": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "556": {
       "block": "approval_program_mutate_local_route@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "549": {
+    "558": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0",
         "NoOp"
       ]
     },
-    "550": {
+    "559": {
       "op": "==",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "551": {
+    "560": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "552": {
+    "561": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "554": {
+    "563": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "0"
       ]
     },
-    "555": {
+    "564": {
       "op": "!=",
       "defined_out": [
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0"
       ]
     },
-    "556": {
+    "565": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "557": {
+    "566": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%3#0"
       ]
     },
-    "560": {
+    "569": {
       "callsub": "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.mutate_local",
       "op": "callsub mutate_local",
-      "stack_out": []
-    },
-    "563": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "564": {
+    "572": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ]
+    },
+    "573": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "575": {
       "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
     },
-    "567": {
+    "578": {
       "block": "approval_program_mutate_global_route@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "569": {
+    "580": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "NoOp"
       ]
     },
-    "570": {
+    "581": {
       "op": "==",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "571": {
+    "582": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "572": {
+    "583": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "574": {
+    "585": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "0"
       ]
     },
-    "575": {
+    "586": {
       "op": "!=",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "576": {
+    "587": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "577": {
+    "588": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%2#0"
       ]
     },
-    "580": {
+    "591": {
       "callsub": "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.mutate_global",
       "op": "callsub mutate_global",
-      "stack_out": []
-    },
-    "583": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "584": {
+    "594": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ]
+    },
+    "595": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "597": {
       "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
     },
-    "587": {
+    "600": {
       "block": "approval_program_mutate_box_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "589": {
+    "602": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "NoOp"
       ]
     },
-    "590": {
+    "603": {
       "op": "==",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "591": {
+    "604": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "592": {
+    "605": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "594": {
+    "607": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "0"
       ]
     },
-    "595": {
+    "608": {
       "op": "!=",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "596": {
+    "609": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "597": {
+    "610": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%1#0"
       ]
     },
-    "600": {
+    "613": {
       "callsub": "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.mutate_box",
       "op": "callsub mutate_box",
-      "stack_out": []
-    },
-    "603": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "604": {
+    "616": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ]
+    },
+    "617": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "619": {
       "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
     },
-    "607": {
+    "622": {
       "block": "approval_program_mutate_tuple_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "609": {
+    "624": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "610": {
+    "625": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "611": {
+    "626": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "612": {
+    "627": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "614": {
+    "629": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "615": {
+    "630": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "616": {
+    "631": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "617": {
+    "632": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "620": {
+    "635": {
       "callsub": "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.mutate_tuple",
       "op": "callsub mutate_tuple",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "623": {
+    "638": {
       "op": "intc_1 // 1",
       "defined_out": [
-        "tmp%0#0"
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
       ],
       "stack_out": [
-        "tmp%0#0"
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
       ]
     },
-    "624": {
-      "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
-    },
-    "627": {
-      "block": "approval_program_bootstrap_route@3",
-      "stack_in": [],
-      "op": "txn OnCompletion",
-      "defined_out": [
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0"
-      ]
-    },
-    "629": {
-      "op": "intc_1 // OptIn",
-      "defined_out": [
-        "OptIn",
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0",
-        "OptIn"
-      ]
-    },
-    "630": {
-      "op": "==",
-      "defined_out": [
-        "tmp%4#0"
-      ],
-      "stack_out": [
-        "tmp%4#0"
-      ]
-    },
-    "631": {
-      "error": "OnCompletion is not OptIn",
-      "op": "assert // OnCompletion is not OptIn",
-      "stack_out": []
-    },
-    "632": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0"
-      ]
-    },
-    "634": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0",
-        "0"
-      ]
-    },
-    "635": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%6#0"
-      ],
-      "stack_out": [
-        "tmp%6#0"
-      ]
-    },
-    "636": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "637": {
-      "callsub": "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.bootstrap",
-      "op": "callsub bootstrap"
-    },
-    "640": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
+    "639": {
+      "op": "frame_bury 0",
+      "defined_out": [],
       "stack_out": [
         "tmp%0#0"
       ]
@@ -4364,91 +4436,223 @@
       "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
     },
     "644": {
+      "block": "approval_program_bootstrap_route@3",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%3#0"
+      ]
+    },
+    "646": {
+      "op": "intc_1 // OptIn",
+      "defined_out": [
+        "OptIn",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%3#0",
+        "OptIn"
+      ]
+    },
+    "647": {
+      "op": "==",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%4#0"
+      ]
+    },
+    "648": {
+      "error": "OnCompletion is not OptIn",
+      "op": "assert // OnCompletion is not OptIn",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "649": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%5#0"
+      ]
+    },
+    "651": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%5#0",
+        "0"
+      ]
+    },
+    "652": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%6#0"
+      ]
+    },
+    "653": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "654": {
+      "callsub": "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.bootstrap",
+      "op": "callsub bootstrap"
+    },
+    "657": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ]
+    },
+    "658": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "660": {
+      "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
+    },
+    "663": {
       "block": "approval_program_bare_routing@10",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0"
       ]
     },
-    "646": {
+    "665": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0",
         "0"
       ]
     },
-    "647": {
+    "666": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%23#0"
       ]
     },
-    "648": {
+    "667": {
       "op": "match approval_program___algopy_default_create@11",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "652": {
+    "671": {
       "block": "approval_program_switch_case_next@15",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@16"
     },
-    "655": {
+    "674": {
       "block": "approval_program___algopy_default_create@11",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0"
       ]
     },
-    "657": {
+    "676": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0",
         "0"
       ]
     },
-    "658": {
+    "677": {
       "op": "==",
       "defined_out": [
         "tmp%25#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%25#0"
       ]
     },
-    "659": {
+    "678": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "660": {
-      "block": "approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__algopy_default_create@13",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "661": {
+    "679": {
+      "block": "approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__algopy_default_create@13",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0"
+      ]
+    },
+    "680": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "682": {
       "op": "b approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17"
     }
   }

@@ -4,7 +4,8 @@
 // test_cases.undefined_phi_args.baddie.Baddie.approval_program() -> uint64:
 main:
     intcblock 1 0 10 8
-    bytecblock 0x0a 0x08 0x01 0x75696e74 0x6279746573
+    bytecblock "" 0x0a 0x08 0x01 0x75696e74 0x6279746573
+    bytec_0 // ""
 
 main_block@0:
     // undefined_phi_args/baddie.py:6
@@ -28,8 +29,14 @@ main_and_contd@1:
 
 main_bool_true@2:
     intc_0 // 1
+    bury 2
 
 main_bool_merge@4:
+    // undefined_phi_args/baddie.py:7-9
+    // invert_second_condition = (
+    //     op.Txn.num_app_args > 1 and op.btoi(op.Txn.application_args(1)) > 0
+    // )
+    dig 1
     // undefined_phi_args/baddie.py:11
     // if invert_second_condition:
     bz main_else_body@12
@@ -38,7 +45,7 @@ main_if_body@5:
     // undefined_phi_args/baddie.py:12
     // if test_case == b"uint":
     dup
-    bytec_3 // 0x75696e74
+    bytec 4 // 0x75696e74
     ==
     bz main_else_body@7
 
@@ -72,7 +79,7 @@ main_else_body@7:
     // undefined_phi_args/baddie.py:15
     // elif test_case == b"bytes":
     dup
-    bytec 4 // 0x6279746573
+    bytec 5 // 0x6279746573
     ==
     bz main_else_body@9
 
@@ -82,7 +89,7 @@ main_if_body@8:
     intc_0 // 1
     intc_1 // 0
     callsub test_bytes_undefined
-    bytec_0 // 0x0a
+    bytec_1 // 0x0a
     b==
     assert
     // undefined_phi_args/baddie.py:17
@@ -90,7 +97,7 @@ main_if_body@8:
     intc_1 // 0
     intc_0 // 1
     callsub test_bytes_undefined
-    bytec_1 // 0x08
+    bytec_2 // 0x08
     b==
     assert
 
@@ -103,7 +110,7 @@ main_else_body@9:
     intc_0 // 1
     intc_1 // 0
     callsub test_mixed_undefined
-    bytec_0 // 0x0a
+    bytec_1 // 0x0a
     b==
     assert
     // undefined_phi_args/baddie.py:20
@@ -111,7 +118,7 @@ main_else_body@9:
     intc_1 // 0
     intc_0 // 1
     callsub test_mixed_undefined
-    bytec_1 // 0x08
+    bytec_2 // 0x08
     b==
     assert
     b main_after_if_else@10
@@ -120,7 +127,7 @@ main_else_body@12:
     // undefined_phi_args/baddie.py:22
     // if test_case == b"uint":
     dup
-    bytec_3 // 0x75696e74
+    bytec 4 // 0x75696e74
     ==
     bz main_else_body@14
 
@@ -149,7 +156,7 @@ main_else_body@14:
     // undefined_phi_args/baddie.py:25
     // elif test_case == b"bytes":
     dup
-    bytec 4 // 0x6279746573
+    bytec 5 // 0x6279746573
     ==
     bz main_else_body@16
 
@@ -159,7 +166,7 @@ main_if_body@15:
     intc_0 // 1
     dup
     callsub test_bytes_undefined
-    bytec_1 // 0x08
+    bytec_2 // 0x08
     b==
     assert
     // undefined_phi_args/baddie.py:27
@@ -167,7 +174,7 @@ main_if_body@15:
     intc_1 // 0
     dup
     callsub test_bytes_undefined
-    bytec_0 // 0x0a
+    bytec_1 // 0x0a
     b==
     assert
 
@@ -180,7 +187,7 @@ main_else_body@16:
     intc_0 // 1
     dup
     callsub test_mixed_undefined
-    bytec_1 // 0x08
+    bytec_2 // 0x08
     b==
     assert
     // undefined_phi_args/baddie.py:30
@@ -188,13 +195,14 @@ main_else_body@16:
     intc_1 // 0
     dup
     callsub test_mixed_undefined
-    bytec_0 // 0x0a
+    bytec_1 // 0x0a
     b==
     assert
     b main_after_if_else@17
 
 main_bool_false@3:
     intc_1 // 0
+    bury 2
     b main_bool_merge@4
 
 
@@ -204,9 +212,10 @@ test_uint_undefined:
     // @subroutine
     // def test_uint_undefined(x: bool, y: bool) -> UInt64:
     proto 2 1
+    bytec_0 // ""
 
 test_uint_undefined_block@0:
-    pushbytes ""
+    bytec_0 // ""
     // undefined_phi_args/baddie.py:39
     // if x:
     frame_dig -2
@@ -216,7 +225,7 @@ test_uint_undefined_if_body@1:
     // undefined_phi_args/baddie.py:40
     // a = UInt64(7)
     pushint 7 // 7
-    frame_bury 0
+    frame_bury 1
 
 test_uint_undefined_after_if_else@2:
     // undefined_phi_args/baddie.py:41
@@ -235,14 +244,14 @@ test_uint_undefined_after_if_else@5:
 test_uint_undefined_if_body@6:
     // undefined_phi_args/baddie.py:46
     // c = a + 1  # 💥
-    frame_dig 0
+    frame_dig 1
     intc_0 // 1
     +
+    frame_bury 0
 
 test_uint_undefined_after_if_else@8:
     // undefined_phi_args/baddie.py:49
     // return c
-    swap
     retsub
 
 test_uint_undefined_else_body@7:
@@ -253,6 +262,7 @@ test_uint_undefined_else_body@7:
     // c = b - 1
     intc_0 // 1
     -
+    frame_bury 0
     b test_uint_undefined_after_if_else@8
 
 test_uint_undefined_else_body@4:
@@ -265,6 +275,7 @@ test_bytes_undefined:
     // @subroutine
     // def test_bytes_undefined(x: bool, y: bool) -> BigUInt:
     proto 2 1
+    intc_1 // 0
 
 test_bytes_undefined_block@0:
     intc_1 // 0
@@ -277,7 +288,7 @@ test_bytes_undefined_if_body@1:
     // undefined_phi_args/baddie.py:55
     // a = BigUInt(7)
     pushbytes 0x07
-    frame_bury 0
+    frame_bury 1
 
 test_bytes_undefined_after_if_else@2:
     // undefined_phi_args/baddie.py:56
@@ -296,14 +307,14 @@ test_bytes_undefined_after_if_else@5:
 test_bytes_undefined_if_body@6:
     // undefined_phi_args/baddie.py:61
     // c = a + 1  # 💥
-    frame_dig 0
-    bytec_2 // 0x01
+    frame_dig 1
+    bytec_3 // 0x01
     b+
+    frame_bury 0
 
 test_bytes_undefined_after_if_else@8:
     // undefined_phi_args/baddie.py:64
     // return c
-    swap
     retsub
 
 test_bytes_undefined_else_body@7:
@@ -312,8 +323,9 @@ test_bytes_undefined_else_body@7:
     pushbytes 0x0b
     // undefined_phi_args/baddie.py:63
     // c = b - 1
-    bytec_2 // 0x01
+    bytec_3 // 0x01
     b-
+    frame_bury 0
     b test_bytes_undefined_after_if_else@8
 
 test_bytes_undefined_else_body@4:
@@ -326,9 +338,10 @@ test_mixed_undefined:
     // @subroutine
     // def test_mixed_undefined(x: bool, y: bool) -> BigUInt:
     proto 2 1
+    intc_1 // 0
 
 test_mixed_undefined_block@0:
-    pushbytes ""
+    bytec_0 // ""
     // undefined_phi_args/baddie.py:69
     // if x:
     frame_dig -2
@@ -338,7 +351,7 @@ test_mixed_undefined_if_body@1:
     // undefined_phi_args/baddie.py:70
     // a = UInt64(7)
     pushint 7 // 7
-    frame_bury 0
+    frame_bury 1
 
 test_mixed_undefined_after_if_else@2:
     // undefined_phi_args/baddie.py:71
@@ -357,15 +370,15 @@ test_mixed_undefined_after_if_else@5:
 test_mixed_undefined_if_body@6:
     // undefined_phi_args/baddie.py:76
     // c = BigUInt(a) + BigUInt(1)  # 💥
-    frame_dig 0
+    frame_dig 1
     itob
-    bytec_2 // 0x01
+    bytec_3 // 0x01
     b+
+    frame_bury 0
 
 test_mixed_undefined_after_if_else@8:
     // undefined_phi_args/baddie.py:79
     // return c
-    swap
     retsub
 
 test_mixed_undefined_else_body@7:
@@ -374,8 +387,9 @@ test_mixed_undefined_else_body@7:
     pushbytes 0x0b
     // undefined_phi_args/baddie.py:78
     // c = b - 1
-    bytec_2 // 0x01
+    bytec_3 // 0x01
     b-
+    frame_bury 0
     b test_mixed_undefined_after_if_else@8
 
 test_mixed_undefined_else_body@4:

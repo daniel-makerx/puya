@@ -6,9 +6,9 @@ main:
     intcblock 0 1
     bytecblock "abcdefg" "" "d" "." "f" "e" "a" "b" "ab" "d.e.f" "The quick brown fox jumped over the lazy dog" "fg" "no args"
     intc_0 // 0
-    dup
+    dupn 2
     bytec_1 // ""
-    dupn 16
+    dupn 28
 
 main_block@0:
     // stubs/string.py:6
@@ -110,10 +110,12 @@ main_ternary_true@1:
     // stubs/string.py:26
     // assert alpha.startswith("")
     intc_0 // 0
+    bury 30
 
 main_ternary_merge@3:
     // stubs/string.py:26
     // assert alpha.startswith("")
+    dig 29
     assert
     // stubs/string.py:27
     // assert alpha.startswith("a")
@@ -134,10 +136,12 @@ main_ternary_true@4:
     // stubs/string.py:27
     // assert alpha.startswith("a")
     intc_0 // 0
+    bury 29
 
 main_ternary_merge@6:
     // stubs/string.py:27
     // assert alpha.startswith("a")
+    dig 28
     assert
     // stubs/string.py:28
     // assert alpha.startswith("ab")
@@ -158,10 +162,12 @@ main_ternary_true@7:
     // stubs/string.py:28
     // assert alpha.startswith("ab")
     intc_0 // 0
+    bury 26
 
 main_ternary_merge@9:
     // stubs/string.py:28
     // assert alpha.startswith("ab")
+    dig 25
     assert
     // stubs/string.py:29
     // assert not alpha.startswith("b")
@@ -182,10 +188,12 @@ main_ternary_true@10:
     // stubs/string.py:29
     // assert not alpha.startswith("b")
     intc_0 // 0
+    bury 25
 
 main_ternary_merge@12:
     // stubs/string.py:29
     // assert not alpha.startswith("b")
+    dig 24
     !
     assert
     // stubs/string.py:25
@@ -209,10 +217,12 @@ main_ternary_true@13:
     // stubs/string.py:30
     // assert alpha.startswith(alpha)
     intc_0 // 0
+    bury 24
 
 main_ternary_merge@15:
     // stubs/string.py:30
     // assert alpha.startswith(alpha)
+    dig 23
     assert
     // stubs/string.py:25
     // alpha = String("abcdefg")
@@ -222,7 +232,7 @@ main_ternary_merge@15:
     pushbytes "!"
     concat
     dup
-    bury 21
+    bury 34
     len
     dup
     bury 15
@@ -239,10 +249,12 @@ main_ternary_true@16:
     // stubs/string.py:31
     // assert not alpha.startswith(alpha + "!")
     intc_0 // 0
+    bury 23
 
 main_ternary_merge@18:
     // stubs/string.py:31
     // assert not alpha.startswith(alpha + "!")
+    dig 22
     !
     assert
     // stubs/string.py:33
@@ -266,10 +278,12 @@ main_ternary_true@19:
     // stubs/string.py:33
     // assert alpha.endswith("")
     intc_0 // 0
+    bury 22
 
 main_ternary_merge@21:
     // stubs/string.py:33
     // assert alpha.endswith("")
+    dig 21
     assert
     // stubs/string.py:34
     // assert alpha.endswith("g")
@@ -292,10 +306,12 @@ main_ternary_true@22:
     // stubs/string.py:34
     // assert alpha.endswith("g")
     intc_0 // 0
+    bury 21
 
 main_ternary_merge@24:
     // stubs/string.py:34
     // assert alpha.endswith("g")
+    dig 20
     assert
     // stubs/string.py:35
     // assert alpha.endswith("fg")
@@ -318,10 +334,12 @@ main_ternary_true@25:
     // stubs/string.py:35
     // assert alpha.endswith("fg")
     intc_0 // 0
+    bury 20
 
 main_ternary_merge@27:
     // stubs/string.py:35
     // assert alpha.endswith("fg")
+    dig 19
     assert
     // stubs/string.py:36
     // assert not alpha.endswith("f")
@@ -344,10 +362,12 @@ main_ternary_true@28:
     // stubs/string.py:36
     // assert not alpha.endswith("f")
     intc_0 // 0
+    bury 19
 
 main_ternary_merge@30:
     // stubs/string.py:36
     // assert not alpha.endswith("f")
+    dig 18
     !
     assert
     // stubs/string.py:25
@@ -373,10 +393,12 @@ main_ternary_true@31:
     // stubs/string.py:37
     // assert alpha.endswith(alpha)
     intc_0 // 0
+    bury 28
 
 main_ternary_merge@33:
     // stubs/string.py:37
     // assert alpha.endswith(alpha)
+    dig 27
     assert
     // stubs/string.py:38
     // assert not alpha.endswith("!" + alpha)
@@ -388,7 +410,7 @@ main_ternary_merge@33:
     // assert not alpha.endswith("!" + alpha)
     concat
     dup
-    bury 20
+    bury 33
     len
     dup
     bury 4
@@ -407,10 +429,12 @@ main_ternary_true@34:
     // stubs/string.py:38
     // assert not alpha.endswith("!" + alpha)
     intc_0 // 0
+    bury 27
 
 main_ternary_merge@36:
     // stubs/string.py:38
     // assert not alpha.endswith("!" + alpha)
+    dig 26
     !
     assert
     // stubs/string.py:40
@@ -536,10 +560,12 @@ main_ternary_true@37:
     // stubs/string.py:49
     // String("args" if Txn.num_app_args else "no args") == "no args"
     pushbytes "args"
+    bury 31
 
 main_ternary_merge@39:
     // stubs/string.py:49
     // String("args" if Txn.num_app_args else "no args") == "no args"
+    dig 30
     bytec 12 // "no args"
     ==
     // stubs/string.py:48-50
@@ -556,6 +582,7 @@ main_ternary_false@38:
     // stubs/string.py:49
     // String("args" if Txn.num_app_args else "no args") == "no args"
     bytec 12 // "no args"
+    bury 31
     b main_ternary_merge@39
 
 main_ternary_false@35:
@@ -574,8 +601,9 @@ main_ternary_false@35:
     swap
     uncover 2
     extract3
-    dig 19
+    dig 32
     ==
+    bury 27
     b main_ternary_merge@36
 
 main_ternary_false@32:
@@ -600,6 +628,7 @@ main_ternary_false@32:
     // stubs/string.py:37
     // assert alpha.endswith(alpha)
     ==
+    bury 28
     b main_ternary_merge@33
 
 main_ternary_false@29:
@@ -620,6 +649,7 @@ main_ternary_false@29:
     extract3
     bytec 4 // "f"
     ==
+    bury 19
     b main_ternary_merge@30
 
 main_ternary_false@26:
@@ -640,6 +670,7 @@ main_ternary_false@26:
     extract3
     bytec 11 // "fg"
     ==
+    bury 20
     b main_ternary_merge@27
 
 main_ternary_false@23:
@@ -660,6 +691,7 @@ main_ternary_false@23:
     extract3
     pushbytes "g"
     ==
+    bury 21
     b main_ternary_merge@24
 
 main_ternary_false@20:
@@ -680,6 +712,7 @@ main_ternary_false@20:
     extract3
     bytec_1 // ""
     ==
+    bury 22
     b main_ternary_merge@21
 
 main_ternary_false@17:
@@ -691,8 +724,9 @@ main_ternary_false@17:
     intc_0 // 0
     dig 15
     extract3
-    dig 20
+    dig 33
     ==
+    bury 23
     b main_ternary_merge@18
 
 main_ternary_false@14:
@@ -710,6 +744,7 @@ main_ternary_false@14:
     // stubs/string.py:30
     // assert alpha.startswith(alpha)
     ==
+    bury 24
     b main_ternary_merge@15
 
 main_ternary_false@11:
@@ -723,6 +758,7 @@ main_ternary_false@11:
     extract3
     bytec 7 // "b"
     ==
+    bury 25
     b main_ternary_merge@12
 
 main_ternary_false@8:
@@ -736,6 +772,7 @@ main_ternary_false@8:
     extract3
     bytec 8 // "ab"
     ==
+    bury 26
     b main_ternary_merge@9
 
 main_ternary_false@5:
@@ -749,6 +786,7 @@ main_ternary_false@5:
     extract3
     bytec 6 // "a"
     ==
+    bury 29
     b main_ternary_merge@6
 
 main_ternary_false@2:
@@ -762,6 +800,7 @@ main_ternary_false@2:
     extract3
     bytec_1 // ""
     ==
+    bury 30
     b main_ternary_merge@3
 
 

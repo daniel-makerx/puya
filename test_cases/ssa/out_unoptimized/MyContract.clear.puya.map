@@ -46,19 +46,14 @@
       "block": "one_hundred_block@0",
       "stack_in": [],
       "op": "pushint 25 // 25",
-      "defined_out": [
-        "a#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0"
       ]
     },
     "12": {
       "op": "pushint 2 // 2",
-      "defined_out": [
-        "a#0",
-        "b#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "b#0"
@@ -66,11 +61,6 @@
     },
     "14": {
       "op": "pushint 25 // 25",
-      "defined_out": [
-        "25",
-        "a#0",
-        "b#0"
-      ],
       "stack_out": [
         "a#0",
         "b#0",
@@ -81,8 +71,6 @@
       "op": "frame_dig -1",
       "defined_out": [
         "25",
-        "a#0",
-        "b#0",
         "c#0 (copy)"
       ],
       "stack_out": [
@@ -95,8 +83,6 @@
     "18": {
       "op": "<",
       "defined_out": [
-        "a#0",
-        "b#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -120,19 +106,17 @@
       ],
       "op": "pushint 1 // 1",
       "defined_out": [
-        "b#0"
+        "1"
       ],
       "stack_out": [
         "a#0",
         "b#0",
-        "b#0"
+        "1"
       ]
     },
     "24": {
       "op": "frame_bury 1",
-      "defined_out": [
-        "b#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "b#0"
@@ -141,21 +125,17 @@
     "26": {
       "op": "pushint 100 // 100",
       "defined_out": [
-        "a#0",
-        "b#0"
+        "100"
       ],
       "stack_out": [
         "a#0",
         "b#0",
-        "a#0"
+        "100"
       ]
     },
     "28": {
       "op": "frame_bury 0",
-      "defined_out": [
-        "a#0",
-        "b#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "a#0",
         "b#0"
@@ -192,6 +172,9 @@
     },
     "33": {
       "op": "*",
+      "defined_out": [
+        "b#0"
+      ],
       "stack_out": [
         "a#0",
         "b#0",

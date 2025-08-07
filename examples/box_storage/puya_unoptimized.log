@@ -6518,87 +6518,20 @@ debug: Inserted approval_program_after_inlined_examples.box_storage.contract.Box
 debug: Replaced approval_program_after_inlined_examples.box_storage.contract.BoxContract.__algopy_default_create@43.ops[3]: 'v-load examples.box_storage.contract.BoxContract.__puya_arc4_router__%0#0' with 'l-load examples.box_storage.contract.BoxContract.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@46.ops[1]: 'l-store-copy examples.box_storage.contract.BoxContract.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@46.ops[3]: 'v-load examples.box_storage.contract.BoxContract.__puya_arc4_router__%0#0' with 'l-load examples.box_storage.contract.BoxContract.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for examples.box_storage.contract.BoxContract.__algopy_entrypoint_with_init
-debug: Found 4 edge set/s for _puya_lib.util.ensure_budget
-debug: Found 3 edge set/s for _puya_lib.arc4.static_array_replace_dynamic_element
-debug: Found 3 edge set/s for examples.box_storage.contract.BoxContract.sum_many_ints
-debug: Found 13 edge set/s for examples.box_storage.contract.BoxContract.append_dynamic_arr_struct
-debug: Allocated 6 variable/s to x-stack: arr_size#0, index#0, tmp%0#1, tmp%10#0, tmp%4#0, tmp%5#0
-debug: shared x-stack for append_dynamic_arr_struct_block@0 -> append_dynamic_arr_struct_block@9: arr_size#0
-debug: shared x-stack for append_dynamic_arr_struct_block@9 -> append_dynamic_arr_struct_block@10: index#0
-debug: shared x-stack for append_dynamic_arr_struct_block@10 -> append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@11: tmp%0#1
-debug: shared x-stack for append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@11 -> append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@12: tmp%4#0
-debug: shared x-stack for append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@12 -> append_dynamic_arr_struct_block@13: index#0
-debug: shared x-stack for append_dynamic_arr_struct_block@13 -> append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@14: tmp%5#0
-debug: shared x-stack for append_dynamic_arr_struct_after_for@4 -> append_dynamic_arr_struct_block@5: arr_size#0
-debug: shared x-stack for append_dynamic_arr_struct_block@5 -> append_dynamic_arr_struct_block@6: index#0
-debug: shared x-stack for append_dynamic_arr_struct_block@6 -> append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@7: tmp%0#1
-debug: shared x-stack for append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@7 -> append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@8: tmp%10#0
-debug: Found 10 edge set/s for examples.box_storage.contract.BoxContract.pop_dynamic_arr_struct
-debug: Allocated 6 variable/s to x-stack: arr_size#0, index#0, tmp%0#0, tmp%3#0, tmp%7#0, tmp%9#0
-debug: shared x-stack for pop_dynamic_arr_struct_block@0 -> pop_dynamic_arr_struct_block@1: arr_size#0
-debug: shared x-stack for pop_dynamic_arr_struct_block@1 -> pop_dynamic_arr_struct_block@2: index#0
-debug: shared x-stack for pop_dynamic_arr_struct_block@2 -> pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@3: tmp%0#0
-debug: shared x-stack for pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@3 -> pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@4: tmp%3#0
-debug: shared x-stack for pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@4 -> pop_dynamic_arr_struct_block@5: index#0
-debug: shared x-stack for pop_dynamic_arr_struct_block@5 -> pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@6: tmp%7#0
-debug: shared x-stack for pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@6 -> pop_dynamic_arr_struct_block@7: arr_size#0
-debug: shared x-stack for pop_dynamic_arr_struct_block@7 -> pop_dynamic_arr_struct_block@8: index#0
-debug: shared x-stack for pop_dynamic_arr_struct_block@8 -> pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@9: tmp%0#0
-debug: shared x-stack for pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@9 -> pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@10: tmp%9#0
-debug: Found 6 edge set/s for examples.box_storage.contract.BoxContract.sum_dynamic_arr_struct
-debug: Found 5 edge set/s for examples.box_storage.contract.BoxContract.sum_bools
-debug: Found 3 edge set/s for examples.box_storage.contract.BoxContract.append_dynamic_box
-debug: Found 3 edge set/s for examples.box_storage.contract.BoxContract.sum_dynamic_box
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_set_boxes_route@3 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_check_keys_route@4 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_create_many_ints_route@5 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_set_many_ints_route@6 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_sum_many_ints_route@7 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_delete_boxes_route@8 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_indirect_extract_and_replace_route@9 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_read_boxes_route@10 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_boxes_exist_route@11 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_create_dynamic_arr_struct_route@12 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_delete_dynamic_arr_struct_route@13 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_append_dynamic_arr_struct_route@14 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_pop_dynamic_arr_struct_route@15 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_set_nested_struct_route@16 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_nested_write_route@17 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_nested_read_route@18 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_sum_dynamic_arr_struct_route@19 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_create_bools_route@20 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_set_bool_route@21 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_sum_bools_route@22 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_create_dynamic_box_route@23 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_delete_dynamic_box_route@24 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_append_dynamic_box_route@25 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_pop_dynamic_box_route@26 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_sum_dynamic_box_route@27 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_write_dynamic_box_route@28 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_write_dynamic_arr_struct_route@29 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_slice_box_route@30 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_arc4_box_route@31 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_test_box_ref_route@32 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_box_map_test_route@33 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_box_map_set_route@34 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_box_map_get_route@35 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_box_map_del_route@36 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_box_map_exists_route@37 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_examples.box_storage.contract.BoxContract.__algopy_default_create@43 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@46 -> approval_program_after_inlined_examples.box_storage.contract.BoxContract.__puya_arc4_router__@47: tmp%0#0
 debug: _puya_lib.util.ensure_budget f-stack entry: []
 debug: _puya_lib.util.ensure_budget f-stack on first store: ['required_budget_with_buffer#0']
 debug: _puya_lib.arc4.static_array_replace_dynamic_element f-stack entry: []
 debug: _puya_lib.arc4.static_array_replace_dynamic_element f-stack on first store: ['original_item_length#0', 'new_item_length#0', 'new_head_and_tail#0', 'tmp%15#0', 'head_offset#0']
+debug: examples.box_storage.contract.BoxContract.set_boxes f-stack entry: []
+debug: examples.box_storage.contract.BoxContract.set_boxes f-stack on first store: ['tmp%17#0', 'tmp%24#0', 'tmp%33#0', 'tmp%44#0', 'tmp%52#0', 'tmp%62#0', 'tmp%71#0']
 debug: examples.box_storage.contract.BoxContract.sum_many_ints f-stack entry: []
 debug: examples.box_storage.contract.BoxContract.sum_many_ints f-stack on first store: ['total#0', 'storage_value%0#0', 'item_index_internal%0#0']
-debug: examples.box_storage.contract.BoxContract.append_dynamic_arr_struct f-stack entry: ['i#0']
-debug: examples.box_storage.contract.BoxContract.append_dynamic_arr_struct f-stack on first store: ['arr_len#0', 'arr2_index#1']
-debug: examples.box_storage.contract.BoxContract.pop_dynamic_arr_struct f-stack entry: ['arr2_index#1']
-debug: examples.box_storage.contract.BoxContract.pop_dynamic_arr_struct f-stack on first store: ['arr_len#0', 'arr2_len#0']
+debug: examples.box_storage.contract.BoxContract.boxes_exist f-stack entry: []
+debug: examples.box_storage.contract.BoxContract.boxes_exist f-stack on first store: ['_%0#0', '_%1#0', '_%2#0', '_%3#0']
+debug: examples.box_storage.contract.BoxContract.append_dynamic_arr_struct f-stack entry: ['i#0', 'index#0', 'tmp%0#1', 'tmp%10#0', 'tmp%4#0', 'tmp%5#0']
+debug: examples.box_storage.contract.BoxContract.append_dynamic_arr_struct f-stack on first store: ['arr_len#0', 'arr_size#0', 'arr2_index#1']
+debug: examples.box_storage.contract.BoxContract.pop_dynamic_arr_struct f-stack entry: ['arr2_index#1', 'index#0', 'tmp%0#0', 'tmp%3#0', 'tmp%7#0', 'tmp%9#0']
+debug: examples.box_storage.contract.BoxContract.pop_dynamic_arr_struct f-stack on first store: ['arr_len#0', 'arr2_len#0', 'arr_size#0']
 debug: examples.box_storage.contract.BoxContract.sum_dynamic_arr_struct f-stack entry: ['tuple_item%5#0', 'array_length%1#0', 'item_index_internal%1#0']
 debug: examples.box_storage.contract.BoxContract.sum_dynamic_arr_struct f-stack on first store: ['total#0', 'tuple_item%4#0', 'array_length%0#0', 'item_index_internal%0#0']
 debug: examples.box_storage.contract.BoxContract.sum_bools f-stack entry: ['total#10']
@@ -6607,6 +6540,16 @@ debug: examples.box_storage.contract.BoxContract.append_dynamic_box f-stack entr
 debug: examples.box_storage.contract.BoxContract.append_dynamic_box f-stack on first store: ['arr_len#0', 'i#0']
 debug: examples.box_storage.contract.BoxContract.sum_dynamic_box f-stack entry: []
 debug: examples.box_storage.contract.BoxContract.sum_dynamic_box f-stack on first store: ['total#0', 'storage_value%0#0', 'array_length%0#0', 'item_index_internal%0#0']
+debug: examples.box_storage.contract.BoxContract.slice_box f-stack entry: []
+debug: examples.box_storage.contract.BoxContract.slice_box f-stack on first store: ['tmp%1#0', 'tmp%11#0']
+debug: examples.box_storage.contract.BoxContract.test_box_ref f-stack entry: []
+debug: examples.box_storage.contract.BoxContract.test_box_ref f-stack on first store: ['_%0#0', '_%1#0', '_%2#0', '_%3#0', '_%4#0', '_%5#0', '_%6#0']
+debug: examples.box_storage.contract.BoxContract.box_map_test f-stack entry: []
+debug: examples.box_storage.contract.BoxContract.box_map_test f-stack on first store: ['maybe_value%1#0', '_%0#0']
+debug: examples.box_storage.contract.BoxContract.box_map_exists f-stack entry: []
+debug: examples.box_storage.contract.BoxContract.box_map_exists f-stack on first store: ['_%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops examples.box_storage.contract.BoxContract.__algopy_entrypoint_with_init() -> uint64:
 debug: optimizing TEAL subroutine ops _puya_lib.util.ensure_budget(required_budget: uint64, fee_source: uint64) -> void:
 debug: optimizing TEAL subroutine ops _puya_lib.arc4.dynamic_array_replace_dynamic_element(source: bytes, new_item: bytes, index: uint64) -> bytes:
@@ -6704,6 +6647,7 @@ debug: removing explicit jump to fall-through block delete_dynamic_arr_struct_bl
 box_storage/contract.py:199 debug: optimizing TEAL subroutine blocks examples.box_storage.contract.BoxContract.append_dynamic_arr_struct(times: uint64) -> uint64:
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_block@0
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_block@9
+debug: removing explicit jump to fall-through block append_dynamic_arr_struct_block@10
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@11
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@12
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_block@13
@@ -6712,16 +6656,19 @@ debug: removing explicit jump to fall-through block append_dynamic_arr_struct_fo
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_for_body@2
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_for_footer@3
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_block@5
+debug: removing explicit jump to fall-through block append_dynamic_arr_struct_block@6
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@7
 debug: removing explicit jump to fall-through block append_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@8
 box_storage/contract.py:231 debug: optimizing TEAL subroutine blocks examples.box_storage.contract.BoxContract.pop_dynamic_arr_struct(times: uint64) -> uint64:
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_block@0
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_block@1
+debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_block@2
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@3
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@4
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_block@5
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@6
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_block@7
+debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_block@8
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr_struct_byte_index@9
 debug: removing explicit jump to fall-through block pop_dynamic_arr_struct_after_inlined_examples.box_storage.contract.get_dynamic_arr2_struct_byte_index@10
 box_storage/contract.py:253 debug: optimizing TEAL subroutine blocks examples.box_storage.contract.BoxContract.set_nested_struct(struct: bytes) -> void:

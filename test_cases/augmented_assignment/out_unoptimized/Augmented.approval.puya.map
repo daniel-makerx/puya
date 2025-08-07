@@ -140,9 +140,7 @@
       "block": "approval_program_block@0",
       "stack_in": [],
       "op": "txn Sender",
-      "defined_out": [
-        "me#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "me#0"
       ]
@@ -150,7 +148,6 @@
     "85": {
       "op": "txn OnCompletion",
       "defined_out": [
-        "me#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -162,7 +159,6 @@
       "op": "intc_1 // OptIn",
       "defined_out": [
         "OptIn",
-        "me#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -174,7 +170,6 @@
     "88": {
       "op": "==",
       "defined_out": [
-        "me#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -354,17 +349,21 @@
     "113": {
       "op": "itob",
       "defined_out": [
-        "bytes_to_add#0",
-        "n#0"
+        "n#0",
+        "tmp%6#0"
       ],
       "stack_out": [
         "me#0",
         "n#0",
-        "bytes_to_add#0"
+        "tmp%6#0"
       ]
     },
     "114": {
       "op": "swap",
+      "defined_out": [
+        "bytes_to_add#0",
+        "n#0"
+      ],
       "stack_out": [
         "me#0",
         "bytes_to_add#0",

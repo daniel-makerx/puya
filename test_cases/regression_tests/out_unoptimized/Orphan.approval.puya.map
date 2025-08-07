@@ -3,7 +3,7 @@
   "sources": [
     "../issue_491.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;AAWQ;;;;AAFR;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;AAWQ;;;;;;;;;AAFR;;AAAA;AAAA;AAAA;;;AAAA;;;;;;;AAAA;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -65,151 +65,215 @@
     "20": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "23": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "25": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "22": {
+    "27": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "23": {
+    "28": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "24": {
+    "29": {
       "op": "bz approval_program_bare_routing@3",
-      "stack_out": []
-    },
-    "27": {
-      "block": "approval_program_after_if_else@9",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "28": {
+    "32": {
+      "block": "approval_program_after_if_else@9",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__%0#0"
+      ]
+    },
+    "33": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "35": {
       "block": "approval_program_after_inlined_test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__@10",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "29": {
+    "37": {
+      "op": "swap"
+    },
+    "38": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "39": {
       "block": "approval_program_bare_routing@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "31": {
+    "41": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "0"
       ]
     },
-    "32": {
+    "42": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%2#0"
       ]
     },
-    "33": {
-      "op": "match approval_program___algopy_default_create@4",
-      "stack_out": []
-    },
-    "37": {
-      "block": "approval_program_switch_case_next@8",
-      "stack_in": [],
-      "op": "b approval_program_after_if_else@9"
-    },
-    "40": {
-      "block": "approval_program___algopy_default_create@4",
-      "stack_in": [],
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0"
-      ]
-    },
-    "42": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0",
-        "0"
-      ]
-    },
     "43": {
-      "op": "==",
-      "defined_out": [
-        "tmp%4#0"
-      ],
-      "stack_out": [
-        "tmp%4#0"
-      ]
-    },
-    "44": {
-      "error": "can only call when creating",
-      "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "45": {
-      "block": "approval_program_after_inlined_test_cases.regression_tests.issue_491.Orphan.__algopy_default_create@6",
-      "stack_in": [],
-      "op": "pushint 1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
+      "op": "match approval_program___algopy_default_create@4",
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "47": {
-      "op": "b approval_program_after_inlined_test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__@10"
+      "block": "approval_program_switch_case_next@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "b approval_program_after_if_else@9"
     },
     "50": {
+      "block": "approval_program___algopy_default_create@4",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%3#0"
+      ]
+    },
+    "52": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "53": {
+      "op": "==",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%4#0"
+      ]
+    },
+    "54": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "55": {
+      "block": "approval_program_after_inlined_test_cases.regression_tests.issue_491.Orphan.__algopy_default_create@6",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "pushint 1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__%0#0"
+      ]
+    },
+    "57": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "59": {
+      "op": "b approval_program_after_inlined_test_cases.regression_tests.issue_491.Orphan.__puya_arc4_router__@10"
+    },
+    "62": {
       "subroutine": "algopy._contract.Contract.__init__",
       "params": {},
       "block": "algopy._contract.Contract.__init___block@0",

@@ -372,6 +372,9 @@
     },
     "68": {
       "op": "&&",
+      "defined_out": [
+        "tmp#0"
+      ],
       "stack_out": [
         "tmp#0"
       ]
@@ -544,6 +547,9 @@
     },
     "93": {
       "op": "&&",
+      "defined_out": [
+        "tmp#0"
+      ],
       "stack_out": [
         "tmp#0"
       ]

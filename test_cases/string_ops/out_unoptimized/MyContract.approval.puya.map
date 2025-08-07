@@ -181,9 +181,7 @@
       "block": "is_substring_block@0",
       "stack_in": [],
       "op": "intc_1 // 0",
-      "defined_out": [
-        "start#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "start#0"
       ]
@@ -466,9 +464,13 @@
     },
     "143": {
       "op": "+",
+      "defined_out": [
+        "start#0",
+        "tmp%8#0"
+      ],
       "stack_out": [
         "start#0",
-        "start#0"
+        "tmp%8#0"
       ]
     },
     "144": {

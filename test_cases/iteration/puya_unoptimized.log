@@ -2089,15 +2089,6 @@ debug: Inserted _log_with_index_block@0.ops[9]: 'l-store-copy tmp%0#0 0'
 debug: Replaced _log_with_index_block@0.ops[11]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
 debug: Inserted _log_with_index_block@0.ops[14]: 'l-store-copy tmp%1#0 0'
 debug: Replaced _log_with_index_block@0.ops[16]: 'v-load tmp%1#0' with 'l-load tmp%1#0'
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_forwards
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_reversed
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_forwards_with_forwards_index
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_forwards_with_reverse_index
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_reverse_with_forwards_index
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_reverse_with_reverse_index
-debug: Found 18 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_empty
-debug: Found 2 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_break
-debug: Found 3 edge set/s for test_cases.iteration.iterate_urange.URangeIterationTest.test_tuple_target
 debug: test_cases.iteration.iterate_urange.URangeIterationTest.test_forwards f-stack entry: []
 debug: test_cases.iteration.iterate_urange.URangeIterationTest.test_forwards f-stack on first store: ['i#0']
 debug: test_cases.iteration.iterate_urange.URangeIterationTest.test_reversed f-stack entry: ['i#0']
@@ -2754,50 +2745,18 @@ debug: Inserted _log_with_index_block@0.ops[9]: 'l-store-copy tmp%0#0 0'
 debug: Replaced _log_with_index_block@0.ops[11]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
 debug: Inserted _log_with_index_block@0.ops[14]: 'l-store-copy tmp%1#0 0'
 debug: Replaced _log_with_index_block@0.ops[16]: 'v-load tmp%1#0' with 'l-load tmp%1#0'
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards
-debug: Allocated 1 variable/s to x-stack: i#0
-debug: shared x-stack for test_forwards_block@0 -> test_forwards_for_body@1: i#0
-debug: shared x-stack for test_forwards_for_header_1@3 -> test_forwards_for_body@1: i#0
-debug: shared x-stack for test_forwards_for_header_2@4 -> test_forwards_for_body@1: i#0
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_reversed
-debug: Allocated 1 variable/s to x-stack: i#0
-debug: shared x-stack for test_reversed_block@0 -> test_reversed_for_body@1: i#0
-debug: shared x-stack for test_reversed_for_header_1@3 -> test_reversed_for_body@1: i#0
-debug: shared x-stack for test_reversed_for_header_2@4 -> test_reversed_for_body@1: i#0
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_forwards_index
-debug: Allocated 1 variable/s to x-stack: i#0
-debug: shared x-stack for test_forwards_with_forwards_index_block@0 -> test_forwards_with_forwards_index_for_body@1: i#0
-debug: shared x-stack for test_forwards_with_forwards_index_for_header_1@3 -> test_forwards_with_forwards_index_for_body@1: i#0
-debug: shared x-stack for test_forwards_with_forwards_index_for_header_2@4 -> test_forwards_with_forwards_index_for_body@1: i#0
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_reverse_index
-debug: Allocated 2 variable/s to x-stack: i#0, idx#0
-debug: shared x-stack for test_forwards_with_reverse_index_block@0 -> test_forwards_with_reverse_index_for_body@1: idx#0, i#0
-debug: shared x-stack for test_forwards_with_reverse_index_for_header_1@3 -> test_forwards_with_reverse_index_for_body@1: idx#0, i#0
-debug: shared x-stack for test_forwards_with_reverse_index_for_header_2@4 -> test_forwards_with_reverse_index_for_body@1: idx#0, i#0
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_forwards_index
-debug: Allocated 1 variable/s to x-stack: i#0
-debug: shared x-stack for test_reverse_with_forwards_index_block@0 -> test_reverse_with_forwards_index_for_body@1: i#0
-debug: shared x-stack for test_reverse_with_forwards_index_for_header_1@3 -> test_reverse_with_forwards_index_for_body@1: i#0
-debug: shared x-stack for test_reverse_with_forwards_index_for_header_2@4 -> test_reverse_with_forwards_index_for_body@1: i#0
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_reverse_index
-debug: Allocated 2 variable/s to x-stack: i#0, idx#0
-debug: shared x-stack for test_reverse_with_reverse_index_block@0 -> test_reverse_with_reverse_index_for_body@1: idx#0, i#0
-debug: shared x-stack for test_reverse_with_reverse_index_for_header_1@3 -> test_reverse_with_reverse_index_for_body@1: idx#0, i#0
-debug: shared x-stack for test_reverse_with_reverse_index_for_header_2@4 -> test_reverse_with_reverse_index_for_body@1: idx#0, i#0
-debug: Found 2 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_break
-debug: Found 3 edge set/s for test_cases.iteration.iterate_tuple.TupleIterationTest.test_tuple_target
 debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards f-stack entry: []
-debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards f-stack on first store: ['loop_counter%0#0']
+debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards f-stack on first store: ['loop_counter%0#0', 'i#0']
 debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reversed f-stack entry: []
-debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reversed f-stack on first store: ['loop_counter%0#0']
+debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reversed f-stack on first store: ['loop_counter%0#0', 'i#0']
 debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_forwards_index f-stack entry: []
-debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_forwards_index f-stack on first store: ['idx#0']
+debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_forwards_index f-stack on first store: ['i#0', 'idx#0']
 debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_reverse_index f-stack entry: []
-debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_reverse_index f-stack on first store: ['loop_counter%0#0']
+debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards_with_reverse_index f-stack on first store: ['loop_counter%0#0', 'i#0', 'idx#0']
 debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_forwards_index f-stack entry: []
-debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_forwards_index f-stack on first store: ['idx#0']
+debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_forwards_index f-stack on first store: ['i#0', 'idx#0']
 debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_reverse_index f-stack entry: []
-debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_reverse_index f-stack on first store: ['loop_counter%0#0']
+debug: test_cases.iteration.iterate_tuple.TupleIterationTest.test_reverse_with_reverse_index f-stack on first store: ['loop_counter%0#0', 'i#0', 'idx#0']
 iteration/base.py:7 debug: optimizing TEAL subroutine ops test_cases.iteration.base.IterationTestBase.approval_program() -> uint64:
 iteration/iterate_tuple.py:9 debug: optimizing TEAL subroutine ops test_cases.iteration.iterate_tuple.TupleIterationTest.test_forwards() -> void:
 iteration/iterate_tuple.py:15 debug: optimizing TEAL subroutine ops test_cases.iteration.iterate_tuple.TupleIterationTest.test_reversed() -> void:
@@ -3452,17 +3411,6 @@ debug: Inserted _log_with_index_block@0.ops[9]: 'l-store-copy tmp%0#0 0'
 debug: Replaced _log_with_index_block@0.ops[11]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
 debug: Inserted _log_with_index_block@0.ops[14]: 'l-store-copy tmp%1#0 0'
 debug: Replaced _log_with_index_block@0.ops[16]: 'v-load tmp%1#0' with 'l-load tmp%1#0'
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_forwards
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_reversed
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_forwards_with_forwards_index
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_forwards_with_reverse_index
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_reverse_with_forwards_index
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_reverse_with_reverse_index
-debug: Found 18 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_empty
-debug: Found 2 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_break
-debug: Allocated 1 variable/s to x-stack: bytes_length%0#0
-debug: shared x-stack for test_break_block@0 -> test_break_for_header@1: bytes_length%0#0
-debug: Found 3 edge set/s for test_cases.iteration.iterate_indexable.IndexableIterationTest.test_tuple_target
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_forwards f-stack entry: []
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_forwards f-stack on first store: ['bytes_length%0#0', 'item_index_internal%0#0']
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_reversed f-stack entry: []
@@ -3477,6 +3425,8 @@ debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_revers
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_reverse_with_reverse_index f-stack on first store: ['reverse_index_internal%0#0']
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_empty f-stack entry: ['bytes_length%2#0', 'item_index_internal%2#0', 'item_index_internal%3#0', 'item_index_internal%4#0', 'reverse_index_internal%1#0', 'reverse_index_internal%3#0', 'reverse_index_internal%4#0', 'reverse_index_internal%5#0']
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_empty f-stack on first store: ['bytes_length%0#0', 'item_index_internal%0#0']
+debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_break f-stack entry: []
+debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_break f-stack on first store: ['bytes_length%0#0']
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_tuple_target f-stack entry: []
 debug: test_cases.iteration.iterate_indexable.IndexableIterationTest.test_tuple_target f-stack on first store: ['bytes_length%0#0', 'item_index_internal%0#0']
 iteration/base.py:7 debug: optimizing TEAL subroutine ops test_cases.iteration.base.IterationTestBase.approval_program() -> uint64:

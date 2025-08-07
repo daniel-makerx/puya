@@ -100,9 +100,7 @@
     },
     "67": {
       "op": "+",
-      "defined_out": [
-        "required_budget_with_buffer#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "required_budget_with_buffer#0"
       ]
@@ -501,7 +499,6 @@
       "op": "intc_0 // 0",
       "defined_out": [
         "bytes_length%0#0",
-        "item_index_internal%0#0",
         "tmp%0#0"
       ],
       "stack_out": [

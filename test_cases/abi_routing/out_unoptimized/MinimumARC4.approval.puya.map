@@ -3,7 +3,7 @@
   "sources": [
     "../minimal.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;AAKQ;;;;;;;;AAAc;;AAAd;;AAFR;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;",
+  "mappings": ";;;;;;;;;;;;;;;;AAKQ;;;;;;;;AAAc;;AAAd;;;;;;;AAFR;;AAAA;AAAA;AAAA;;;AAAA;;;;;;;AAAA;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -85,148 +85,212 @@
     "28": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "31": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "33": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "30": {
+    "35": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "31": {
+    "36": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "32": {
+    "37": {
       "op": "bz approval_program_bare_routing@3",
-      "stack_out": []
-    },
-    "35": {
-      "block": "approval_program_after_if_else@9",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "36": {
+    "40": {
+      "block": "approval_program_after_if_else@9",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__%0#0"
+      ]
+    },
+    "41": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "43": {
       "block": "approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__@10",
       "stack_in": [
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
+      "op": "frame_dig 0",
       "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "37": {
+    "45": {
+      "op": "swap"
+    },
+    "46": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "47": {
       "block": "approval_program_bare_routing@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "39": {
+    "49": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "0"
       ]
     },
-    "40": {
+    "50": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%2#0"
       ]
     },
-    "41": {
-      "op": "match approval_program___algopy_default_create@4",
-      "stack_out": []
-    },
-    "45": {
-      "block": "approval_program_switch_case_next@8",
-      "stack_in": [],
-      "op": "b approval_program_after_if_else@9"
-    },
-    "48": {
-      "block": "approval_program___algopy_default_create@4",
-      "stack_in": [],
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0"
-      ]
-    },
-    "50": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0",
-        "0"
-      ]
-    },
     "51": {
-      "op": "==",
-      "defined_out": [
-        "tmp%4#0"
-      ],
-      "stack_out": [
-        "tmp%4#0"
-      ]
-    },
-    "52": {
-      "error": "can only call when creating",
-      "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "53": {
-      "block": "approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__algopy_default_create@6",
-      "stack_in": [],
-      "op": "pushint 1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
+      "op": "match approval_program___algopy_default_create@4",
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "55": {
+      "block": "approval_program_switch_case_next@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "b approval_program_after_if_else@9"
+    },
+    "58": {
+      "block": "approval_program___algopy_default_create@4",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%3#0"
+      ]
+    },
+    "60": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%3#0",
+        "0"
+      ]
+    },
+    "61": {
+      "op": "==",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%4#0"
+      ]
+    },
+    "62": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "63": {
+      "block": "approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__algopy_default_create@6",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "pushint 1 // 1",
+      "defined_out": [
+        "test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__%0#0"
+      ]
+    },
+    "65": {
+      "op": "frame_bury 0",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "67": {
       "op": "b approval_program_after_inlined_test_cases.abi_routing.minimal.MinimumARC4.__puya_arc4_router__@10"
     }
   }

@@ -4,6 +4,8 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1 2 8
+    bytecblock ""
+    bytec_0 // ""
 
 main_block@0:
 
@@ -33,8 +35,10 @@ main_after_if_else@12:
     // regression_tests/leftover_branch.py:4
     // class BranchElimination(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13:
+    dup
     return
 
 main_calculate_route@5:
@@ -56,6 +60,7 @@ main_calculate_route@5:
     // @arc4.abimethod
     callsub calculate
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13
 
 main_umm2_route@4:
@@ -71,6 +76,7 @@ main_umm2_route@4:
     assert // can only call when not creating
     callsub umm2
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13
 
 main_umm_route@3:
@@ -91,6 +97,7 @@ main_umm_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13
 
 main_bare_routing@8:
@@ -116,6 +123,7 @@ main_block@14:
 
 main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__algopy_default_create@15:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13
 
 
@@ -145,7 +153,7 @@ umm:
     // @arc4.abimethod
     // def umm(self) -> UInt64:
     proto 0 1
-    pushbytes ""
+    bytec_0 // ""
     dupn 2
 
 umm_block@0:
@@ -212,8 +220,10 @@ umm_if_body@7:
     frame_bury 1
 
 umm_after_if_else@8:
+    b umm_after_if_else@9
 
 umm_after_if_else@9:
+    b umm_after_if_else@10
 
 umm_after_if_else@10:
     frame_dig 1
@@ -255,7 +265,7 @@ umm2:
     // @arc4.abimethod
     // def umm2(self) -> None:
     proto 0 0
-    pushbytes ""
+    bytec_0 // ""
 
 umm2_block@0:
     // regression_tests/leftover_branch.py:20
@@ -301,8 +311,10 @@ umm2_if_body@5:
     frame_bury 0
 
 umm2_after_if_else@6:
+    b umm2_after_if_else@7
 
 umm2_after_if_else@7:
+    b umm2_after_if_else@8
 
 umm2_after_if_else@8:
     frame_dig 0
@@ -333,7 +345,7 @@ calculate:
     proto 2 0
     intc_0 // 0
     dup
-    pushbytes ""
+    bytec_0 // ""
     dupn 4
 
 calculate_block@0:

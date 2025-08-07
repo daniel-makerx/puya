@@ -5,6 +5,7 @@
 main:
     intcblock 0 1
     bytecblock 0x 0x1ccbd925
+    bytec_0 // ""
 
 main_block@0:
 
@@ -33,8 +34,10 @@ main_after_if_else@11:
     // arc_28/contract.py:11
     // class EventEmitter(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_examples.arc_28.contract.EventEmitter.__puya_arc4_router__@12:
+    dup
     return
 
 main_emit_ufixed_route@4:
@@ -56,6 +59,7 @@ main_emit_ufixed_route@4:
     // @arc4.abimethod()
     callsub emit_ufixed
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.arc_28.contract.EventEmitter.__puya_arc4_router__@12
 
 main_emit_swapped_route@3:
@@ -77,6 +81,7 @@ main_emit_swapped_route@3:
     // @arc4.abimethod
     callsub emit_swapped
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.arc_28.contract.EventEmitter.__puya_arc4_router__@12
 
 main_bare_routing@7:
@@ -102,6 +107,7 @@ main_block@13:
 
 main_after_inlined_examples.arc_28.contract.EventEmitter.__algopy_default_create@14:
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.arc_28.contract.EventEmitter.__puya_arc4_router__@12
 
 

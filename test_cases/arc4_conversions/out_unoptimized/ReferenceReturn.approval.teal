@@ -5,6 +5,7 @@
 main:
     intcblock 0 1 1234
     bytecblock 0x151f7c75 "apps" "assets" "accounts"
+    pushbytes ""
 
 main_block@0:
 
@@ -41,8 +42,10 @@ main_after_if_else@19:
     // arc4_conversions/reference.py:4
     // class ReferenceReturn(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20:
+    dup
     return
 
 main_return_accounts_route@12:
@@ -62,6 +65,7 @@ main_return_accounts_route@12:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_return_assets_route@11:
@@ -81,6 +85,7 @@ main_return_assets_route@11:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_return_apps_route@10:
@@ -100,6 +105,7 @@ main_return_apps_route@10:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_store_accounts_route@9:
@@ -120,6 +126,7 @@ main_store_accounts_route@9:
     // @arc4.abimethod
     callsub store_accounts
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_store_assets_route@8:
@@ -140,6 +147,7 @@ main_store_assets_route@8:
     // @arc4.abimethod
     callsub store_assets
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_store_apps_route@7:
@@ -160,6 +168,7 @@ main_store_apps_route@7:
     // @arc4.abimethod
     callsub store_apps
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_store_route@6:
@@ -187,6 +196,7 @@ main_store_route@6:
     uncover 2
     callsub store
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_app_ret_route@5:
@@ -207,6 +217,7 @@ main_app_ret_route@5:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_asset_ret_route@4:
@@ -227,6 +238,7 @@ main_asset_ret_route@4:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_acc_ret_route@3:
@@ -246,6 +258,7 @@ main_acc_ret_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 main_bare_routing@15:
@@ -271,6 +284,7 @@ main_block@21:
 
 main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__algopy_default_create@22:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.reference.ReferenceReturn.__puya_arc4_router__@20
 
 

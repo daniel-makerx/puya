@@ -4,7 +4,8 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 6 1 2
-    bytecblock 0x 0x48656c6c6f20576f726c64 0x000b48656c6c6f20576f726c64 base64(CoEBQw==) base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=) 0x33b3499e 0x80 0x8d762fdf 0x2d329ee1 0x6a4ddf73 0xd6e0b7bc 0x00 0xe5cacd06 0x0000000000000000 0x0004 0x0003 0x89af557b
+    bytecblock 0x 0x48656c6c6f20576f726c64 0x000b48656c6c6f20576f726c64 base64(CoEBQw==) base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=) 0x33b3499e 0x80 0x8d762fdf 0x2d329ee1 0x6a4ddf73 0xd6e0b7bc 0x00 0xe5cacd06 0x0000000000000000 0x0004 0x0003 0x89af557b
+    bytec_0 // ""
 
 main_block@0:
 
@@ -44,8 +45,10 @@ main_after_if_else@16:
     // # these should be replaced with a more simplified algopy.arc4.encode/decode when it is available
     // class TestContract(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17:
+    dup
     return
 
 main_test_bytes_to_fixed_route@9:
@@ -70,6 +73,7 @@ main_test_bytes_to_fixed_route@9:
     // @arc4.abimethod
     callsub test_bytes_to_fixed
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_test_array_dynamic_encoding_route@8:
@@ -85,6 +89,7 @@ main_test_array_dynamic_encoding_route@8:
     assert // can only call when not creating
     callsub test_array_dynamic_encoding
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_test_array_static_encoding_route@7:
@@ -100,6 +105,7 @@ main_test_array_static_encoding_route@7:
     assert // can only call when not creating
     callsub test_array_static_encoding
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_test_array_uint64_encoding_route@6:
@@ -115,6 +121,7 @@ main_test_array_uint64_encoding_route@6:
     assert // can only call when not creating
     callsub test_array_uint64_encoding
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_test_arc4_encoding_route@5:
@@ -130,6 +137,7 @@ main_test_arc4_encoding_route@5:
     assert // can only call when not creating
     callsub test_arc4_encoding
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_test_native_encoding_route@4:
@@ -145,6 +153,7 @@ main_test_native_encoding_route@4:
     assert // can only call when not creating
     callsub test_native_encoding
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_test_literal_encoding_route@3:
@@ -160,6 +169,7 @@ main_test_literal_encoding_route@3:
     assert // can only call when not creating
     callsub test_literal_encoding
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 main_bare_routing@12:
@@ -187,6 +197,7 @@ main_block@18:
 
 main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__algopy_default_create@19:
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.arc4_conversions.contract.TestContract.__puya_arc4_router__@17
 
 
@@ -289,7 +300,7 @@ test_literal_encoding_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages
@@ -527,7 +538,7 @@ test_native_encoding_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages
@@ -801,7 +812,7 @@ test_arc4_encoding_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages
@@ -1063,7 +1074,7 @@ test_array_uint64_encoding_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages
@@ -1330,6 +1341,7 @@ test_array_static_encoding:
     // @arc4.abimethod()
     // def test_array_static_encoding(self) -> None:
     proto 0 0
+    intc_0 // 0
     bytec_0 // ""
 
 test_array_static_encoding_block@0:
@@ -1350,7 +1362,7 @@ test_array_static_encoding_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages
@@ -1365,7 +1377,7 @@ test_array_static_encoding_next_txn@1:
     itxn_submit
     itxn CreatedApplicationID
     dup
-    frame_bury 0
+    frame_bury 1
     // arc4_conversions/contract.py:130
     // arr = ImmutableArray(my_struct(UInt64(1)), my_struct(UInt64(2)), my_struct(UInt64(3)))
     intc_2 // 1
@@ -1487,7 +1499,7 @@ test_array_static_encoding_next_txn@1:
     //     + Txn.sender.bytes
     // )
     dup
-    cover 3
+    frame_bury 0
     // arc4_conversions/contract.py:140
     // arc4.abi_call(CheckApp.check_dyn_array_struct, arr, expected_bytes, app_id=app)
     itxn_begin
@@ -1561,7 +1573,7 @@ test_array_static_encoding_next_txn@2:
     concat
     // arc4_conversions/contract.py:144
     // expected_bytes[2:],
-    swap
+    frame_dig 0
     dup
     len
     intc_3 // 2
@@ -1584,7 +1596,7 @@ test_array_static_encoding_next_txn@2:
     swap
     // arc4_conversions/contract.py:145
     // app_id=app,
-    frame_dig 0
+    frame_dig 1
     itxn_field ApplicationID
     // arc4_conversions/contract.py:141-146
     // arc4.abi_call(
@@ -1614,7 +1626,7 @@ test_array_static_encoding_next_txn@3:
     // arc4_conversions/contract.py:148
     // arc4.abi_call(CheckApp.delete_application, app_id=app)
     itxn_begin
-    frame_dig 0
+    frame_dig 1
     pushint 5 // DeleteApplication
     itxn_field OnCompletion
     itxn_field ApplicationID
@@ -1658,7 +1670,7 @@ test_array_dynamic_encoding_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages
@@ -2125,7 +2137,7 @@ test_bytes_to_fixed_block@0:
     itxn_field ClearStateProgramPages
     bytec_0 // 0x
     itxn_field ClearStateProgramPages
-    bytec 4 // base64(CiACAAExGyITQQG1NhoAgAQzs0megASNdi/fgAQtMp7hgARqTd9zgATW4Le8gATlys0GgASJr1V7gARG4Za9gATzOIbagAQllblagAQ/VSZrgAR9JAlFgAQDUaneTw2ODQE0ARoBAADmAMwAsgCYAH4AZABKADAAFgACIkMxGSISRDEYIhNENhoBiAG3I0L/6zEZIhJEMRgiE0Q2GgE2GgJXAgCIAZMjQv/RMRkiEkQxGCITRDYaATYaAlcCAIgBbyNC/7cxGSISRDEYIhNENhoBNhoCVwIAiAFLI0L/nTEZIhJEMRgiE0Q2GgE2GgJXAgCIAScjQv+DMRkiEkQxGCITRDYaATYaAlcCAIgBAyNC/2kxGSISRDEYIhNENhoBNhoCVwIAiADfI0L/TzEZIhJEMRgiE0Q2GgE2GgJXAgCIALsjQv81MRkiEkQxGCITRDYaATYaAlcCAIgAlyNC/xsxGSISRDEYIhNENhoBNhoCVwIAiABzI0L/ATEZIhJEMRgiE0Q2GgE2GgJXAgCIAE8jQv7nMRkiEkQxGCITRDYaATYaAlcCAIgAKyNC/s0xGYEFEkQxGCITRIgAGCNC/rsxGSJMjgEAA0L+rzEYIhJEI0L+p4mKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
+    bytec 4 // base64(CiACAAGAADEbIhNBAdI2GgCABDOzSZ6ABI12L9+ABC0ynuGABGpN33OABNbgt7yABOXKzQaABImvVXuABEbhlr2ABPM4htqABCWVuVqABD9VJmuABH0kCUWABANRqd5PDY4NAU8BMwEXAPsA3wDDAKcAiwBvAFMANwAbAAUiRQFJQzEZIhJEMRgiE0Q2GgGIAdMjRQFC/+gxGSISRDEYIhNENhoBNhoCVwIAiAGtI0UBQv/MMRkiEkQxGCITRDYaATYaAlcCAIgBhyNFAUL/sDEZIhJEMRgiE0Q2GgE2GgJXAgCIAWEjRQFC/5QxGSISRDEYIhNENhoBNhoCVwIAiAE7I0UBQv94MRkiEkQxGCITRDYaATYaAlcCAIgBFSNFAUL/XDEZIhJEMRgiE0Q2GgE2GgJXAgCIAO8jRQFC/0AxGSISRDEYIhNENhoBNhoCVwIAiADJI0UBQv8kMRkiEkQxGCITRDYaATYaAlcCAIgAoyNFAUL/CDEZIhJEMRgiE0Q2GgE2GgJXAgCIAH0jRQFC/uwxGSISRDEYIhNENhoBNhoCVwIAiABXI0UBQv7QMRkiEkQxGCITRDYaATYaAlcCAIgAMSNFAUL+tDEZgQUSRDEYIhNEiAAcI0UBQv6gMRkiTI4BAANC/pIxGCISRCNFAUL+iomKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoCAIv+i/8SRImKAgCL/ov/EkSJigIAi/6L/xJEiYoBADEAi/8SRIk=)
     itxn_field ApprovalProgramPages
     bytec_0 // 0x
     itxn_field ApprovalProgramPages

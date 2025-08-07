@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1 2 8
+    pushbytes ""
 
 main_block@0:
 
@@ -33,8 +34,10 @@ main_after_if_else@12:
     // struct_in_box/contract.py:10
     // class ExampleContract(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_examples.struct_in_box.contract.ExampleContract.__puya_arc4_router__@13:
+    dup
     return
 
 main_get_user_route@5:
@@ -59,6 +62,7 @@ main_get_user_route@5:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.struct_in_box.contract.ExampleContract.__puya_arc4_router__@13
 
 main_attach_asset_to_user_route@4:
@@ -81,6 +85,7 @@ main_attach_asset_to_user_route@4:
     // @arc4.abimethod()
     callsub attach_asset_to_user
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.struct_in_box.contract.ExampleContract.__puya_arc4_router__@13
 
 main_add_user_route@3:
@@ -101,6 +106,7 @@ main_add_user_route@3:
     // @arc4.abimethod()
     callsub add_user
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.struct_in_box.contract.ExampleContract.__puya_arc4_router__@13
 
 main_bare_routing@8:
@@ -126,6 +132,7 @@ main_block@14:
 
 main_after_inlined_examples.struct_in_box.contract.ExampleContract.__algopy_default_create@15:
     intc_1 // 1
+    bury 1
     b main_after_inlined_examples.struct_in_box.contract.ExampleContract.__puya_arc4_router__@13
 
 
@@ -189,9 +196,9 @@ box_exists_block@0:
     // _data, exists = op.Box.get(user_id.bytes)
     frame_dig -1
     box_get
-    bury 1
     // struct_in_box/contract.py:28
     // return exists
+    swap
     retsub
 
 
@@ -216,7 +223,6 @@ add_user_block@0:
     // self.write_to_box(user)
     frame_dig -1
     callsub write_to_box
-    pop
     retsub
 
 
@@ -243,7 +249,6 @@ attach_asset_to_user_block@0:
     // struct_in_box/contract.py:39
     // self.write_to_box(user)
     callsub write_to_box
-    pop
     retsub
 
 

@@ -197,6 +197,9 @@
     },
     "48": {
       "op": "b|",
+      "defined_out": [
+        "result#0"
+      ],
       "stack_out": [
         "result#0"
       ]
@@ -240,6 +243,9 @@
     },
     "57": {
       "op": "b^",
+      "defined_out": [
+        "result#0"
+      ],
       "stack_out": [
         "result#0"
       ]
@@ -283,6 +289,9 @@
     },
     "66": {
       "op": "b&",
+      "defined_out": [
+        "result#0"
+      ],
       "stack_out": [
         "result#0"
       ]

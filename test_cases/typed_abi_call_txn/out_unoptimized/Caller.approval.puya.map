@@ -3,7 +3,7 @@
   "sources": [
     "../caller.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;AAaA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;AAAA;;AA+CK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA/CL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AA+CK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAhCL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AAgCK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAjBL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AAiBK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;AAhBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AACK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AACA;;;AAOyB;AAFP;;;AADK;;;AADD;;;AADR;;;AAAA;;;AAKW;AAEb;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAEA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AACO;;;;AALM;;;;;;;;;;;;AAAA;;;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAOV;AAAA;AAAP;;AAER;;;AAOQ;AAFU;;;AADK;;;AADD;;;AADR;;;AAAA;;;AAKN;AAEI;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAEA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AACO;;;;AALX;;;;;;;AAAA;;;AAAA;;;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;;AAQR;;;AAOQ;AAFU;;;AADK;;;AADD;;;AADR;;;AAAA;;;AAKN;AAEI;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAEA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AACO;;;;AALX;;;;;;;AAAA;;;AAAA;;;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;;AAQR;;;AAOe;AAFG;;;AADK;;;AADD;;;AADP;;;AAAA;;;AAKA;AACmC;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAS;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAU;;AAAU;;;;;;;AADhE;;;;;;;;;;;;AAAA;;;AAAA;;;AAAA;;;AAGA;AAAa;;;AAAb;AAAP;;AAEO;AAAP;AACW;;;AACJ;AAAA;AAAP;",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAaA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;;;AAAA;;;;;AA+CK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AA/CL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AA+CK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAhCL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AAgCK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;;;AAfA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAjBL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AAiBK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;;;AAhBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AADL;;;AAAA;;;AAAA;;;AAAA;;;AAAA;;;AAAA;AACK;;AAAA;;AAAA;;AAAA;;;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AACA;;;AAOyB;AAFP;;;AADK;;;AADD;;;AADR;;;AAAA;;;AAKW;AAEb;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAEA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AACO;;;;AALM;;;;;;;;;;;;AAAA;;;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAOV;AAAA;AAAP;;AAER;;;AAOQ;AAFU;;;AADK;;;AADD;;;AADR;;;AAAA;;;AAKN;AAEI;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAEA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AACO;;;;AALX;;;;;;;AAAA;;;AAAA;;;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;;AAQR;;;AAOQ;AAFU;;;AADK;;;AADD;;;AADR;;;AAAA;;;AAKN;AAEI;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAEA;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AACO;;;;AALX;;;;;;;AAAA;;;AAAA;;;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;;AAQR;;;AAOe;AAFG;;;AADK;;;AADD;;;AADP;;;AAAA;;;AAKA;AACmC;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAS;;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAU;;AAAU;;;;;;;AADhE;;;;;;;;;;;;AAAA;;;AAAA;;;AAAA;;;AAGA;AAAa;;;AAAb;AAAP;;AAEO;AAAP;AACW;;;AACJ;AAAA;AAAP;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -17,63 +17,80 @@
       "op": "bytecblock \"TEST\" \"TST\" 0x151f7c75 0x6d4700ad"
     },
     "28": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "30": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "30": {
+    "32": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "31": {
+    "33": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "32": {
+    "34": {
       "op": "bz main_bare_routing@9",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "35": {
+    "37": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "38": {
+    "40": {
       "op": "pushbytes 0x0ab53563 // method \"test_call_with_txn(byte[],byte[],uint64)void\"",
       "defined_out": [
         "Method(test_call_with_txn(byte[],byte[],uint64)void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_call_with_txn(byte[],byte[],uint64)void)"
       ]
     },
-    "44": {
+    "46": {
       "op": "pushbytes 0xea6a6ade // method \"test_call_with_acfg(byte[],byte[],uint64)void\"",
       "defined_out": [
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)",
@@ -81,12 +98,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_call_with_txn(byte[],byte[],uint64)void)",
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)"
       ]
     },
-    "50": {
+    "52": {
       "op": "pushbytes 0x2381ff80 // method \"test_call_with_infer(byte[],byte[],uint64)void\"",
       "defined_out": [
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)",
@@ -95,13 +113,14 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_call_with_txn(byte[],byte[],uint64)void)",
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)",
         "Method(test_call_with_infer(byte[],byte[],uint64)void)"
       ]
     },
-    "56": {
+    "58": {
       "op": "pushbytes 0x00b50f1c // method \"test_call_with_acfg_no_return(byte[],byte[],uint64)void\"",
       "defined_out": [
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)",
@@ -111,6 +130,7 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_call_with_txn(byte[],byte[],uint64)void)",
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)",
@@ -118,9 +138,10 @@
         "Method(test_call_with_acfg_no_return(byte[],byte[],uint64)void)"
       ]
     },
-    "62": {
+    "64": {
       "op": "uncover 4",
       "stack_out": [
+        "tmp%0#0",
         "Method(test_call_with_txn(byte[],byte[],uint64)void)",
         "Method(test_call_with_acfg(byte[],byte[],uint64)void)",
         "Method(test_call_with_infer(byte[],byte[],uint64)void)",
@@ -128,141 +149,180 @@
         "tmp%2#0"
       ]
     },
-    "64": {
+    "66": {
       "op": "match main_test_call_with_txn_route@3 main_test_call_with_acfg_route@4 main_test_call_with_infer_route@5 main_test_call_with_acfg_no_return_route@6",
-      "stack_out": []
-    },
-    "74": {
-      "block": "main_after_if_else@13",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "75": {
+    "76": {
+      "block": "main_after_if_else@13",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ]
+    },
+    "77": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "79": {
       "block": "main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__@14",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "76": {
+    "80": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "81": {
       "block": "main_test_call_with_acfg_no_return_route@6",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0"
       ]
     },
-    "78": {
+    "83": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%24#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%24#0",
         "NoOp"
       ]
     },
-    "79": {
+    "84": {
       "op": "==",
       "defined_out": [
         "tmp%25#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%25#0"
       ]
     },
-    "80": {
+    "85": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "81": {
+    "86": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0"
       ]
     },
-    "83": {
+    "88": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%26#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%26#0",
         "0"
       ]
     },
-    "84": {
+    "89": {
       "op": "!=",
       "defined_out": [
         "tmp%27#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%27#0"
       ]
     },
-    "85": {
+    "90": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "86": {
+    "91": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+uint8[])%6#0"
       ]
     },
-    "89": {
+    "94": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%28#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0"
       ]
     },
-    "92": {
+    "97": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%7#0",
         "tmp%28#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "reinterpret_Encoded(len+uint8[])%7#0"
       ]
     },
-    "95": {
+    "100": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%28#0",
         "tmp%29#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "tmp%29#0"
       ]
     },
-    "98": {
+    "103": {
       "op": "txna ApplicationArgs 3",
       "defined_out": [
         "reinterpret_Encoded(uint64)%3#0",
@@ -270,12 +330,13 @@
         "tmp%29#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "tmp%29#0",
         "reinterpret_Encoded(uint64)%3#0"
       ]
     },
-    "101": {
+    "106": {
       "op": "btoi",
       "defined_out": [
         "tmp%28#0",
@@ -283,163 +344,193 @@
         "tmp%30#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "tmp%29#0",
         "tmp%30#0"
       ]
     },
-    "102": {
+    "107": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%29#0",
         "tmp%30#0",
         "tmp%28#0"
       ]
     },
-    "104": {
+    "109": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%30#0",
         "tmp%28#0",
         "tmp%29#0"
       ]
     },
-    "106": {
+    "111": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%28#0",
         "tmp%29#0",
         "tmp%30#0"
       ]
     },
-    "108": {
+    "113": {
       "callsub": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_acfg_no_return",
       "op": "callsub test_call_with_acfg_no_return",
-      "stack_out": []
-    },
-    "111": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "112": {
+    "116": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ]
+    },
+    "117": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "119": {
       "op": "b main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__@14"
     },
-    "115": {
+    "122": {
       "block": "main_test_call_with_infer_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "117": {
+    "124": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0",
         "NoOp"
       ]
     },
-    "118": {
+    "125": {
       "op": "==",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "119": {
+    "126": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "120": {
+    "127": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "122": {
+    "129": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0",
         "0"
       ]
     },
-    "123": {
+    "130": {
       "op": "!=",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "124": {
+    "131": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "125": {
+    "132": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+uint8[])%4#0"
       ]
     },
-    "128": {
+    "135": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "131": {
+    "138": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%5#0",
         "tmp%21#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "reinterpret_Encoded(len+uint8[])%5#0"
       ]
     },
-    "134": {
+    "141": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%21#0",
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%22#0"
       ]
     },
-    "137": {
+    "144": {
       "op": "txna ApplicationArgs 3",
       "defined_out": [
         "reinterpret_Encoded(uint64)%2#0",
@@ -447,12 +538,13 @@
         "tmp%22#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%22#0",
         "reinterpret_Encoded(uint64)%2#0"
       ]
     },
-    "140": {
+    "147": {
       "op": "btoi",
       "defined_out": [
         "tmp%21#0",
@@ -460,163 +552,193 @@
         "tmp%23#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%22#0",
         "tmp%23#0"
       ]
     },
-    "141": {
+    "148": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%22#0",
         "tmp%23#0",
         "tmp%21#0"
       ]
     },
-    "143": {
+    "150": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%23#0",
         "tmp%21#0",
         "tmp%22#0"
       ]
     },
-    "145": {
+    "152": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%21#0",
         "tmp%22#0",
         "tmp%23#0"
       ]
     },
-    "147": {
+    "154": {
       "callsub": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_infer",
       "op": "callsub test_call_with_infer",
-      "stack_out": []
-    },
-    "150": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "151": {
+    "157": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ]
+    },
+    "158": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "160": {
       "op": "b main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__@14"
     },
-    "154": {
+    "163": {
       "block": "main_test_call_with_acfg_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "156": {
+    "165": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0",
         "NoOp"
       ]
     },
-    "157": {
+    "166": {
       "op": "==",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "158": {
+    "167": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "159": {
+    "168": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "161": {
+    "170": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0",
         "0"
       ]
     },
-    "162": {
+    "171": {
       "op": "!=",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "163": {
+    "172": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "164": {
+    "173": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+uint8[])%2#0"
       ]
     },
-    "167": {
+    "176": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "170": {
+    "179": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%3#0",
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "reinterpret_Encoded(len+uint8[])%3#0"
       ]
     },
-    "173": {
+    "182": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%14#0",
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "tmp%15#0"
       ]
     },
-    "176": {
+    "185": {
       "op": "txna ApplicationArgs 3",
       "defined_out": [
         "reinterpret_Encoded(uint64)%1#0",
@@ -624,12 +746,13 @@
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "tmp%15#0",
         "reinterpret_Encoded(uint64)%1#0"
       ]
     },
-    "179": {
+    "188": {
       "op": "btoi",
       "defined_out": [
         "tmp%14#0",
@@ -637,163 +760,193 @@
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "tmp%15#0",
         "tmp%16#0"
       ]
     },
-    "180": {
+    "189": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0",
         "tmp%16#0",
         "tmp%14#0"
       ]
     },
-    "182": {
+    "191": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0",
         "tmp%14#0",
         "tmp%15#0"
       ]
     },
-    "184": {
+    "193": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "tmp%15#0",
         "tmp%16#0"
       ]
     },
-    "186": {
+    "195": {
       "callsub": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_acfg",
       "op": "callsub test_call_with_acfg",
-      "stack_out": []
-    },
-    "189": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "190": {
+    "198": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ]
+    },
+    "199": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "201": {
       "op": "b main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__@14"
     },
-    "193": {
+    "204": {
       "block": "main_test_call_with_txn_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "195": {
+    "206": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "196": {
+    "207": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "197": {
+    "208": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "198": {
+    "209": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "200": {
+    "211": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "201": {
+    "212": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "202": {
+    "213": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "203": {
+    "214": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+uint8[])%0#0"
       ]
     },
-    "206": {
+    "217": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "209": {
+    "220": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(len+uint8[])%1#0",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "reinterpret_Encoded(len+uint8[])%1#0"
       ]
     },
-    "212": {
+    "223": {
       "op": "extract 2 0",
       "defined_out": [
         "tmp%7#0",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0"
       ]
     },
-    "215": {
+    "226": {
       "op": "txna ApplicationArgs 3",
       "defined_out": [
         "reinterpret_Encoded(uint64)%0#0",
@@ -801,12 +954,13 @@
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "218": {
+    "229": {
       "op": "btoi",
       "defined_out": [
         "tmp%7#0",
@@ -814,141 +968,181 @@
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0"
       ]
     },
-    "219": {
+    "230": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "tmp%9#0",
         "tmp%7#0"
       ]
     },
-    "221": {
+    "232": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "tmp%7#0",
         "tmp%8#0"
       ]
     },
-    "223": {
+    "234": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "tmp%8#0",
         "tmp%9#0"
       ]
     },
-    "225": {
+    "236": {
       "callsub": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_txn",
       "op": "callsub test_call_with_txn",
-      "stack_out": []
-    },
-    "228": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "229": {
+    "239": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ]
+    },
+    "240": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "242": {
       "op": "b main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__@14"
     },
-    "232": {
+    "245": {
       "block": "main_bare_routing@9",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0"
       ]
     },
-    "234": {
+    "247": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%31#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%31#0",
         "0"
       ]
     },
-    "235": {
+    "248": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%31#0"
       ]
     },
-    "236": {
+    "249": {
       "op": "match main___algopy_default_create@10",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "240": {
+    "253": {
       "block": "main_switch_case_next@12",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b main_after_if_else@13"
     },
-    "243": {
+    "256": {
       "block": "main___algopy_default_create@10",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%32#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%32#0"
       ]
     },
-    "245": {
+    "258": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%32#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%32#0",
         "0"
       ]
     },
-    "246": {
+    "259": {
       "op": "==",
       "defined_out": [
         "tmp%33#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%33#0"
       ]
     },
-    "247": {
+    "260": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "248": {
-      "block": "main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__algopy_default_create@16",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "249": {
+    "261": {
+      "block": "main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__algopy_default_create@16",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__%0#0"
+      ]
+    },
+    "262": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "264": {
       "op": "b main_after_inlined_test_cases.typed_abi_call_txn.caller.Caller.__puya_arc4_router__@14"
     },
-    "252": {
+    "267": {
       "subroutine": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_txn",
       "params": {
         "a#0": "bytes",
@@ -959,12 +1153,12 @@
       "stack_in": [],
       "op": "proto 3 0"
     },
-    "255": {
+    "270": {
       "block": "test_call_with_txn_block@0",
       "stack_in": [],
       "op": "itxn_begin"
     },
-    "256": {
+    "271": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -973,11 +1167,11 @@
         "1"
       ]
     },
-    "257": {
+    "272": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": []
     },
-    "259": {
+    "274": {
       "op": "bytec_0 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -986,11 +1180,11 @@
         "\"TEST\""
       ]
     },
-    "260": {
+    "275": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": []
     },
-    "262": {
+    "277": {
       "op": "bytec_1 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -999,11 +1193,11 @@
         "\"TST\""
       ]
     },
-    "263": {
+    "278": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": []
     },
-    "265": {
+    "280": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -1012,11 +1206,11 @@
         "acfg"
       ]
     },
-    "266": {
+    "281": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "268": {
+    "283": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1025,16 +1219,16 @@
         "0"
       ]
     },
-    "269": {
+    "284": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "271": {
+    "286": {
       "block": "test_call_with_txn_next_txn@1",
       "stack_in": [],
       "op": "itxn_next"
     },
-    "272": {
+    "287": {
       "op": "frame_dig -3",
       "defined_out": [
         "a#0 (copy)"
@@ -1043,7 +1237,7 @@
         "a#0 (copy)"
       ]
     },
-    "274": {
+    "289": {
       "op": "len",
       "defined_out": [
         "aggregate%length%0#0"
@@ -1052,7 +1246,7 @@
         "aggregate%length%0#0"
       ]
     },
-    "275": {
+    "290": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0"
@@ -1061,7 +1255,7 @@
         "aggregate%as_bytes%0#0"
       ]
     },
-    "276": {
+    "291": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%0#0"
@@ -1070,14 +1264,14 @@
         "aggregate%length_uint16%0#0"
       ]
     },
-    "279": {
+    "294": {
       "op": "frame_dig -3",
       "stack_out": [
         "aggregate%length_uint16%0#0",
         "a#0 (copy)"
       ]
     },
-    "281": {
+    "296": {
       "op": "concat",
       "defined_out": [
         "tmp%0#0"
@@ -1086,7 +1280,7 @@
         "tmp%0#0"
       ]
     },
-    "282": {
+    "297": {
       "op": "frame_dig -2",
       "defined_out": [
         "b#0 (copy)",
@@ -1097,7 +1291,7 @@
         "b#0 (copy)"
       ]
     },
-    "284": {
+    "299": {
       "op": "len",
       "defined_out": [
         "aggregate%length%1#0",
@@ -1108,7 +1302,7 @@
         "aggregate%length%1#0"
       ]
     },
-    "285": {
+    "300": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%1#0",
@@ -1119,7 +1313,7 @@
         "aggregate%as_bytes%1#0"
       ]
     },
-    "286": {
+    "301": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%1#0",
@@ -1130,7 +1324,7 @@
         "aggregate%length_uint16%1#0"
       ]
     },
-    "289": {
+    "304": {
       "op": "frame_dig -2",
       "stack_out": [
         "tmp%0#0",
@@ -1138,25 +1332,29 @@
         "b#0 (copy)"
       ]
     },
-    "291": {
+    "306": {
       "op": "concat",
+      "defined_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ]
+    },
+    "307": {
+      "op": "swap",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ],
       "stack_out": [
-        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
-        "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
-      ]
-    },
-    "292": {
-      "op": "swap",
-      "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "293": {
+    "308": {
       "op": "frame_dig -1",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
@@ -1169,14 +1367,14 @@
         "inner_txn_params%0%%param_ApplicationID_idx_0#0"
       ]
     },
-    "295": {
+    "310": {
       "op": "itxn_field ApplicationID",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "297": {
+    "312": {
       "op": "pushbytes 0xa1f5040d // method \"call_with_txn(byte[],txn,byte[])uint64\"",
       "defined_out": [
         "Method(call_with_txn(byte[],txn,byte[])uint64)",
@@ -1189,24 +1387,24 @@
         "Method(call_with_txn(byte[],txn,byte[])uint64)"
       ]
     },
-    "303": {
+    "318": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "305": {
+    "320": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ]
     },
-    "307": {
+    "322": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": []
     },
-    "309": {
+    "324": {
       "op": "intc_3 // appl",
       "defined_out": [
         "appl"
@@ -1215,11 +1413,11 @@
         "appl"
       ]
     },
-    "310": {
+    "325": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "312": {
+    "327": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1228,16 +1426,16 @@
         "0"
       ]
     },
-    "313": {
+    "328": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "315": {
+    "330": {
       "block": "test_call_with_txn_next_txn@2",
       "stack_in": [],
       "op": "itxn_submit"
     },
-    "316": {
+    "331": {
       "op": "gitxn 1 LastLog",
       "defined_out": [
         "awst_tmp%0#0"
@@ -1246,7 +1444,7 @@
         "awst_tmp%0#0"
       ]
     },
-    "319": {
+    "334": {
       "op": "dup",
       "defined_out": [
         "awst_tmp%0#0",
@@ -1257,7 +1455,7 @@
         "awst_tmp%0#0 (copy)"
       ]
     },
-    "320": {
+    "335": {
       "op": "extract 4 0",
       "defined_out": [
         "awst_tmp%0#0",
@@ -1268,14 +1466,14 @@
         "tmp%2#0"
       ]
     },
-    "323": {
+    "338": {
       "op": "swap",
       "stack_out": [
         "tmp%2#0",
         "awst_tmp%0#0"
       ]
     },
-    "324": {
+    "339": {
       "op": "extract 0 4",
       "defined_out": [
         "tmp%2#0",
@@ -1286,7 +1484,7 @@
         "tmp%3#0"
       ]
     },
-    "327": {
+    "342": {
       "op": "bytec_2 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
@@ -1299,7 +1497,7 @@
         "0x151f7c75"
       ]
     },
-    "328": {
+    "343": {
       "op": "==",
       "defined_out": [
         "tmp%2#0",
@@ -1310,14 +1508,14 @@
         "tmp%4#0"
       ]
     },
-    "329": {
+    "344": {
       "error": "application log value is not the result of an ABI return",
       "op": "assert // application log value is not the result of an ABI return",
       "stack_out": [
         "tmp%2#0"
       ]
     },
-    "330": {
+    "345": {
       "op": "btoi",
       "defined_out": [
         "asset_id#0"
@@ -1326,7 +1524,7 @@
         "asset_id#0"
       ]
     },
-    "331": {
+    "346": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -1337,7 +1535,7 @@
         "0"
       ]
     },
-    "332": {
+    "347": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
@@ -1346,16 +1544,16 @@
         "tmp%6#0"
       ]
     },
-    "333": {
+    "348": {
       "error": "expected asset id",
       "op": "assert // expected asset id",
       "stack_out": []
     },
-    "334": {
+    "349": {
       "retsub": true,
       "op": "retsub"
     },
-    "335": {
+    "350": {
       "subroutine": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_acfg",
       "params": {
         "a#0": "bytes",
@@ -1366,12 +1564,12 @@
       "stack_in": [],
       "op": "proto 3 0"
     },
-    "338": {
+    "353": {
       "block": "test_call_with_acfg_block@0",
       "stack_in": [],
       "op": "itxn_begin"
     },
-    "339": {
+    "354": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -1380,11 +1578,11 @@
         "1"
       ]
     },
-    "340": {
+    "355": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": []
     },
-    "342": {
+    "357": {
       "op": "bytec_0 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -1393,11 +1591,11 @@
         "\"TEST\""
       ]
     },
-    "343": {
+    "358": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": []
     },
-    "345": {
+    "360": {
       "op": "bytec_1 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -1406,11 +1604,11 @@
         "\"TST\""
       ]
     },
-    "346": {
+    "361": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": []
     },
-    "348": {
+    "363": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -1419,11 +1617,11 @@
         "acfg"
       ]
     },
-    "349": {
+    "364": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "351": {
+    "366": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1432,16 +1630,16 @@
         "0"
       ]
     },
-    "352": {
+    "367": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "354": {
+    "369": {
       "block": "test_call_with_acfg_next_txn@1",
       "stack_in": [],
       "op": "itxn_next"
     },
-    "355": {
+    "370": {
       "op": "frame_dig -3",
       "defined_out": [
         "a#0 (copy)"
@@ -1450,7 +1648,7 @@
         "a#0 (copy)"
       ]
     },
-    "357": {
+    "372": {
       "op": "len",
       "defined_out": [
         "aggregate%length%0#0"
@@ -1459,7 +1657,7 @@
         "aggregate%length%0#0"
       ]
     },
-    "358": {
+    "373": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0"
@@ -1468,7 +1666,7 @@
         "aggregate%as_bytes%0#0"
       ]
     },
-    "359": {
+    "374": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%0#0"
@@ -1477,14 +1675,14 @@
         "aggregate%length_uint16%0#0"
       ]
     },
-    "362": {
+    "377": {
       "op": "frame_dig -3",
       "stack_out": [
         "aggregate%length_uint16%0#0",
         "a#0 (copy)"
       ]
     },
-    "364": {
+    "379": {
       "op": "concat",
       "defined_out": [
         "tmp%0#0"
@@ -1493,7 +1691,7 @@
         "tmp%0#0"
       ]
     },
-    "365": {
+    "380": {
       "op": "frame_dig -2",
       "defined_out": [
         "b#0 (copy)",
@@ -1504,7 +1702,7 @@
         "b#0 (copy)"
       ]
     },
-    "367": {
+    "382": {
       "op": "len",
       "defined_out": [
         "aggregate%length%1#0",
@@ -1515,7 +1713,7 @@
         "aggregate%length%1#0"
       ]
     },
-    "368": {
+    "383": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%1#0",
@@ -1526,7 +1724,7 @@
         "aggregate%as_bytes%1#0"
       ]
     },
-    "369": {
+    "384": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%1#0",
@@ -1537,7 +1735,7 @@
         "aggregate%length_uint16%1#0"
       ]
     },
-    "372": {
+    "387": {
       "op": "frame_dig -2",
       "stack_out": [
         "tmp%0#0",
@@ -1545,25 +1743,29 @@
         "b#0 (copy)"
       ]
     },
-    "374": {
+    "389": {
       "op": "concat",
+      "defined_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ]
+    },
+    "390": {
+      "op": "swap",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ],
       "stack_out": [
-        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
-        "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
-      ]
-    },
-    "375": {
-      "op": "swap",
-      "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "376": {
+    "391": {
       "op": "frame_dig -1",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
@@ -1576,14 +1778,14 @@
         "inner_txn_params%0%%param_ApplicationID_idx_0#0"
       ]
     },
-    "378": {
+    "393": {
       "op": "itxn_field ApplicationID",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "380": {
+    "395": {
       "op": "bytec_3 // method \"call_with_acfg(byte[],acfg,byte[])uint64\"",
       "defined_out": [
         "Method(call_with_acfg(byte[],acfg,byte[])uint64)",
@@ -1596,24 +1798,24 @@
         "Method(call_with_acfg(byte[],acfg,byte[])uint64)"
       ]
     },
-    "381": {
+    "396": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "383": {
+    "398": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ]
     },
-    "385": {
+    "400": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": []
     },
-    "387": {
+    "402": {
       "op": "intc_3 // appl",
       "defined_out": [
         "appl"
@@ -1622,11 +1824,11 @@
         "appl"
       ]
     },
-    "388": {
+    "403": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "390": {
+    "405": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1635,16 +1837,16 @@
         "0"
       ]
     },
-    "391": {
+    "406": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "393": {
+    "408": {
       "block": "test_call_with_acfg_next_txn@2",
       "stack_in": [],
       "op": "itxn_submit"
     },
-    "394": {
+    "409": {
       "op": "gitxn 1 LastLog",
       "defined_out": [
         "awst_tmp%0#0"
@@ -1653,7 +1855,7 @@
         "awst_tmp%0#0"
       ]
     },
-    "397": {
+    "412": {
       "op": "extract 0 4",
       "defined_out": [
         "tmp%3#0"
@@ -1662,7 +1864,7 @@
         "tmp%3#0"
       ]
     },
-    "400": {
+    "415": {
       "op": "bytec_2 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
@@ -1673,7 +1875,7 @@
         "0x151f7c75"
       ]
     },
-    "401": {
+    "416": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
@@ -1682,16 +1884,16 @@
         "tmp%4#0"
       ]
     },
-    "402": {
+    "417": {
       "error": "application log value is not the result of an ABI return",
       "op": "assert // application log value is not the result of an ABI return",
       "stack_out": []
     },
-    "403": {
+    "418": {
       "retsub": true,
       "op": "retsub"
     },
-    "404": {
+    "419": {
       "subroutine": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_infer",
       "params": {
         "a#0": "bytes",
@@ -1702,12 +1904,12 @@
       "stack_in": [],
       "op": "proto 3 0"
     },
-    "407": {
+    "422": {
       "block": "test_call_with_infer_block@0",
       "stack_in": [],
       "op": "itxn_begin"
     },
-    "408": {
+    "423": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -1716,11 +1918,11 @@
         "1"
       ]
     },
-    "409": {
+    "424": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": []
     },
-    "411": {
+    "426": {
       "op": "bytec_0 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -1729,11 +1931,11 @@
         "\"TEST\""
       ]
     },
-    "412": {
+    "427": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": []
     },
-    "414": {
+    "429": {
       "op": "bytec_1 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -1742,11 +1944,11 @@
         "\"TST\""
       ]
     },
-    "415": {
+    "430": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": []
     },
-    "417": {
+    "432": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -1755,11 +1957,11 @@
         "acfg"
       ]
     },
-    "418": {
+    "433": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "420": {
+    "435": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1768,16 +1970,16 @@
         "0"
       ]
     },
-    "421": {
+    "436": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "423": {
+    "438": {
       "block": "test_call_with_infer_next_txn@1",
       "stack_in": [],
       "op": "itxn_next"
     },
-    "424": {
+    "439": {
       "op": "frame_dig -3",
       "defined_out": [
         "a#0 (copy)"
@@ -1786,7 +1988,7 @@
         "a#0 (copy)"
       ]
     },
-    "426": {
+    "441": {
       "op": "len",
       "defined_out": [
         "aggregate%length%0#0"
@@ -1795,7 +1997,7 @@
         "aggregate%length%0#0"
       ]
     },
-    "427": {
+    "442": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0"
@@ -1804,7 +2006,7 @@
         "aggregate%as_bytes%0#0"
       ]
     },
-    "428": {
+    "443": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%0#0"
@@ -1813,14 +2015,14 @@
         "aggregate%length_uint16%0#0"
       ]
     },
-    "431": {
+    "446": {
       "op": "frame_dig -3",
       "stack_out": [
         "aggregate%length_uint16%0#0",
         "a#0 (copy)"
       ]
     },
-    "433": {
+    "448": {
       "op": "concat",
       "defined_out": [
         "tmp%0#0"
@@ -1829,7 +2031,7 @@
         "tmp%0#0"
       ]
     },
-    "434": {
+    "449": {
       "op": "frame_dig -2",
       "defined_out": [
         "b#0 (copy)",
@@ -1840,7 +2042,7 @@
         "b#0 (copy)"
       ]
     },
-    "436": {
+    "451": {
       "op": "len",
       "defined_out": [
         "aggregate%length%1#0",
@@ -1851,7 +2053,7 @@
         "aggregate%length%1#0"
       ]
     },
-    "437": {
+    "452": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%1#0",
@@ -1862,7 +2064,7 @@
         "aggregate%as_bytes%1#0"
       ]
     },
-    "438": {
+    "453": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%1#0",
@@ -1873,7 +2075,7 @@
         "aggregate%length_uint16%1#0"
       ]
     },
-    "441": {
+    "456": {
       "op": "frame_dig -2",
       "stack_out": [
         "tmp%0#0",
@@ -1881,25 +2083,29 @@
         "b#0 (copy)"
       ]
     },
-    "443": {
+    "458": {
       "op": "concat",
+      "defined_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ]
+    },
+    "459": {
+      "op": "swap",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ],
       "stack_out": [
-        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
-        "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
-      ]
-    },
-    "444": {
-      "op": "swap",
-      "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "445": {
+    "460": {
       "op": "frame_dig -1",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
@@ -1912,14 +2118,14 @@
         "inner_txn_params%0%%param_ApplicationID_idx_0#0"
       ]
     },
-    "447": {
+    "462": {
       "op": "itxn_field ApplicationID",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "449": {
+    "464": {
       "op": "bytec_3 // method \"call_with_acfg(byte[],acfg,byte[])uint64\"",
       "defined_out": [
         "Method(call_with_acfg(byte[],acfg,byte[])uint64)",
@@ -1932,24 +2138,24 @@
         "Method(call_with_acfg(byte[],acfg,byte[])uint64)"
       ]
     },
-    "450": {
+    "465": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "452": {
+    "467": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ]
     },
-    "454": {
+    "469": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": []
     },
-    "456": {
+    "471": {
       "op": "intc_3 // appl",
       "defined_out": [
         "appl"
@@ -1958,11 +2164,11 @@
         "appl"
       ]
     },
-    "457": {
+    "472": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "459": {
+    "474": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1971,16 +2177,16 @@
         "0"
       ]
     },
-    "460": {
+    "475": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "462": {
+    "477": {
       "block": "test_call_with_infer_next_txn@2",
       "stack_in": [],
       "op": "itxn_submit"
     },
-    "463": {
+    "478": {
       "op": "gitxn 1 LastLog",
       "defined_out": [
         "awst_tmp%0#0"
@@ -1989,7 +2195,7 @@
         "awst_tmp%0#0"
       ]
     },
-    "466": {
+    "481": {
       "op": "extract 0 4",
       "defined_out": [
         "tmp%3#0"
@@ -1998,7 +2204,7 @@
         "tmp%3#0"
       ]
     },
-    "469": {
+    "484": {
       "op": "bytec_2 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
@@ -2009,7 +2215,7 @@
         "0x151f7c75"
       ]
     },
-    "470": {
+    "485": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
@@ -2018,16 +2224,16 @@
         "tmp%4#0"
       ]
     },
-    "471": {
+    "486": {
       "error": "application log value is not the result of an ABI return",
       "op": "assert // application log value is not the result of an ABI return",
       "stack_out": []
     },
-    "472": {
+    "487": {
       "retsub": true,
       "op": "retsub"
     },
-    "473": {
+    "488": {
       "subroutine": "test_cases.typed_abi_call_txn.caller.Caller.test_call_with_acfg_no_return",
       "params": {
         "a#0": "bytes",
@@ -2038,12 +2244,12 @@
       "stack_in": [],
       "op": "proto 3 0"
     },
-    "476": {
+    "491": {
       "block": "test_call_with_acfg_no_return_block@0",
       "stack_in": [],
       "op": "itxn_begin"
     },
-    "477": {
+    "492": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -2052,11 +2258,11 @@
         "1"
       ]
     },
-    "478": {
+    "493": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": []
     },
-    "480": {
+    "495": {
       "op": "bytec_0 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -2065,11 +2271,11 @@
         "\"TEST\""
       ]
     },
-    "481": {
+    "496": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": []
     },
-    "483": {
+    "498": {
       "op": "bytec_1 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -2078,11 +2284,11 @@
         "\"TST\""
       ]
     },
-    "484": {
+    "499": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": []
     },
-    "486": {
+    "501": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -2091,11 +2297,11 @@
         "acfg"
       ]
     },
-    "487": {
+    "502": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "489": {
+    "504": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -2104,16 +2310,16 @@
         "0"
       ]
     },
-    "490": {
+    "505": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "492": {
+    "507": {
       "block": "test_call_with_acfg_no_return_next_txn@1",
       "stack_in": [],
       "op": "itxn_next"
     },
-    "493": {
+    "508": {
       "op": "frame_dig -3",
       "defined_out": [
         "a#0 (copy)"
@@ -2122,7 +2328,7 @@
         "a#0 (copy)"
       ]
     },
-    "495": {
+    "510": {
       "op": "len",
       "defined_out": [
         "aggregate%length%0#0"
@@ -2131,7 +2337,7 @@
         "aggregate%length%0#0"
       ]
     },
-    "496": {
+    "511": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0"
@@ -2140,7 +2346,7 @@
         "aggregate%as_bytes%0#0"
       ]
     },
-    "497": {
+    "512": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%0#0"
@@ -2149,14 +2355,14 @@
         "aggregate%length_uint16%0#0"
       ]
     },
-    "500": {
+    "515": {
       "op": "frame_dig -3",
       "stack_out": [
         "aggregate%length_uint16%0#0",
         "a#0 (copy)"
       ]
     },
-    "502": {
+    "517": {
       "op": "concat",
       "defined_out": [
         "tmp%0#0"
@@ -2165,7 +2371,7 @@
         "tmp%0#0"
       ]
     },
-    "503": {
+    "518": {
       "op": "frame_dig -2",
       "defined_out": [
         "b#0 (copy)",
@@ -2176,7 +2382,7 @@
         "b#0 (copy)"
       ]
     },
-    "505": {
+    "520": {
       "op": "len",
       "defined_out": [
         "aggregate%length%1#0",
@@ -2187,7 +2393,7 @@
         "aggregate%length%1#0"
       ]
     },
-    "506": {
+    "521": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%1#0",
@@ -2198,7 +2404,7 @@
         "aggregate%as_bytes%1#0"
       ]
     },
-    "507": {
+    "522": {
       "op": "extract 6 2",
       "defined_out": [
         "aggregate%length_uint16%1#0",
@@ -2209,7 +2415,7 @@
         "aggregate%length_uint16%1#0"
       ]
     },
-    "510": {
+    "525": {
       "op": "frame_dig -2",
       "stack_out": [
         "tmp%0#0",
@@ -2217,25 +2423,29 @@
         "b#0 (copy)"
       ]
     },
-    "512": {
+    "527": {
       "op": "concat",
+      "defined_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
+        "tmp%1#0"
+      ]
+    },
+    "528": {
+      "op": "swap",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ],
       "stack_out": [
-        "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
-        "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
-      ]
-    },
-    "513": {
-      "op": "swap",
-      "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "514": {
+    "529": {
       "op": "frame_dig -1",
       "defined_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0",
@@ -2248,7 +2458,7 @@
         "inner_txn_params%0%%param_ApplicationID_idx_0#0"
       ]
     },
-    "516": {
+    "531": {
       "op": "pushbytes 0x31",
       "defined_out": [
         "0x31",
@@ -2263,7 +2473,7 @@
         "0x31"
       ]
     },
-    "519": {
+    "534": {
       "op": "itxn_field Note",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
@@ -2271,14 +2481,14 @@
         "inner_txn_params%0%%param_ApplicationID_idx_0#0"
       ]
     },
-    "521": {
+    "536": {
       "op": "itxn_field ApplicationID",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "523": {
+    "538": {
       "op": "pushbytes 0xc840077d // method \"call_with_acfg_no_return(byte[],acfg,byte[])void\"",
       "defined_out": [
         "Method(call_with_acfg_no_return(byte[],acfg,byte[])void)",
@@ -2291,24 +2501,24 @@
         "Method(call_with_acfg_no_return(byte[],acfg,byte[])void)"
       ]
     },
-    "529": {
+    "544": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0",
         "inner_txn_params%0%%param_ApplicationArgs_idx_1#0"
       ]
     },
-    "531": {
+    "546": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": [
         "inner_txn_params%0%%param_ApplicationArgs_idx_2#0"
       ]
     },
-    "533": {
+    "548": {
       "op": "itxn_field ApplicationArgs",
       "stack_out": []
     },
-    "535": {
+    "550": {
       "op": "intc_3 // appl",
       "defined_out": [
         "appl"
@@ -2317,11 +2527,11 @@
         "appl"
       ]
     },
-    "536": {
+    "551": {
       "op": "itxn_field TypeEnum",
       "stack_out": []
     },
-    "538": {
+    "553": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -2330,16 +2540,16 @@
         "0"
       ]
     },
-    "539": {
+    "554": {
       "op": "itxn_field Fee",
       "stack_out": []
     },
-    "541": {
+    "556": {
       "block": "test_call_with_acfg_no_return_next_txn@2",
       "stack_in": [],
       "op": "itxn_submit"
     },
-    "542": {
+    "557": {
       "op": "itxn Note",
       "defined_out": [
         "txn1.Note#0"
@@ -2348,7 +2558,7 @@
         "txn1.Note#0"
       ]
     },
-    "544": {
+    "559": {
       "op": "dup",
       "defined_out": [
         "txn1.Note#0",
@@ -2359,7 +2569,7 @@
         "txn1.Note#0 (copy)"
       ]
     },
-    "545": {
+    "560": {
       "op": "pushbytes 0x31",
       "defined_out": [
         "0x31",
@@ -2372,7 +2582,7 @@
         "0x31"
       ]
     },
-    "548": {
+    "563": {
       "op": "==",
       "defined_out": [
         "tmp%2#0",
@@ -2383,24 +2593,24 @@
         "tmp%2#0"
       ]
     },
-    "549": {
+    "564": {
       "op": "assert",
       "stack_out": [
         "txn1.Note#0"
       ]
     },
-    "550": {
+    "565": {
       "op": "dup",
       "defined_out": [
         "txn1.Note#0",
         "txn1_copy1.Note#0"
       ],
       "stack_out": [
-        "txn1_copy1.Note#0",
-        "txn1.Note#0"
+        "txn1.Note#0",
+        "txn1_copy1.Note#0"
       ]
     },
-    "551": {
+    "566": {
       "op": "==",
       "defined_out": [
         "tmp%3#0"
@@ -2409,11 +2619,11 @@
         "tmp%3#0"
       ]
     },
-    "552": {
+    "567": {
       "op": "assert",
       "stack_out": []
     },
-    "553": {
+    "568": {
       "op": "gitxn 0 CreatedAssetID",
       "defined_out": [
         "asset_id#0"
@@ -2422,7 +2632,7 @@
         "asset_id#0"
       ]
     },
-    "556": {
+    "571": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -2433,7 +2643,7 @@
         "0"
       ]
     },
-    "557": {
+    "572": {
       "op": "!=",
       "defined_out": [
         "tmp%5#0"
@@ -2442,12 +2652,12 @@
         "tmp%5#0"
       ]
     },
-    "558": {
+    "573": {
       "error": "expected asset to be created",
       "op": "assert // expected asset to be created",
       "stack_out": []
     },
-    "559": {
+    "574": {
       "retsub": true,
       "op": "retsub"
     }

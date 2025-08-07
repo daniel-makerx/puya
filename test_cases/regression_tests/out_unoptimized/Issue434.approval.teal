@@ -4,6 +4,7 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 2 1
+    pushbytes ""
 
 main_block@0:
 
@@ -31,8 +32,10 @@ main_after_if_else@10:
     // regression_tests/issue_434.py:4
     // class Issue434(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.regression_tests.issue_434.Issue434.__puya_arc4_router__@11:
+    dup
     return
 
 main_method_route@3:
@@ -56,6 +59,7 @@ main_method_route@3:
     // @arc4.abimethod
     callsub method
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.issue_434.Issue434.__puya_arc4_router__@11
 
 main_bare_routing@6:
@@ -81,6 +85,7 @@ main_block@12:
 
 main_after_inlined_test_cases.regression_tests.issue_434.Issue434.__algopy_default_create@13:
     intc_2 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.issue_434.Issue434.__puya_arc4_router__@11
 
 
@@ -91,6 +96,7 @@ method:
     // @arc4.abimethod
     // def method(self, c: UInt64) -> None:
     proto 1 0
+    pushbytes ""
 
 method_block@0:
 
@@ -126,10 +132,12 @@ method_if_body@4:
     frame_dig -1
     intc_1 // 2
     +
+    frame_bury 0
 
 method_after_if_else@6:
     // regression_tests/issue_434.py:16
     // assert x - 2 == c
+    frame_dig 0
     intc_1 // 2
     -
     frame_dig -1
@@ -143,4 +151,5 @@ method_else_body@5:
     frame_dig -1
     intc_1 // 2
     +
+    frame_bury 0
     b method_after_if_else@6

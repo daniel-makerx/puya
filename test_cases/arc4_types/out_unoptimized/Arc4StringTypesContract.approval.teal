@@ -3,8 +3,9 @@
 
 // test_cases.arc4_types.string.Arc4StringTypesContract.approval_program() -> uint64:
 main:
-    intcblock 2 1 0
+    intcblock 2 0 1
     bytecblock 0x48656c6c6f20576f726c6421 "bee" "" "hello" "Hello" "World!" "hi" "hihi" "cd" "abcdefg" "aye"
+    intc_1 // 0
 
 main_block@0:
     // arc4_types/string.py:8
@@ -108,12 +109,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     dig 1
@@ -132,12 +133,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     ==
@@ -168,12 +169,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     // arc4_types/string.py:30
@@ -215,12 +216,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     bytec 8 // "cd"
@@ -244,12 +245,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     // arc4_types/string.py:33
@@ -275,12 +276,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     // arc4_types/string.py:34
@@ -306,12 +307,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     // arc4_types/string.py:35
@@ -337,12 +338,12 @@ main_block@0:
     uncover 3
     substring3
     len
-    intc_1 // 1
+    intc_2 // 1
     /
     itob
     extract 6 2
     swap
-    intc_2 // 0
+    intc_1 // 0
     uncover 2
     replace3
     // arc4_types/string.py:36
@@ -382,7 +383,7 @@ main_block@0:
     // arc4_types/string.py:41
     // assert arc4.String("aye" if Txn.num_app_args else "bee") == "bee"
     txn NumAppArgs
-    intc_2 // 0
+    intc_1 // 0
     !=
     bz main_ternary_false@2
 
@@ -395,6 +396,7 @@ main_ternary_true@1:
     extract 6 2
     bytec 10 // "aye"
     concat
+    bury 1
 
 main_ternary_merge@3:
     // arc4_types/string.py:41
@@ -405,11 +407,12 @@ main_ternary_merge@3:
     extract 6 2
     bytec_1 // "bee"
     concat
+    dig 1
     ==
     assert
     // arc4_types/string.py:42
     // return True
-    intc_1 // 1
+    intc_2 // 1
     return
 
 main_ternary_false@2:
@@ -421,4 +424,5 @@ main_ternary_false@2:
     extract 6 2
     bytec_1 // "bee"
     concat
+    bury 1
     b main_ternary_merge@3

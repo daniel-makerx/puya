@@ -1368,6 +1368,9 @@
     },
     "743": {
       "op": "replace3",
+      "defined_out": [
+        "dynamic_arr#0"
+      ],
       "stack_out": [
         "dynamic_arr#0"
       ]

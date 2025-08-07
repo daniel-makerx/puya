@@ -18,6 +18,10 @@ main_block@0:
 
 // test_cases.arc4_types.mutable_params.Arc4MutableParamsContract.mutating_copies() -> void:
 mutating_copies:
+    // arc4_types/mutable_params.py:33-34
+    // @subroutine
+    // def mutating_copies(self) -> None:
+    proto 0 0
 
 mutating_copies_block@0:
     // arc4_types/mutable_params.py:35
@@ -194,7 +198,10 @@ mutating_copies_block@0:
     dig 1
     dig 3
     callsub other_routine
-    popn 4
+    cover 6
+    cover 5
+    cover 4
+    cover 3
     // arc4_types/mutable_params.py:65
     // assert my_array_copy[1] == UInt8(
     intc_0 // 1
@@ -242,7 +249,7 @@ mutating_copies_block@0:
     // arc4_types/mutable_params.py:75
     // my_array_copy_2 = self.other_routine_2(my_array_copy_2)
     callsub other_routine_2
-    pop
+    cover 3
     // arc4_types/mutable_params.py:77
     // assert my_array_copy_2[0] == UInt8(1), "my_array_copy_2 should have original value"
     intc_1 // 0
@@ -258,7 +265,8 @@ mutating_copies_block@0:
     // arc4_types/mutable_params.py:79
     // self.other_routine_2(my_array_copy_2)
     callsub other_routine_2
-    bury 1
+    swap
+    cover 3
     // arc4_types/mutable_params.py:80
     // assert my_array_copy_2[0] == UInt8(10), "my_array_copy_2 should have mutated value"
     intc_1 // 0
@@ -304,7 +312,9 @@ mutating_copies_block@0:
     //     reassign=True,
     // )
     callsub mutate_tuple_items_and_reassign
-    popn 3
+    cover 8
+    cover 7
+    cover 6
     // arc4_types/mutable_params.py:90
     // assert originals == (my_array, my_array_copy_2, my_array_copy_3)
     uncover 2
@@ -562,7 +572,7 @@ mutating_copies_block@0:
     pushint 4 // 4
     extract3
     callsub other_routine_2
-    popn 2
+    swap
     retsub
 
 

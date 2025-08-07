@@ -3,7 +3,7 @@
   "sources": [
     "../leftover_branch.py"
   ],
-  "mappings": ";;;;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;AAAA;;AAyBK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAzBL;;;AAAA;;;AAyBK;;;AAAA;;;;AAXA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAbA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;;;;;;AAAA;AAAA;AAAA;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AAmDW;AAAP;AAKO;AAAP;AAvDJ;;;;;;;AAEe;;;;;AACD;AAAd;;;AAC6B;;;AAAA;;AAAP;AAAtB;AAAsB;AAAN;;AAAM;;AAAA;;AAAA;AAAtB;;;AACmB;;;;;;;AAAnB;;;AACuB;;;;;;;AAAvB;;;AAC2B;;;;;;;AAA3B;;;AACoC;;;AAAR;;AAAA;;;;;;;AAJN;;AAAA;AAAA;AAAA;;;;;AAKP;;;AAAf;;;;;;;;;AAEQ;;AAAA;;;;AAER;;;;;AAEe;AACD;AAAd;;;AACe;;;;;;;AAAf;;;AACmB;;;;;;;AAAnB;;;AACuB;;;;;;;AAAvB;;;AACgC;;;AAAR;;AAAA;;;;;;;AACT;;;AAAf;;;;;;;AAGA;;;;;;;;;AAMgB;AACK;AAEG;;AAAA;AAAA;AAAP;AAAjB;AAAiB;AAAA;;AAAA;;AAAA;AAAjB;;;AACyB;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;;AAAA;;AAAA;AAAb;AAAA;;AACwB;AAAA;AAAA;AAAoB;AAApB;AAAxB;;AACgB;AAAA;AAAA;;AAAP;AAArB;AAAqB;AAAL;;AAAK;;AAAA;;AAAA;AAArB;;;AACwB;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAR;AAAA;;AACY;;AAAT;;;;;;;;;AAAnB;;;AAC+B;;AAAA;;AAAA;;;;;;;;;AAC/B;;;AACwB;;AAAS;AAAT;AAAA;AAAA;;AACwB;;AAAI;AAAJ;AAAX;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AACV;;AAAA;;;;;;;;AAA3B;;;AAC4B;;AAAS;AAAT;AACA;;AAAc;AAAd;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AATP;;AAAA;AAAA;AAAA;;;;;AAHJ;;AAAA;AAAA;AAAA;;;;;",
+  "mappings": ";;;;;;;;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;AAAA;;;;;AAyBK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAzBL;;;AAAA;;;AAyBK;;;AAAA;;;;;;AAXA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAbA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;;;;;;AAAA;AAAA;AAAA;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AAmDW;AAAP;AAKO;AAAP;AAvDJ;;;;;;AAEe;;;;;AACD;AAAd;;;AAC6B;;;AAAA;;AAAP;AAAtB;AAAsB;AAAN;;AAAM;;AAAA;;AAAA;AAAtB;;;AACmB;;;;;;;AAAnB;;;AACuB;;;;;;;AAAvB;;;AAC2B;;;;;;;AAA3B;;;AACoC;;;AAAR;;AAAA;;;;;;;;;;;;;AAJN;;AAAA;AAAA;AAAA;;;;;AAKP;;;AAAf;;;;;;;;;AAEQ;;AAAA;;;;AAER;;;;AAEe;AACD;AAAd;;;AACe;;;;;;;AAAf;;;AACmB;;;;;;;AAAnB;;;AACuB;;;;;;;AAAvB;;;AACgC;;;AAAR;;AAAA;;;;;;;;;;;;;AACT;;;AAAf;;;;;;;AAGA;;;;;;;;AAMgB;AACK;AAEG;;AAAA;AAAA;AAAP;AAAjB;AAAiB;AAAA;;AAAA;;AAAA;AAAjB;;;AACyB;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;;AAAA;;AAAA;AAAb;AAAA;;AACwB;AAAA;AAAA;AAAoB;AAApB;AAAxB;;AACgB;AAAA;AAAA;;AAAP;AAArB;AAAqB;AAAL;;AAAK;;AAAA;;AAAA;AAArB;;;AACwB;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAR;AAAA;;AACY;;AAAT;;;;;;;;;AAAnB;;;AAC+B;;AAAA;;AAAA;;;;;;;;;AAC/B;;;AACwB;;AAAS;AAAT;AAAA;AAAA;;AACwB;;AAAI;AAAJ;AAAX;;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AACV;;AAAA;;;;;;;;AAA3B;;;AAC4B;;AAAS;AAAT;AACA;;AAAc;AAAd;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AATP;;AAAA;AAAA;AAAA;;;;;AAHJ;;AAAA;AAAA;AAAA;;;;;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -14,63 +14,83 @@
       "op": "intcblock 0 1 2 8"
     },
     "7": {
+      "op": "bytecblock \"\""
+    },
+    "10": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "11": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "9": {
+    "13": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "10": {
+    "14": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "11": {
+    "15": {
       "op": "bz main_bare_routing@8",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "14": {
+    "18": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "17": {
+    "21": {
       "op": "pushbytes 0xaec250ef // method \"umm()uint64\"",
       "defined_out": [
         "Method(umm()uint64)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(umm()uint64)"
       ]
     },
-    "23": {
+    "27": {
       "op": "pushbytes 0xbd4b223f // method \"umm2()void\"",
       "defined_out": [
         "Method(umm()uint64)",
@@ -78,12 +98,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(umm()uint64)",
         "Method(umm2()void)"
       ]
     },
-    "29": {
+    "33": {
       "op": "pushbytes 0x847f775f // method \"calculate(uint64[][],uint64)void\"",
       "defined_out": [
         "Method(calculate(uint64[][],uint64)void)",
@@ -92,459 +113,581 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(umm()uint64)",
         "Method(umm2()void)",
         "Method(calculate(uint64[][],uint64)void)"
       ]
     },
-    "35": {
+    "39": {
       "op": "uncover 3",
       "stack_out": [
+        "tmp%0#0",
         "Method(umm()uint64)",
         "Method(umm2()void)",
         "Method(calculate(uint64[][],uint64)void)",
         "tmp%2#0"
       ]
     },
-    "37": {
+    "41": {
       "op": "match main_umm_route@3 main_umm2_route@4 main_calculate_route@5",
-      "stack_out": []
-    },
-    "45": {
-      "block": "main_after_if_else@12",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "46": {
+    "49": {
+      "block": "main_after_if_else@12",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ]
+    },
+    "50": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "52": {
       "block": "main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "47": {
+    "53": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "54": {
       "block": "main_calculate_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "49": {
+    "56": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0",
         "NoOp"
       ]
     },
-    "50": {
+    "57": {
       "op": "==",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "51": {
+    "58": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "52": {
+    "59": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "54": {
+    "61": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%16#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%16#0",
         "0"
       ]
     },
-    "55": {
+    "62": {
       "op": "!=",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "56": {
+    "63": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "57": {
+    "64": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+(len+uint64[])[])%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+(len+uint64[])[])%0#0"
       ]
     },
-    "60": {
+    "67": {
       "op": "txna ApplicationArgs 2",
       "defined_out": [
         "reinterpret_Encoded(len+(len+uint64[])[])%0#0",
         "reinterpret_Encoded(uint64)%0#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "reinterpret_Encoded(len+(len+uint64[])[])%0#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "63": {
+    "70": {
       "callsub": "test_cases.regression_tests.leftover_branch.BranchElimination.calculate",
       "op": "callsub calculate",
-      "stack_out": []
-    },
-    "66": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "67": {
+    "73": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ]
+    },
+    "74": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "76": {
       "op": "b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13"
     },
-    "70": {
+    "79": {
       "block": "main_umm2_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "72": {
+    "81": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0",
         "NoOp"
       ]
     },
-    "73": {
+    "82": {
       "op": "==",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "74": {
+    "83": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
-    },
-    "75": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "tmp%12#0"
-      ]
-    },
-    "77": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "tmp%12#0",
-        "0"
-      ]
-    },
-    "78": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%13#0"
-      ],
-      "stack_out": [
-        "tmp%13#0"
-      ]
-    },
-    "79": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "80": {
-      "callsub": "test_cases.regression_tests.leftover_branch.BranchElimination.umm2",
-      "op": "callsub umm2"
-    },
-    "83": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "84": {
-      "op": "b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13"
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%12#0"
+      ]
+    },
+    "86": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%12#0",
+        "0"
+      ]
     },
     "87": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%13#0"
+      ]
+    },
+    "88": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "89": {
+      "callsub": "test_cases.regression_tests.leftover_branch.BranchElimination.umm2",
+      "op": "callsub umm2"
+    },
+    "92": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ]
+    },
+    "93": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "95": {
+      "op": "b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13"
+    },
+    "98": {
       "block": "main_umm_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "89": {
+    "100": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "90": {
+    "101": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "91": {
+    "102": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "92": {
+    "103": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "94": {
+    "105": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "95": {
+    "106": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "96": {
+    "107": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "97": {
+    "108": {
       "callsub": "test_cases.regression_tests.leftover_branch.BranchElimination.umm",
       "op": "callsub umm",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "100": {
+    "111": {
       "op": "itob",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "101": {
+    "112": {
       "op": "pushbytes 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0",
         "0x151f7c75"
       ]
     },
-    "107": {
+    "118": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%8#0"
       ]
     },
-    "108": {
+    "119": {
       "op": "concat",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "109": {
+    "120": {
       "op": "log",
-      "stack_out": []
-    },
-    "110": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "111": {
+    "121": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ]
+    },
+    "122": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "124": {
       "op": "b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13"
     },
-    "114": {
+    "127": {
       "block": "main_bare_routing@8",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "116": {
+    "129": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%18#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%18#0",
         "0"
       ]
     },
-    "117": {
+    "130": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%18#0"
       ]
     },
-    "118": {
+    "131": {
       "op": "match main___algopy_default_create@9",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "122": {
+    "135": {
       "block": "main_switch_case_next@11",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "b main_after_if_else@12"
     },
-    "125": {
+    "138": {
       "block": "main___algopy_default_create@9",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "127": {
+    "140": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%19#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%19#0",
         "0"
       ]
     },
-    "128": {
+    "141": {
       "op": "==",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "129": {
+    "142": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "130": {
-      "block": "main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__algopy_default_create@15",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "131": {
+    "143": {
+      "block": "main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__algopy_default_create@15",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__%0#0"
+      ]
+    },
+    "144": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "146": {
       "op": "b main_after_inlined_test_cases.regression_tests.leftover_branch.BranchElimination.__puya_arc4_router__@13"
     },
-    "134": {
+    "149": {
       "subroutine": "test_cases.regression_tests.leftover_branch.hmm",
       "params": {},
       "block": "hmm_block@0",
@@ -557,11 +700,11 @@
         "0"
       ]
     },
-    "135": {
+    "150": {
       "retsub": true,
       "op": "retsub"
     },
-    "136": {
+    "151": {
       "subroutine": "test_cases.regression_tests.leftover_branch.hmm_uint64",
       "params": {},
       "block": "hmm_uint64_block@0",
@@ -574,24 +717,24 @@
         "0"
       ]
     },
-    "137": {
+    "152": {
       "retsub": true,
       "op": "retsub"
     },
-    "138": {
+    "153": {
       "subroutine": "test_cases.regression_tests.leftover_branch.BranchElimination.umm",
       "params": {},
       "block": "umm",
       "stack_in": [],
       "op": "proto 0 1"
     },
-    "141": {
-      "op": "pushbytes \"\"",
+    "156": {
+      "op": "bytec_0 // \"\"",
       "stack_out": [
         "_i#0"
       ]
     },
-    "143": {
+    "157": {
       "op": "dupn 2",
       "stack_out": [
         "_i#0",
@@ -599,7 +742,7 @@
         "tmp%0#0"
       ]
     },
-    "145": {
+    "159": {
       "block": "umm_block@0",
       "stack_in": [
         "_i#0",
@@ -607,9 +750,7 @@
         "tmp%0#0"
       ],
       "op": "intc_0 // 0",
-      "defined_out": [
-        "ahuh#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "_i#0",
         "ahuh#16",
@@ -617,7 +758,7 @@
         "ahuh#0"
       ]
     },
-    "146": {
+    "160": {
       "block": "umm_while_top@1",
       "stack_in": [
         "_i#0",
@@ -627,20 +768,20 @@
       ],
       "op": "frame_dig 3",
       "defined_out": [
-        "ahuh#16"
+        "ahuh#0"
       ],
       "stack_out": [
         "_i#0",
         "ahuh#16",
         "tmp%0#0",
         "ahuh#0",
-        "ahuh#16"
+        "ahuh#0"
       ]
     },
-    "148": {
+    "162": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#16"
+        "ahuh#0"
       ],
       "stack_out": [
         "_i#0",
@@ -649,7 +790,7 @@
         "ahuh#0"
       ]
     },
-    "150": {
+    "164": {
       "op": "intc_1 // 1",
       "stack_out": [
         "_i#0",
@@ -659,7 +800,7 @@
         "1"
       ]
     },
-    "151": {
+    "165": {
       "op": "bz umm_after_while@15",
       "stack_out": [
         "_i#0",
@@ -668,7 +809,7 @@
         "ahuh#0"
       ]
     },
-    "154": {
+    "168": {
       "block": "umm_while_body@2",
       "stack_in": [
         "_i#0",
@@ -689,7 +830,7 @@
         "tmp%0#0"
       ]
     },
-    "157": {
+    "171": {
       "op": "frame_bury 2",
       "defined_out": [
         "tmp%0#0"
@@ -701,7 +842,7 @@
         "ahuh#0"
       ]
     },
-    "159": {
+    "173": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -715,7 +856,7 @@
         "1"
       ]
     },
-    "160": {
+    "174": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
@@ -725,24 +866,19 @@
         "ahuh#0"
       ]
     },
-    "161": {
+    "175": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "_i#0",
-        "tmp%0#0"
-      ],
       "stack_out": [
         "_i#0",
         "ahuh#16",
         "tmp%0#0",
         "ahuh#0",
-        "_i#0"
+        "0"
       ]
     },
-    "162": {
+    "176": {
       "op": "frame_bury 0",
       "defined_out": [
-        "_i#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -752,7 +888,7 @@
         "ahuh#0"
       ]
     },
-    "164": {
+    "178": {
       "block": "umm_for_header@3",
       "stack_in": [
         "_i#0",
@@ -772,7 +908,7 @@
         "_i#0"
       ]
     },
-    "166": {
+    "180": {
       "op": "frame_dig 2",
       "defined_out": [
         "_i#0",
@@ -787,7 +923,7 @@
         "tmp%0#0"
       ]
     },
-    "168": {
+    "182": {
       "op": "<",
       "defined_out": [
         "_i#0",
@@ -802,7 +938,7 @@
         "continue_looping%0#0"
       ]
     },
-    "169": {
+    "183": {
       "op": "bz umm_after_for@12",
       "stack_out": [
         "_i#0",
@@ -811,7 +947,7 @@
         "ahuh#0"
       ]
     },
-    "172": {
+    "186": {
       "block": "umm_for_body@4",
       "stack_in": [
         "_i#0",
@@ -832,10 +968,10 @@
         "tmp%1#0"
       ]
     },
-    "175": {
+    "189": {
       "op": "frame_dig 3",
       "defined_out": [
-        "ahuh#16",
+        "ahuh#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -844,13 +980,13 @@
         "tmp%0#0",
         "ahuh#0",
         "tmp%1#0",
-        "ahuh#16"
+        "ahuh#0"
       ]
     },
-    "177": {
+    "191": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#16",
+        "ahuh#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -861,7 +997,7 @@
         "tmp%1#0"
       ]
     },
-    "179": {
+    "193": {
       "op": "bz umm_after_if_else@10",
       "stack_out": [
         "_i#0",
@@ -870,7 +1006,7 @@
         "ahuh#0"
       ]
     },
-    "182": {
+    "196": {
       "block": "umm_if_body@5",
       "stack_in": [
         "_i#0",
@@ -891,10 +1027,10 @@
         "tmp%2#0"
       ]
     },
-    "185": {
+    "199": {
       "op": "frame_dig 3",
       "defined_out": [
-        "ahuh#16",
+        "ahuh#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -903,13 +1039,13 @@
         "tmp%0#0",
         "ahuh#0",
         "tmp%2#0",
-        "ahuh#16"
+        "ahuh#0"
       ]
     },
-    "187": {
+    "201": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#16",
+        "ahuh#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -920,7 +1056,7 @@
         "tmp%2#0"
       ]
     },
-    "189": {
+    "203": {
       "op": "bz umm_after_if_else@9",
       "stack_out": [
         "_i#0",
@@ -929,7 +1065,7 @@
         "ahuh#0"
       ]
     },
-    "192": {
+    "206": {
       "block": "umm_if_body@6",
       "stack_in": [
         "_i#0",
@@ -950,10 +1086,10 @@
         "tmp%3#0"
       ]
     },
-    "195": {
+    "209": {
       "op": "frame_dig 3",
       "defined_out": [
-        "ahuh#16",
+        "ahuh#0",
         "tmp%3#0"
       ],
       "stack_out": [
@@ -962,13 +1098,13 @@
         "tmp%0#0",
         "ahuh#0",
         "tmp%3#0",
-        "ahuh#16"
+        "ahuh#0"
       ]
     },
-    "197": {
+    "211": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#16",
+        "ahuh#0",
         "tmp%3#0"
       ],
       "stack_out": [
@@ -979,7 +1115,7 @@
         "tmp%3#0"
       ]
     },
-    "199": {
+    "213": {
       "op": "bz umm_after_if_else@8",
       "stack_out": [
         "_i#0",
@@ -988,7 +1124,7 @@
         "ahuh#0"
       ]
     },
-    "202": {
+    "216": {
       "block": "umm_if_body@7",
       "stack_in": [
         "_i#0",
@@ -1009,7 +1145,7 @@
         "tmp%4#0"
       ]
     },
-    "205": {
+    "219": {
       "op": "frame_dig 3",
       "defined_out": [
         "ahuh#0",
@@ -1024,25 +1160,23 @@
         "ahuh#0"
       ]
     },
-    "207": {
+    "221": {
       "op": "+",
       "defined_out": [
-        "ahuh#0",
-        "ahuh#16"
+        "ahuh#0"
       ],
       "stack_out": [
         "_i#0",
         "ahuh#16",
         "tmp%0#0",
         "ahuh#0",
-        "ahuh#16"
+        "ahuh#0"
       ]
     },
-    "208": {
+    "222": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#0",
-        "ahuh#16"
+        "ahuh#0"
       ],
       "stack_out": [
         "_i#0",
@@ -1051,7 +1185,35 @@
         "ahuh#0"
       ]
     },
-    "210": {
+    "224": {
+      "block": "umm_after_if_else@8",
+      "stack_in": [
+        "_i#0",
+        "ahuh#16",
+        "tmp%0#0",
+        "ahuh#0"
+      ],
+      "op": "b umm_after_if_else@9",
+      "defined_out": [
+        "ahuh#0",
+        "ahuh#16"
+      ]
+    },
+    "227": {
+      "block": "umm_after_if_else@9",
+      "stack_in": [
+        "_i#0",
+        "ahuh#16",
+        "tmp%0#0",
+        "ahuh#0"
+      ],
+      "op": "b umm_after_if_else@10",
+      "defined_out": [
+        "ahuh#0",
+        "ahuh#16"
+      ]
+    },
+    "230": {
       "block": "umm_after_if_else@10",
       "stack_in": [
         "_i#0",
@@ -1061,20 +1223,20 @@
       ],
       "op": "frame_dig 1",
       "defined_out": [
-        "ahuh#0"
+        "ahuh#16"
       ],
       "stack_out": [
         "_i#0",
         "ahuh#16",
         "tmp%0#0",
         "ahuh#0",
-        "ahuh#0"
+        "ahuh#16"
       ]
     },
-    "212": {
+    "232": {
       "op": "frame_bury 3",
       "defined_out": [
-        "ahuh#0"
+        "ahuh#16"
       ],
       "stack_out": [
         "_i#0",
@@ -1083,7 +1245,7 @@
         "ahuh#0"
       ]
     },
-    "214": {
+    "234": {
       "block": "umm_for_footer@11",
       "stack_in": [
         "_i#0",
@@ -1103,7 +1265,7 @@
         "_i#0"
       ]
     },
-    "216": {
+    "236": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -1118,7 +1280,7 @@
         "1"
       ]
     },
-    "217": {
+    "237": {
       "op": "+",
       "stack_out": [
         "_i#0",
@@ -1128,7 +1290,7 @@
         "_i#0"
       ]
     },
-    "218": {
+    "238": {
       "op": "frame_bury 0",
       "defined_out": [
         "_i#0"
@@ -1140,10 +1302,10 @@
         "ahuh#0"
       ]
     },
-    "220": {
+    "240": {
       "op": "b umm_for_header@3"
     },
-    "223": {
+    "243": {
       "block": "umm_after_for@12",
       "stack_in": [
         "_i#0",
@@ -1164,7 +1326,7 @@
         "tmp%6#0"
       ]
     },
-    "226": {
+    "246": {
       "op": "bz umm_after_if_else@14",
       "stack_out": [
         "_i#0",
@@ -1173,7 +1335,7 @@
         "ahuh#0"
       ]
     },
-    "229": {
+    "249": {
       "block": "umm_if_body@13",
       "stack_in": [
         "_i#0",
@@ -1183,20 +1345,20 @@
       ],
       "op": "frame_dig 3",
       "defined_out": [
-        "ahuh#16"
+        "ahuh#0"
       ],
       "stack_out": [
         "_i#0",
         "ahuh#16",
         "tmp%0#0",
         "ahuh#0",
-        "ahuh#16"
+        "ahuh#0"
       ]
     },
-    "231": {
+    "251": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#16"
+        "ahuh#0"
       ],
       "stack_out": [
         "_i#0",
@@ -1205,7 +1367,7 @@
         "ahuh#0"
       ]
     },
-    "233": {
+    "253": {
       "block": "umm_after_while@15",
       "stack_in": [
         "_i#0",
@@ -1215,7 +1377,8 @@
       ],
       "op": "frame_dig 1",
       "defined_out": [
-        "ahuh#0"
+        "ahuh#0",
+        "ahuh#16"
       ],
       "stack_out": [
         "_i#0",
@@ -1225,14 +1388,14 @@
         "ahuh#0"
       ]
     },
-    "235": {
+    "255": {
       "op": "frame_bury 0"
     },
-    "237": {
+    "257": {
       "retsub": true,
       "op": "retsub"
     },
-    "238": {
+    "258": {
       "block": "umm_after_if_else@14",
       "stack_in": [
         "_i#0",
@@ -1242,34 +1405,32 @@
       ],
       "op": "b umm_while_top@1"
     },
-    "241": {
+    "261": {
       "subroutine": "test_cases.regression_tests.leftover_branch.BranchElimination.umm2",
       "params": {},
       "block": "umm2",
       "stack_in": [],
       "op": "proto 0 0"
     },
-    "244": {
-      "op": "pushbytes \"\"",
+    "264": {
+      "op": "bytec_0 // \"\"",
       "stack_out": [
         "ahuh#11"
       ]
     },
-    "246": {
+    "265": {
       "block": "umm2_block@0",
       "stack_in": [
         "ahuh#11"
       ],
       "op": "intc_0 // 0",
-      "defined_out": [
-        "ahuh#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "247": {
+    "266": {
       "block": "umm2_while_top@1",
       "stack_in": [
         "ahuh#11",
@@ -1285,14 +1446,14 @@
         "1"
       ]
     },
-    "248": {
+    "267": {
       "op": "bz umm2_after_while@11",
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "251": {
+    "270": {
       "block": "umm2_while_body@2",
       "stack_in": [
         "ahuh#11",
@@ -1309,23 +1470,23 @@
         "tmp%0#0"
       ]
     },
-    "254": {
+    "273": {
       "op": "frame_dig 1",
       "defined_out": [
-        "ahuh#11",
+        "ahuh#0",
         "tmp%0#0"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0",
         "tmp%0#0",
-        "ahuh#11"
+        "ahuh#0"
       ]
     },
-    "256": {
+    "275": {
       "op": "frame_bury 0",
       "defined_out": [
-        "ahuh#11",
+        "ahuh#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -1334,14 +1495,14 @@
         "tmp%0#0"
       ]
     },
-    "258": {
+    "277": {
       "op": "bz umm2_after_if_else@8",
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "261": {
+    "280": {
       "block": "umm2_if_body@3",
       "stack_in": [
         "ahuh#11",
@@ -1358,23 +1519,23 @@
         "tmp%1#0"
       ]
     },
-    "264": {
+    "283": {
       "op": "frame_dig 1",
       "defined_out": [
-        "ahuh#11",
+        "ahuh#0",
         "tmp%1#0"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0",
         "tmp%1#0",
-        "ahuh#11"
+        "ahuh#0"
       ]
     },
-    "266": {
+    "285": {
       "op": "frame_bury 0",
       "defined_out": [
-        "ahuh#11",
+        "ahuh#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -1383,14 +1544,14 @@
         "tmp%1#0"
       ]
     },
-    "268": {
+    "287": {
       "op": "bz umm2_after_if_else@7",
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "271": {
+    "290": {
       "block": "umm2_if_body@4",
       "stack_in": [
         "ahuh#11",
@@ -1407,23 +1568,23 @@
         "tmp%2#0"
       ]
     },
-    "274": {
+    "293": {
       "op": "frame_dig 1",
       "defined_out": [
-        "ahuh#11",
+        "ahuh#0",
         "tmp%2#0"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0",
         "tmp%2#0",
-        "ahuh#11"
+        "ahuh#0"
       ]
     },
-    "276": {
+    "295": {
       "op": "frame_bury 0",
       "defined_out": [
-        "ahuh#11",
+        "ahuh#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -1432,14 +1593,14 @@
         "tmp%2#0"
       ]
     },
-    "278": {
+    "297": {
       "op": "bz umm2_after_if_else@6",
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "281": {
+    "300": {
       "block": "umm2_if_body@5",
       "stack_in": [
         "ahuh#11",
@@ -1456,7 +1617,7 @@
         "tmp%3#0"
       ]
     },
-    "284": {
+    "303": {
       "op": "frame_dig 1",
       "defined_out": [
         "ahuh#0",
@@ -1469,30 +1630,52 @@
         "ahuh#0"
       ]
     },
-    "286": {
+    "305": {
       "op": "+",
       "defined_out": [
-        "ahuh#0",
-        "ahuh#11"
+        "ahuh#0"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0",
-        "ahuh#11"
+        "ahuh#0"
       ]
     },
-    "287": {
+    "306": {
       "op": "frame_bury 0",
       "defined_out": [
-        "ahuh#0",
-        "ahuh#11"
+        "ahuh#0"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "289": {
+    "308": {
+      "block": "umm2_after_if_else@6",
+      "stack_in": [
+        "ahuh#11",
+        "ahuh#0"
+      ],
+      "op": "b umm2_after_if_else@7",
+      "defined_out": [
+        "ahuh#0",
+        "ahuh#11"
+      ]
+    },
+    "311": {
+      "block": "umm2_after_if_else@7",
+      "stack_in": [
+        "ahuh#11",
+        "ahuh#0"
+      ],
+      "op": "b umm2_after_if_else@8",
+      "defined_out": [
+        "ahuh#0",
+        "ahuh#11"
+      ]
+    },
+    "314": {
       "block": "umm2_after_if_else@8",
       "stack_in": [
         "ahuh#11",
@@ -1500,29 +1683,29 @@
       ],
       "op": "frame_dig 0",
       "defined_out": [
-        "ahuh#0"
+        "ahuh#11"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0",
-        "ahuh#0"
+        "ahuh#11"
       ]
     },
-    "291": {
+    "316": {
       "op": "frame_bury 1",
       "defined_out": [
-        "ahuh#0"
+        "ahuh#11"
       ],
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "293": {
+    "318": {
       "callsub": "test_cases.regression_tests.leftover_branch.hmm",
       "op": "callsub hmm",
       "defined_out": [
-        "ahuh#0",
+        "ahuh#11",
         "tmp%5#0"
       ],
       "stack_out": [
@@ -1531,14 +1714,14 @@
         "tmp%5#0"
       ]
     },
-    "296": {
+    "321": {
       "op": "bz umm2_after_if_else@10",
       "stack_out": [
         "ahuh#11",
         "ahuh#0"
       ]
     },
-    "299": {
+    "324": {
       "block": "umm2_after_while@11",
       "stack_in": [
         "ahuh#11",
@@ -1547,7 +1730,7 @@
       "retsub": true,
       "op": "retsub"
     },
-    "300": {
+    "325": {
       "block": "umm2_after_if_else@10",
       "stack_in": [
         "ahuh#11",
@@ -1555,7 +1738,7 @@
       ],
       "op": "b umm2_while_top@1"
     },
-    "303": {
+    "328": {
       "subroutine": "test_cases.regression_tests.leftover_branch.BranchElimination.calculate",
       "params": {
         "nested_list#0": "bytes",
@@ -1565,28 +1748,28 @@
       "stack_in": [],
       "op": "proto 2 0"
     },
-    "306": {
+    "331": {
       "op": "intc_0 // 0",
       "stack_out": [
         "inner_list#0"
       ]
     },
-    "307": {
+    "332": {
       "op": "dup",
       "stack_out": [
         "inner_list#0",
         "value#0"
       ]
     },
-    "308": {
-      "op": "pushbytes \"\"",
+    "333": {
+      "op": "bytec_0 // \"\"",
       "stack_out": [
         "inner_list#0",
         "value#0",
         "j#0"
       ]
     },
-    "310": {
+    "334": {
       "op": "dupn 4",
       "stack_out": [
         "inner_list#0",
@@ -1598,7 +1781,7 @@
         "total#16"
       ]
     },
-    "312": {
+    "336": {
       "block": "calculate_block@0",
       "stack_in": [
         "inner_list#0",
@@ -1610,9 +1793,7 @@
         "total#16"
       ],
       "op": "intc_0 // 0",
-      "defined_out": [
-        "total#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -1624,12 +1805,9 @@
         "total#0"
       ]
     },
-    "313": {
+    "337": {
       "op": "dup",
-      "defined_out": [
-        "num_boosts#0",
-        "total#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -1642,12 +1820,10 @@
         "num_boosts#0"
       ]
     },
-    "314": {
+    "338": {
       "op": "frame_dig -2",
       "defined_out": [
-        "nested_list#0 (copy)",
-        "num_boosts#0",
-        "total#0"
+        "nested_list#0 (copy)"
       ],
       "stack_out": [
         "inner_list#0",
@@ -1662,7 +1838,7 @@
         "nested_list#0 (copy)"
       ]
     },
-    "316": {
+    "340": {
       "op": "intc_0 // 0",
       "stack_out": [
         "inner_list#0",
@@ -1678,13 +1854,9 @@
         "0"
       ]
     },
-    "317": {
+    "341": {
       "op": "extract_uint16",
-      "defined_out": [
-        "num_boosts#0",
-        "tmp%0#0",
-        "total#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -1698,13 +1870,10 @@
         "tmp%0#0"
       ]
     },
-    "318": {
+    "342": {
       "op": "intc_1 // 1",
       "defined_out": [
-        "1",
-        "num_boosts#0",
-        "tmp%0#0",
-        "total#0"
+        "1"
       ],
       "stack_out": [
         "inner_list#0",
@@ -1720,7 +1889,7 @@
         "1"
       ]
     },
-    "319": {
+    "343": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
@@ -1736,14 +1905,9 @@
         "tmp%0#0"
       ]
     },
-    "320": {
+    "344": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "i#0",
-        "num_boosts#0",
-        "tmp%0#0",
-        "total#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -1758,7 +1922,7 @@
         "i#0"
       ]
     },
-    "321": {
+    "345": {
       "block": "calculate_for_header@1",
       "stack_in": [
         "inner_list#0",
@@ -1792,7 +1956,7 @@
         "i#0"
       ]
     },
-    "323": {
+    "347": {
       "op": "frame_dig 9",
       "defined_out": [
         "i#0",
@@ -1814,7 +1978,7 @@
         "tmp%0#0"
       ]
     },
-    "325": {
+    "349": {
       "op": "<",
       "defined_out": [
         "continue_looping%0#0",
@@ -1836,7 +2000,7 @@
         "continue_looping%0#0"
       ]
     },
-    "326": {
+    "350": {
       "op": "bz calculate_after_for@14",
       "stack_out": [
         "inner_list#0",
@@ -1852,7 +2016,7 @@
         "i#0"
       ]
     },
-    "329": {
+    "353": {
       "block": "calculate_for_body@2",
       "stack_in": [
         "inner_list#0",
@@ -1886,7 +2050,7 @@
         "nested_list#0 (copy)"
       ]
     },
-    "331": {
+    "355": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%0#0"
@@ -1906,7 +2070,7 @@
         "aggregate%total_length%0#0"
       ]
     },
-    "332": {
+    "356": {
       "op": "frame_dig -2",
       "stack_out": [
         "inner_list#0",
@@ -1924,7 +2088,7 @@
         "nested_list#0 (copy)"
       ]
     },
-    "334": {
+    "358": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
@@ -1948,7 +2112,7 @@
         "2"
       ]
     },
-    "335": {
+    "359": {
       "op": "uncover 2",
       "stack_out": [
         "inner_list#0",
@@ -1967,7 +2131,7 @@
         "aggregate%total_length%0#0"
       ]
     },
-    "337": {
+    "361": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0"
@@ -1987,7 +2151,7 @@
         "aggregate%array_head_and_tail%0#0"
       ]
     },
-    "338": {
+    "362": {
       "op": "frame_dig -2",
       "stack_out": [
         "inner_list#0",
@@ -2005,7 +2169,7 @@
         "nested_list#0 (copy)"
       ]
     },
-    "340": {
+    "364": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -2029,7 +2193,7 @@
         "0"
       ]
     },
-    "341": {
+    "365": {
       "op": "extract_uint16",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2051,7 +2215,7 @@
         "aggregate%array_length%1#0"
       ]
     },
-    "342": {
+    "366": {
       "op": "frame_dig 10",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2075,7 +2239,7 @@
         "i#0"
       ]
     },
-    "344": {
+    "368": {
       "op": "dup",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2101,7 +2265,7 @@
         "i#0 (copy)"
       ]
     },
-    "345": {
+    "369": {
       "op": "cover 2",
       "stack_out": [
         "inner_list#0",
@@ -2121,7 +2285,7 @@
         "i#0 (copy)"
       ]
     },
-    "347": {
+    "371": {
       "op": ">",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2145,7 +2309,7 @@
         "aggregate%lt%0#0"
       ]
     },
-    "348": {
+    "372": {
       "error": "index access is out of bounds",
       "op": "assert // index access is out of bounds",
       "stack_out": [
@@ -2164,7 +2328,7 @@
         "i#0"
       ]
     },
-    "349": {
+    "373": {
       "op": "intc_2 // 2",
       "stack_out": [
         "inner_list#0",
@@ -2183,7 +2347,7 @@
         "2"
       ]
     },
-    "350": {
+    "374": {
       "op": "*",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2206,7 +2370,7 @@
         "aggregate%item_offset_offset%0#0"
       ]
     },
-    "351": {
+    "375": {
       "op": "dig 1",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2231,7 +2395,7 @@
         "aggregate%array_head_and_tail%0#0 (copy)"
       ]
     },
-    "353": {
+    "377": {
       "op": "swap",
       "stack_out": [
         "inner_list#0",
@@ -2250,7 +2414,7 @@
         "aggregate%item_offset_offset%0#0"
       ]
     },
-    "354": {
+    "378": {
       "op": "extract_uint16",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2273,7 +2437,7 @@
         "aggregate%item_offset%0#0"
       ]
     },
-    "355": {
+    "379": {
       "op": "dup2",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2300,7 +2464,7 @@
         "aggregate%item_offset%0#0 (copy)"
       ]
     },
-    "356": {
+    "380": {
       "op": "extract_uint16",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2325,7 +2489,7 @@
         "aggregate%item_length%0#0"
       ]
     },
-    "357": {
+    "381": {
       "op": "intc_3 // 8",
       "defined_out": [
         "8",
@@ -2352,7 +2516,7 @@
         "8"
       ]
     },
-    "358": {
+    "382": {
       "op": "*",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2377,7 +2541,7 @@
         "aggregate%item_length_in_bytes%0#0"
       ]
     },
-    "359": {
+    "383": {
       "op": "intc_2 // 2",
       "stack_out": [
         "inner_list#0",
@@ -2397,7 +2561,7 @@
         "2"
       ]
     },
-    "360": {
+    "384": {
       "op": "+",
       "defined_out": [
         "aggregate%array_head_and_tail%0#0",
@@ -2422,7 +2586,7 @@
         "aggregate%item_head_tail_length%0#0"
       ]
     },
-    "361": {
+    "385": {
       "op": "uncover 2",
       "stack_out": [
         "inner_list#0",
@@ -2441,7 +2605,7 @@
         "aggregate%array_head_and_tail%0#0"
       ]
     },
-    "363": {
+    "387": {
       "op": "uncover 2",
       "stack_out": [
         "inner_list#0",
@@ -2460,7 +2624,7 @@
         "aggregate%item_offset%0#0"
       ]
     },
-    "365": {
+    "389": {
       "op": "uncover 2",
       "stack_out": [
         "inner_list#0",
@@ -2479,11 +2643,11 @@
         "aggregate%item_head_tail_length%0#0"
       ]
     },
-    "367": {
+    "391": {
       "op": "extract3",
       "defined_out": [
-        "i#0",
-        "inner_list#0"
+        "array_item%0#0",
+        "i#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -2497,11 +2661,16 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "inner_list#0"
+        "array_item%0#0"
       ]
     },
-    "368": {
+    "392": {
       "op": "dup",
+      "defined_out": [
+        "i#0",
+        "inner_list#0",
+        "inner_list#0 (copy)"
+      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -2515,10 +2684,10 @@
         "tmp%0#0",
         "i#0",
         "inner_list#0",
-        "inner_list#0"
+        "inner_list#0 (copy)"
       ]
     },
-    "369": {
+    "393": {
       "op": "frame_bury 0",
       "defined_out": [
         "i#0",
@@ -2539,13 +2708,8 @@
         "inner_list#0"
       ]
     },
-    "371": {
+    "395": {
       "op": "dup",
-      "defined_out": [
-        "i#0",
-        "inner_list#0",
-        "inner_list#0 (copy)"
-      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -2562,7 +2726,7 @@
         "inner_list#0 (copy)"
       ]
     },
-    "372": {
+    "396": {
       "op": "intc_0 // 0",
       "stack_out": [
         "inner_list#0",
@@ -2581,7 +2745,7 @@
         "0"
       ]
     },
-    "373": {
+    "397": {
       "op": "extract_uint16",
       "defined_out": [
         "i#0",
@@ -2604,7 +2768,7 @@
         "tmp%1#0"
       ]
     },
-    "374": {
+    "398": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -2629,12 +2793,12 @@
         "1"
       ]
     },
-    "375": {
+    "399": {
       "op": "-",
       "defined_out": [
         "i#0",
         "inner_list#0",
-        "last_inner_list_index#0"
+        "tmp%2#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -2649,15 +2813,14 @@
         "tmp%0#0",
         "i#0",
         "inner_list#0",
-        "last_inner_list_index#0"
+        "tmp%2#0"
       ]
     },
-    "376": {
+    "400": {
       "op": "frame_bury 3",
       "defined_out": [
         "i#0",
-        "inner_list#0",
-        "last_inner_list_index#0"
+        "inner_list#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -2674,7 +2837,7 @@
         "inner_list#0"
       ]
     },
-    "378": {
+    "402": {
       "op": "intc_0 // 0",
       "stack_out": [
         "inner_list#0",
@@ -2692,13 +2855,12 @@
         "0"
       ]
     },
-    "379": {
+    "403": {
       "op": "extract_uint16",
       "defined_out": [
+        "aggregate%array_length%3#0",
         "i#0",
-        "inner_list#0",
-        "last_inner_list_index#0",
-        "tmp%3#0"
+        "inner_list#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -2712,16 +2874,14 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "tmp%3#0"
+        "aggregate%array_length%3#0"
       ]
     },
-    "380": {
+    "404": {
       "op": "frame_bury 5",
       "defined_out": [
         "i#0",
-        "inner_list#0",
-        "last_inner_list_index#0",
-        "tmp%3#0"
+        "inner_list#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -2737,7 +2897,7 @@
         "i#0"
       ]
     },
-    "382": {
+    "406": {
       "op": "intc_1 // 1",
       "stack_out": [
         "inner_list#0",
@@ -2754,7 +2914,7 @@
         "1"
       ]
     },
-    "383": {
+    "407": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
@@ -2771,15 +2931,8 @@
         "i#0"
       ]
     },
-    "384": {
+    "408": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "i#0",
-        "inner_list#0",
-        "j#0",
-        "last_inner_list_index#0",
-        "tmp%3#0"
-      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -2792,17 +2945,14 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "j#0"
+        "0"
       ]
     },
-    "385": {
+    "409": {
       "op": "frame_bury 2",
       "defined_out": [
         "i#0",
-        "inner_list#0",
-        "j#0",
-        "last_inner_list_index#0",
-        "tmp%3#0"
+        "inner_list#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -2818,7 +2968,7 @@
         "i#0"
       ]
     },
-    "387": {
+    "411": {
       "block": "calculate_for_header@3",
       "stack_in": [
         "inner_list#0",
@@ -2852,7 +3002,7 @@
         "j#0"
       ]
     },
-    "389": {
+    "413": {
       "op": "frame_dig 5",
       "defined_out": [
         "j#0",
@@ -2874,7 +3024,7 @@
         "tmp%3#0"
       ]
     },
-    "391": {
+    "415": {
       "op": "<",
       "defined_out": [
         "continue_looping%1#0",
@@ -2896,7 +3046,7 @@
         "continue_looping%1#0"
       ]
     },
-    "392": {
+    "416": {
       "op": "bz calculate_after_for@12",
       "stack_out": [
         "inner_list#0",
@@ -2912,7 +3062,7 @@
         "i#0"
       ]
     },
-    "395": {
+    "419": {
       "block": "calculate_for_body@4",
       "stack_in": [
         "inner_list#0",
@@ -2946,7 +3096,7 @@
         "inner_list#0"
       ]
     },
-    "397": {
+    "421": {
       "op": "dup",
       "defined_out": [
         "inner_list#0",
@@ -2968,7 +3118,7 @@
         "inner_list#0 (copy)"
       ]
     },
-    "398": {
+    "422": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%1#0",
@@ -2990,7 +3140,7 @@
         "aggregate%total_length%1#0"
       ]
     },
-    "399": {
+    "423": {
       "op": "swap",
       "stack_out": [
         "inner_list#0",
@@ -3008,7 +3158,7 @@
         "inner_list#0"
       ]
     },
-    "400": {
+    "424": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
@@ -3032,7 +3182,7 @@
         "2"
       ]
     },
-    "401": {
+    "425": {
       "op": "uncover 2",
       "stack_out": [
         "inner_list#0",
@@ -3051,7 +3201,7 @@
         "aggregate%total_length%1#0"
       ]
     },
-    "403": {
+    "427": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%0#0",
@@ -3072,7 +3222,7 @@
         "aggregate%array_trimmed%0#0"
       ]
     },
-    "404": {
+    "428": {
       "op": "frame_dig 2",
       "defined_out": [
         "aggregate%array_trimmed%0#0",
@@ -3095,7 +3245,7 @@
         "j#0"
       ]
     },
-    "406": {
+    "430": {
       "op": "intc_3 // 8",
       "defined_out": [
         "8",
@@ -3120,7 +3270,7 @@
         "8"
       ]
     },
-    "407": {
+    "431": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%0#0",
@@ -3144,7 +3294,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "408": {
+    "432": {
       "op": "intc_3 // 8",
       "stack_out": [
         "inner_list#0",
@@ -3163,13 +3313,13 @@
         "8"
       ]
     },
-    "409": {
+    "433": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
+        "array_item%1#0",
         "inner_list#0",
-        "j#0",
-        "value#0"
+        "j#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -3183,11 +3333,17 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "value#0"
+        "array_item%1#0"
       ]
     },
-    "410": {
+    "434": {
       "op": "dup",
+      "defined_out": [
+        "inner_list#0",
+        "j#0",
+        "value#0",
+        "value#0 (copy)"
+      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -3201,10 +3357,10 @@
         "tmp%0#0",
         "i#0",
         "value#0",
-        "value#0"
+        "value#0 (copy)"
       ]
     },
-    "411": {
+    "435": {
       "op": "frame_bury 1",
       "defined_out": [
         "inner_list#0",
@@ -3227,7 +3383,7 @@
         "reinterpret_biguint%0#0"
       ]
     },
-    "413": {
+    "437": {
       "op": "frame_dig -1",
       "defined_out": [
         "inner_list#0",
@@ -3252,7 +3408,7 @@
         "reinterpret_biguint%1#0"
       ]
     },
-    "415": {
+    "439": {
       "op": "b>=",
       "defined_out": [
         "inner_list#0",
@@ -3275,12 +3431,12 @@
         "tmp%4#0"
       ]
     },
-    "416": {
+    "440": {
       "op": "frame_dig 8",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%4#0",
         "value#0"
       ],
@@ -3297,15 +3453,15 @@
         "tmp%0#0",
         "i#0",
         "tmp%4#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ]
     },
-    "418": {
+    "442": {
       "op": "frame_bury 4",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%4#0",
         "value#0"
       ],
@@ -3324,14 +3480,14 @@
         "tmp%4#0"
       ]
     },
-    "420": {
+    "444": {
       "op": "frame_dig 7",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%4#0",
-        "total#16",
+        "total#0",
         "value#0"
       ],
       "stack_out": [
@@ -3347,17 +3503,17 @@
         "tmp%0#0",
         "i#0",
         "tmp%4#0",
-        "total#16"
+        "total#0"
       ]
     },
-    "422": {
+    "446": {
       "op": "frame_bury 6",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%4#0",
-        "total#16",
+        "total#0",
         "value#0"
       ],
       "stack_out": [
@@ -3375,7 +3531,7 @@
         "tmp%4#0"
       ]
     },
-    "424": {
+    "448": {
       "op": "bz calculate_after_if_else@10",
       "stack_out": [
         "inner_list#0",
@@ -3391,7 +3547,7 @@
         "i#0"
       ]
     },
-    "427": {
+    "451": {
       "block": "calculate_if_body@5",
       "stack_in": [
         "inner_list#0",
@@ -3425,7 +3581,7 @@
         "j#0"
       ]
     },
-    "429": {
+    "453": {
       "op": "frame_dig 3",
       "defined_out": [
         "j#0",
@@ -3447,7 +3603,7 @@
         "last_inner_list_index#0"
       ]
     },
-    "431": {
+    "455": {
       "op": "<",
       "defined_out": [
         "has_next#0",
@@ -3469,13 +3625,13 @@
         "has_next#0"
       ]
     },
-    "432": {
+    "456": {
       "op": "frame_dig 8",
       "defined_out": [
         "has_next#0",
         "j#0",
         "last_inner_list_index#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -3490,16 +3646,16 @@
         "tmp%0#0",
         "i#0",
         "has_next#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ]
     },
-    "434": {
+    "458": {
       "op": "frame_bury 4",
       "defined_out": [
         "has_next#0",
         "j#0",
         "last_inner_list_index#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -3516,14 +3672,14 @@
         "has_next#0"
       ]
     },
-    "436": {
+    "460": {
       "op": "frame_dig 7",
       "defined_out": [
         "has_next#0",
         "j#0",
         "last_inner_list_index#0",
-        "num_boosts#15",
-        "total#16"
+        "num_boosts#0",
+        "total#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -3538,17 +3694,17 @@
         "tmp%0#0",
         "i#0",
         "has_next#0",
-        "total#16"
+        "total#0"
       ]
     },
-    "438": {
+    "462": {
       "op": "frame_bury 6",
       "defined_out": [
         "has_next#0",
         "j#0",
         "last_inner_list_index#0",
-        "num_boosts#15",
-        "total#16"
+        "num_boosts#0",
+        "total#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -3565,7 +3721,7 @@
         "has_next#0"
       ]
     },
-    "440": {
+    "464": {
       "op": "bz calculate_after_if_else@9",
       "stack_out": [
         "inner_list#0",
@@ -3581,7 +3737,7 @@
         "i#0"
       ]
     },
-    "443": {
+    "467": {
       "block": "calculate_if_body@6",
       "stack_in": [
         "inner_list#0",
@@ -3615,7 +3771,7 @@
         "total#0"
       ]
     },
-    "445": {
+    "469": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -3637,8 +3793,12 @@
         "1"
       ]
     },
-    "446": {
+    "470": {
       "op": "+",
+      "defined_out": [
+        "tmp%6#0",
+        "total#0"
+      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -3651,11 +3811,15 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "total#0"
+        "tmp%6#0"
       ]
     },
-    "447": {
+    "471": {
       "op": "dup",
+      "defined_out": [
+        "total#0",
+        "total#0 (copy)"
+      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -3669,10 +3833,10 @@
         "tmp%0#0",
         "i#0",
         "total#0",
-        "total#0"
+        "total#0 (copy)"
       ]
     },
-    "448": {
+    "472": {
       "op": "frame_bury 7",
       "defined_out": [
         "total#0"
@@ -3692,7 +3856,7 @@
         "total#0"
       ]
     },
-    "450": {
+    "474": {
       "op": "frame_dig 2",
       "defined_out": [
         "j#0",
@@ -3714,7 +3878,7 @@
         "j#0"
       ]
     },
-    "452": {
+    "476": {
       "op": "intc_1 // 1",
       "stack_out": [
         "inner_list#0",
@@ -3733,7 +3897,7 @@
         "1"
       ]
     },
-    "453": {
+    "477": {
       "op": "+",
       "defined_out": [
         "j#0",
@@ -3756,7 +3920,7 @@
         "tmp%7#0"
       ]
     },
-    "454": {
+    "478": {
       "op": "frame_dig 0",
       "defined_out": [
         "inner_list#0",
@@ -3781,7 +3945,7 @@
         "inner_list#0"
       ]
     },
-    "456": {
+    "480": {
       "op": "dup",
       "defined_out": [
         "inner_list#0",
@@ -3808,7 +3972,7 @@
         "inner_list#0 (copy)"
       ]
     },
-    "457": {
+    "481": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%2#0",
@@ -3835,7 +3999,7 @@
         "aggregate%total_length%2#0"
       ]
     },
-    "458": {
+    "482": {
       "op": "swap",
       "stack_out": [
         "inner_list#0",
@@ -3855,7 +4019,7 @@
         "inner_list#0"
       ]
     },
-    "459": {
+    "483": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
@@ -3884,7 +4048,7 @@
         "2"
       ]
     },
-    "460": {
+    "484": {
       "op": "uncover 2",
       "stack_out": [
         "inner_list#0",
@@ -3905,7 +4069,7 @@
         "aggregate%total_length%2#0"
       ]
     },
-    "462": {
+    "486": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%1#0",
@@ -3931,7 +4095,7 @@
         "aggregate%array_trimmed%1#0"
       ]
     },
-    "463": {
+    "487": {
       "op": "swap",
       "stack_out": [
         "inner_list#0",
@@ -3950,7 +4114,7 @@
         "tmp%7#0"
       ]
     },
-    "464": {
+    "488": {
       "op": "intc_3 // 8",
       "defined_out": [
         "8",
@@ -3978,7 +4142,7 @@
         "8"
       ]
     },
-    "465": {
+    "489": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%1#0",
@@ -4004,7 +4168,7 @@
         "aggregate%bytes_offset%1#0"
       ]
     },
-    "466": {
+    "490": {
       "op": "intc_3 // 8",
       "stack_out": [
         "inner_list#0",
@@ -4024,7 +4188,7 @@
         "8"
       ]
     },
-    "467": {
+    "491": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -4049,14 +4213,14 @@
         "next_value#0"
       ]
     },
-    "468": {
+    "492": {
       "op": "frame_dig 1",
       "defined_out": [
         "inner_list#0",
         "j#0",
         "next_value#0",
-        "reinterpret_biguint%2#0",
-        "total#0"
+        "total#0",
+        "value#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4072,16 +4236,17 @@
         "i#0",
         "total#0",
         "next_value#0",
-        "reinterpret_biguint%2#0"
+        "value#0"
       ]
     },
-    "470": {
+    "494": {
       "op": "b>",
       "defined_out": [
         "inner_list#0",
         "j#0",
         "tmp%8#0",
-        "total#0"
+        "total#0",
+        "value#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4099,14 +4264,15 @@
         "tmp%8#0"
       ]
     },
-    "471": {
+    "495": {
       "op": "frame_dig 8",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%8#0",
-        "total#0"
+        "total#0",
+        "value#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4122,17 +4288,18 @@
         "i#0",
         "total#0",
         "tmp%8#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ]
     },
-    "473": {
+    "497": {
       "op": "frame_bury 4",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%8#0",
-        "total#0"
+        "total#0",
+        "value#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4150,16 +4317,8 @@
         "tmp%8#0"
       ]
     },
-    "475": {
+    "499": {
       "op": "swap",
-      "defined_out": [
-        "inner_list#0",
-        "j#0",
-        "num_boosts#15",
-        "tmp%8#0",
-        "total#0",
-        "total#16"
-      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -4173,18 +4332,18 @@
         "tmp%0#0",
         "i#0",
         "tmp%8#0",
-        "total#16"
+        "total#0"
       ]
     },
-    "476": {
+    "500": {
       "op": "frame_bury 6",
       "defined_out": [
         "inner_list#0",
         "j#0",
-        "num_boosts#15",
+        "num_boosts#0",
         "tmp%8#0",
         "total#0",
-        "total#16"
+        "value#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4201,7 +4360,7 @@
         "tmp%8#0"
       ]
     },
-    "478": {
+    "502": {
       "op": "bz calculate_after_if_else@8",
       "stack_out": [
         "inner_list#0",
@@ -4217,7 +4376,7 @@
         "i#0"
       ]
     },
-    "481": {
+    "505": {
       "block": "calculate_if_body@7",
       "stack_in": [
         "inner_list#0",
@@ -4251,7 +4410,7 @@
         "total#0"
       ]
     },
-    "483": {
+    "507": {
       "op": "intc_2 // 2",
       "defined_out": [
         "2",
@@ -4273,8 +4432,11 @@
         "2"
       ]
     },
-    "484": {
+    "508": {
       "op": "*",
+      "defined_out": [
+        "total#0"
+      ],
       "stack_out": [
         "inner_list#0",
         "value#0",
@@ -4290,7 +4452,7 @@
         "total#0"
       ]
     },
-    "485": {
+    "509": {
       "op": "frame_dig 8",
       "defined_out": [
         "num_boosts#0",
@@ -4312,7 +4474,7 @@
         "num_boosts#0"
       ]
     },
-    "487": {
+    "511": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -4336,11 +4498,10 @@
         "1"
       ]
     },
-    "488": {
+    "512": {
       "op": "+",
       "defined_out": [
         "num_boosts#0",
-        "num_boosts#15",
         "total#0"
       ],
       "stack_out": [
@@ -4356,16 +4517,14 @@
         "tmp%0#0",
         "i#0",
         "total#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ]
     },
-    "489": {
+    "513": {
       "op": "frame_bury 4",
       "defined_out": [
         "num_boosts#0",
-        "num_boosts#15",
-        "total#0",
-        "total#16"
+        "total#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4379,16 +4538,14 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "total#16"
+        "total#0"
       ]
     },
-    "491": {
+    "515": {
       "op": "frame_bury 6",
       "defined_out": [
         "num_boosts#0",
-        "num_boosts#15",
-        "total#0",
-        "total#16"
+        "total#0"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4404,7 +4561,7 @@
         "i#0"
       ]
     },
-    "493": {
+    "517": {
       "block": "calculate_after_if_else@8",
       "stack_in": [
         "inner_list#0",
@@ -4421,7 +4578,8 @@
       ],
       "op": "frame_dig 4",
       "defined_out": [
-        "num_boosts#0"
+        "num_boosts#0",
+        "num_boosts#15"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4438,11 +4596,12 @@
         "num_boosts#0"
       ]
     },
-    "495": {
+    "519": {
       "op": "frame_dig 6",
       "defined_out": [
         "num_boosts#0",
-        "total#0"
+        "num_boosts#15",
+        "total#16"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4457,15 +4616,16 @@
         "tmp%0#0",
         "i#0",
         "num_boosts#0",
-        "total#0"
+        "total#16"
       ]
     },
-    "497": {
+    "521": {
       "op": "swap",
       "defined_out": [
         "num_boosts#0",
         "num_boosts#15",
-        "total#0"
+        "total#0",
+        "total#16"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4480,10 +4640,10 @@
         "tmp%0#0",
         "i#0",
         "total#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ]
     },
-    "498": {
+    "522": {
       "op": "frame_bury 4",
       "defined_out": [
         "num_boosts#0",
@@ -4503,10 +4663,10 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "total#16"
+        "total#0"
       ]
     },
-    "500": {
+    "524": {
       "op": "frame_bury 6",
       "defined_out": [
         "num_boosts#0",
@@ -4528,7 +4688,7 @@
         "i#0"
       ]
     },
-    "502": {
+    "526": {
       "block": "calculate_after_if_else@9",
       "stack_in": [
         "inner_list#0",
@@ -4545,7 +4705,8 @@
       ],
       "op": "frame_dig 4",
       "defined_out": [
-        "num_boosts#0"
+        "num_boosts#0",
+        "num_boosts#15"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4562,11 +4723,12 @@
         "num_boosts#0"
       ]
     },
-    "504": {
+    "528": {
       "op": "frame_dig 6",
       "defined_out": [
         "num_boosts#0",
-        "total#0"
+        "num_boosts#15",
+        "total#16"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4581,15 +4743,16 @@
         "tmp%0#0",
         "i#0",
         "num_boosts#0",
-        "total#0"
+        "total#16"
       ]
     },
-    "506": {
+    "530": {
       "op": "swap",
       "defined_out": [
         "num_boosts#0",
         "num_boosts#15",
-        "total#0"
+        "total#0",
+        "total#16"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4604,10 +4767,10 @@
         "tmp%0#0",
         "i#0",
         "total#0",
-        "num_boosts#15"
+        "num_boosts#0"
       ]
     },
-    "507": {
+    "531": {
       "op": "frame_bury 4",
       "defined_out": [
         "num_boosts#0",
@@ -4627,10 +4790,10 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "total#16"
+        "total#0"
       ]
     },
-    "509": {
+    "533": {
       "op": "frame_bury 6",
       "defined_out": [
         "num_boosts#0",
@@ -4652,7 +4815,7 @@
         "i#0"
       ]
     },
-    "511": {
+    "535": {
       "block": "calculate_after_if_else@10",
       "stack_in": [
         "inner_list#0",
@@ -4669,7 +4832,7 @@
       ],
       "op": "frame_dig 4",
       "defined_out": [
-        "num_boosts#0"
+        "num_boosts#15"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4683,13 +4846,13 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "num_boosts#0"
+        "num_boosts#15"
       ]
     },
-    "513": {
+    "537": {
       "op": "frame_bury 8",
       "defined_out": [
-        "num_boosts#0"
+        "num_boosts#15"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4705,11 +4868,11 @@
         "i#0"
       ]
     },
-    "515": {
+    "539": {
       "op": "frame_dig 6",
       "defined_out": [
-        "num_boosts#0",
-        "total#0"
+        "num_boosts#15",
+        "total#16"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4723,14 +4886,14 @@
         "num_boosts#0",
         "tmp%0#0",
         "i#0",
-        "total#0"
+        "total#16"
       ]
     },
-    "517": {
+    "541": {
       "op": "frame_bury 7",
       "defined_out": [
-        "num_boosts#0",
-        "total#0"
+        "num_boosts#15",
+        "total#16"
       ],
       "stack_out": [
         "inner_list#0",
@@ -4746,7 +4909,7 @@
         "i#0"
       ]
     },
-    "519": {
+    "543": {
       "block": "calculate_for_footer@11",
       "stack_in": [
         "inner_list#0",
@@ -4780,7 +4943,7 @@
         "j#0"
       ]
     },
-    "521": {
+    "545": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -4802,7 +4965,7 @@
         "1"
       ]
     },
-    "522": {
+    "546": {
       "op": "+",
       "stack_out": [
         "inner_list#0",
@@ -4819,7 +4982,7 @@
         "j#0"
       ]
     },
-    "523": {
+    "547": {
       "op": "frame_bury 2",
       "defined_out": [
         "j#0"
@@ -4838,10 +5001,10 @@
         "i#0"
       ]
     },
-    "525": {
+    "549": {
       "op": "b calculate_for_header@3"
     },
-    "528": {
+    "552": {
       "block": "calculate_for_footer@13",
       "stack_in": [
         "inner_list#0",
@@ -4875,7 +5038,7 @@
         "i#0"
       ]
     },
-    "530": {
+    "554": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -4897,7 +5060,7 @@
         "1"
       ]
     },
-    "531": {
+    "555": {
       "op": "+",
       "stack_out": [
         "inner_list#0",
@@ -4914,7 +5077,7 @@
         "i#0"
       ]
     },
-    "532": {
+    "556": {
       "op": "frame_bury 10",
       "defined_out": [
         "i#0"
@@ -4933,10 +5096,10 @@
         "i#0"
       ]
     },
-    "534": {
+    "558": {
       "op": "b calculate_for_header@1"
     },
-    "537": {
+    "561": {
       "block": "calculate_after_for@14",
       "stack_in": [
         "inner_list#0",

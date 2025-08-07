@@ -4,7 +4,8 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1 8
-    bytecblock 0x151f7c75 0x48656c6c6f20576f726c64
+    bytecblock 0x151f7c75 0x48656c6c6f20576f726c64 0x
+    bytec_2 // ""
 
 main_block@0:
 
@@ -36,8 +37,10 @@ main_after_if_else@14:
     // intrinsics/optimizations.py:4
     // class Optimizations(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15:
+    dup
     return
 
 main_all_route@7:
@@ -70,7 +73,7 @@ main_all_route@7:
     intc_2 // 8
     itob
     extract 6 2
-    pushbytes 0x
+    bytec_2 // 0x
     swap
     concat
     swap
@@ -137,6 +140,7 @@ main_all_route@7:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15
 
 main_keccak256_route@6:
@@ -162,6 +166,7 @@ main_keccak256_route@6:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15
 
 main_sha512_256_route@5:
@@ -187,6 +192,7 @@ main_sha512_256_route@5:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15
 
 main_sha3_256_route@4:
@@ -212,6 +218,7 @@ main_sha3_256_route@4:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15
 
 main_sha256_route@3:
@@ -237,6 +244,7 @@ main_sha256_route@3:
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15
 
 main_bare_routing@10:
@@ -262,6 +270,7 @@ main_block@16:
 
 main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__algopy_default_create@17:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15
 
 

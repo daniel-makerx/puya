@@ -753,7 +753,8 @@ debug: Inserted approval_program_block@0.ops[38]: 'l-store-copy tmp%4#0 0'
 debug: Replaced approval_program_block@0.ops[46]: 'v-load tmp%4#0' with 'l-load tmp%4#0'
 debug: Inserted approval_program_block@0.ops[57]: 'l-store-copy tmp%7#0 0'
 debug: Replaced approval_program_block@0.ops[65]: 'v-load tmp%7#0' with 'l-load tmp%7#0'
-debug: Found 1 edge set/s for test_cases.intrinsics.overloaded.Overloaded.__algopy_entrypoint_with_init
+debug: test_cases.intrinsics.overloaded.Overloaded.approval_program f-stack entry: []
+debug: test_cases.intrinsics.overloaded.Overloaded.approval_program f-stack on first store: ['maybe_exists%0#0', 'maybe_exists%1#0']
 debug: optimizing TEAL subroutine ops test_cases.intrinsics.overloaded.Overloaded.__algopy_entrypoint_with_init() -> uint64:
 intrinsics/overloaded.py:5 debug: optimizing TEAL subroutine ops test_cases.intrinsics.overloaded.Overloaded.__init__() -> void:
 intrinsics/overloaded.py:8 debug: optimizing TEAL subroutine ops test_cases.intrinsics.overloaded.Overloaded.approval_program() -> uint64:
@@ -1377,15 +1378,8 @@ debug: Inserted all_block@0.ops[5]: 'l-store-copy tmp%1#0 0'
 debug: Replaced all_block@0.ops[16]: 'v-load tmp%1#0' with 'l-load tmp%1#0'
 debug: Inserted all_block@0.ops[2]: 'l-store-copy tmp%0#0 0'
 debug: Replaced all_block@0.ops[16]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_sha256_route@3 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for main_sha3_256_route@4 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for main_sha512_256_route@5 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for main_keccak256_route@6 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for main_all_route@7 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for main_after_if_else@14 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__algopy_default_create@17 -> main_after_inlined_test_cases.intrinsics.optimizations.Optimizations.__puya_arc4_router__@15: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops algopy.arc4.ARC4Contract.approval_program() -> uint64:
 intrinsics/optimizations.py:5 debug: optimizing TEAL subroutine ops test_cases.intrinsics.optimizations.Optimizations.sha256() -> bytes:
 intrinsics/optimizations.py:9 debug: optimizing TEAL subroutine ops test_cases.intrinsics.optimizations.Optimizations.sha3_256() -> bytes:

@@ -4,7 +4,7 @@
 // test_cases.abi_routing.contract.Reference.__algopy_entrypoint_with_init() -> uint64:
 main:
     intcblock 0 1 8 2
-    bytecblock 0x151f7c75 "asa" 0x07 0x08 0x01040023 "local_uint" "local_bytes" 0x00000000000001c8 "abc"
+    bytecblock 0x151f7c75 "asa" 0x 0x07 0x01040023 "local_uint" "local_bytes" 0x00000000000001c8 "abc"
 
 main_block@0:
     txn ApplicationID
@@ -34,10 +34,10 @@ __init___block@0:
     app_global_put
     // abi_routing/contract.py:28
     // self.some_bytes = Bytes3(arc4.Byte(7), arc4.Byte(8), arc4.Byte(9))
-    pushbytes 0x
-    bytec_2 // 0x07
+    bytec_2 // 0x
+    bytec_3 // 0x07
     concat
-    bytec_3 // 0x08
+    pushbytes 0x08
     concat
     pushbytes 0x09
     concat
@@ -457,7 +457,7 @@ method_with_default_args_block@0:
     swap
     intc_1 // 1
     extract3 // on error: index access is out of bounds
-    bytec_2 // 0x07
+    bytec_3 // 0x07
     b==
     assert // wrong 0th byte from storage
     // abi_routing/contract.py:182
@@ -469,7 +469,7 @@ method_with_default_args_block@0:
     swap
     intc_1 // 1
     extract3 // on error: index access is out of bounds
-    bytec_3 // 0x08
+    pushbytes 0x08
     b==
     assert // wrong 1st byte from storage
     // abi_routing/contract.py:183
@@ -1176,6 +1176,8 @@ hello_with_algopy_string_block@0:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_2 // ""
 
 approval_program_block@0:
 
@@ -1217,8 +1219,11 @@ approval_program_after_if_else@24:
     // abi_routing/contract.py:24
     // class Reference(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_hello_with_algopy_string_route@17:
@@ -1250,6 +1255,7 @@ approval_program_hello_with_algopy_string_route@17:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_method_with_more_than_15_args_route@16:
@@ -1390,6 +1396,7 @@ approval_program_method_with_more_than_15_args_route@16:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_method_with_15_args_route@15:
@@ -1464,6 +1471,7 @@ approval_program_method_with_15_args_route@15:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_method_with_default_args_route@14:
@@ -1547,6 +1555,7 @@ approval_program_method_with_default_args_route@14:
     uncover 12
     callsub method_with_default_args
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_get_an_int_route@13:
@@ -1566,6 +1575,7 @@ approval_program_get_an_int_route@13:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_get_application_route@12:
@@ -1585,6 +1595,7 @@ approval_program_get_application_route@12:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_get_asset_route@11:
@@ -1604,6 +1615,7 @@ approval_program_get_asset_route@11:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_get_address_route@10:
@@ -1623,6 +1635,7 @@ approval_program_get_address_route@10:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_compare_assets_route@9:
@@ -1646,6 +1659,7 @@ approval_program_compare_assets_route@9:
     // @arc4.abimethod
     callsub compare_assets
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_with_transactions_route@8:
@@ -1681,6 +1695,7 @@ approval_program_with_transactions_route@8:
     uncover 3
     callsub with_transactions
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_opt_into_asset_route@7:
@@ -1702,6 +1717,7 @@ approval_program_opt_into_asset_route@7:
     // @arc4.abimethod
     callsub opt_into_asset
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_mixed_oca_route@6:
@@ -1745,6 +1761,7 @@ approval_program_mixed_oca_route@6:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_all_the_things_route@5:
@@ -1770,6 +1787,7 @@ approval_program_all_the_things_route@5:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_opt_in_route@4:
@@ -1793,6 +1811,7 @@ approval_program_opt_in_route@4:
     // @arc4.abimethod(allow_actions=[OnCompleteAction.OptIn])
     callsub opt_in
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_noop_with_uint64_route@3:
@@ -1817,6 +1836,7 @@ approval_program_noop_with_uint64_route@3:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25
 
 approval_program_bare_routing@20:
@@ -1854,4 +1874,5 @@ approval_program_bare_abi_config@21:
     assert // can only call when creating
     callsub bare_abi_config
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.abi_routing.contract.Reference.__puya_arc4_router__@25

@@ -4,7 +4,8 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
-    bytecblock 0x151f7c75 0x010000000000000000
+    bytecblock 0x 0x151f7c75 0x010000000000000000
+    bytec_0 // ""
 
 main_block@0:
 
@@ -33,8 +34,10 @@ main_after_if_else@11:
     // regression_tests/biguint_opt.py:4
     // class ConstBigIntToIntOverflow(arc4.ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.regression_tests.biguint_opt.ConstBigIntToIntOverflow.__puya_arc4_router__@12:
+    dup
     return
 
 main_get_abs_bound2_route@4:
@@ -50,11 +53,12 @@ main_get_abs_bound2_route@4:
     assert // can only call when not creating
     callsub get_abs_bound2
     itob
-    bytec_0 // 0x151f7c75
+    bytec_1 // 0x151f7c75
     swap
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.biguint_opt.ConstBigIntToIntOverflow.__puya_arc4_router__@12
 
 main_get_abs_bound1_route@3:
@@ -76,11 +80,12 @@ main_get_abs_bound1_route@3:
     // @arc4.abimethod()
     callsub get_abs_bound1
     itob
-    bytec_0 // 0x151f7c75
+    bytec_1 // 0x151f7c75
     swap
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.biguint_opt.ConstBigIntToIntOverflow.__puya_arc4_router__@12
 
 main_bare_routing@7:
@@ -106,6 +111,7 @@ main_block@13:
 
 main_after_inlined_test_cases.regression_tests.biguint_opt.ConstBigIntToIntOverflow.__algopy_default_create@14:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.regression_tests.biguint_opt.ConstBigIntToIntOverflow.__puya_arc4_router__@12
 
 
@@ -138,7 +144,7 @@ get_abs_bound1_if_body@1:
     // #       with an err, but that would require terminating the block as part of optimizing
     // abs_bound = op.btoi((BigUInt(1 << 64) - lower_bound).bytes)
     itob
-    bytec_1 // 0x010000000000000000
+    bytec_2 // 0x010000000000000000
     swap
     b-
     btoi
@@ -160,8 +166,8 @@ get_abs_bound2_block@0:
     // # this variant resulted in the optimization bug appearing in the router after inlining
     // # this function
     // abs_bound = op.btoi((BigUInt(1 << 64) - 0).bytes)
-    bytec_1 // 0x010000000000000000
-    pushbytes 0x
+    bytec_2 // 0x010000000000000000
+    bytec_0 // 0x
     b-
     btoi
     // regression_tests/biguint_opt.py:23

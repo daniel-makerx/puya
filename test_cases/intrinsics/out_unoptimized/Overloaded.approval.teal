@@ -32,6 +32,9 @@ __init___block@0:
 
 // test_cases.intrinsics.overloaded.Overloaded.approval_program() -> uint64:
 approval_program:
+    // intrinsics/overloaded.py:8
+    // def approval_program(self) -> bool:
+    proto 0 1
 
 approval_program_block@0:
     // intrinsics/overloaded.py:9
@@ -47,11 +50,11 @@ approval_program_block@0:
     intc_0 // 0
     bytec_0 // "key"
     app_global_get_ex
-    pop
+    swap
     intc_0 // 0
     bytec_0 // "key"
     app_global_get_ex
-    pop
+    cover 2
     ==
     assert
     // intrinsics/overloaded.py:11
@@ -103,4 +106,5 @@ approval_program_block@0:
     // intrinsics/overloaded.py:15
     // return True
     intc_1 // 1
+    frame_bury 0
     retsub

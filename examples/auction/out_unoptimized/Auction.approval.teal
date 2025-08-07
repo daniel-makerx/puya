@@ -405,6 +405,8 @@ claim_asset_next_txn@1:
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    pushbytes ""
 
 approval_program_block@0:
 
@@ -437,8 +439,11 @@ approval_program_after_if_else@17:
     // auction/contract.py:16
     // class Auction(ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_claim_asset_route@8:
@@ -460,6 +465,7 @@ approval_program_claim_asset_route@8:
     // @arc4.abimethod
     callsub claim_asset
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18
 
 approval_program_claim_bids_route@7:
@@ -475,6 +481,7 @@ approval_program_claim_bids_route@7:
     assert // can only call when not creating
     callsub claim_bids
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18
 
 approval_program_bid_route@6:
@@ -502,6 +509,7 @@ approval_program_bid_route@6:
     // @arc4.abimethod
     callsub bid
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18
 
 approval_program_opt_in_route@5:
@@ -517,6 +525,7 @@ approval_program_opt_in_route@5:
     assert // can only call when not creating
     callsub opt_in
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18
 
 approval_program_start_auction_route@4:
@@ -551,6 +560,7 @@ approval_program_start_auction_route@4:
     uncover 2
     callsub start_auction
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18
 
 approval_program_opt_into_asset_route@3:
@@ -572,6 +582,7 @@ approval_program_opt_into_asset_route@3:
     // @arc4.abimethod
     callsub opt_into_asset
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18
 
 approval_program_bare_routing@11:
@@ -597,4 +608,5 @@ approval_program_block@13:
 
 approval_program_after_inlined_examples.auction.contract.Auction.__algopy_default_create@14:
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_examples.auction.contract.Auction.__puya_arc4_router__@18

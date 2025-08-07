@@ -2293,25 +2293,12 @@ debug: Inserted approval_program_after_if_else@10.ops[11]: 'l-store-copy tmp%37#
 debug: Replaced approval_program_after_if_else@10.ops[13]: 'v-load tmp%37#0' with 'l-load tmp%37#0'
 debug: Inserted approval_program_after_if_else@10.ops[19]: 'l-store-copy tmp%38#0 0'
 debug: Replaced approval_program_after_if_else@10.ops[21]: 'v-load tmp%38#0' with 'l-load tmp%38#0'
-debug: Found 1 edge set/s for test_cases.tuple_support.tuple_support.TupleSupport.__algopy_entrypoint_with_init
-debug: Found 3 edge set/s for test_cases.tuple_support.tuple_support.bytes_multiply
-debug: Found 3 edge set/s for test_cases.tuple_support.tuple_support.add_three_values
-debug: Allocated 1 variable/s to x-stack: value#0
-debug: shared x-stack for add_three_values_block@0 -> add_three_values_for_body@1: value#0
-debug: shared x-stack for add_three_values_for_header_1@3 -> add_three_values_for_body@1: value#0
-debug: shared x-stack for add_three_values_for_header_2@4 -> add_three_values_for_body@1: value#0
-debug: Found 6 edge set/s for test_cases.tuple_support.tuple_support.TupleSupport.approval_program
-debug: Allocated 2 variable/s to x-stack: ternary_result%0.1#0, tup.1#0
-debug: shared x-stack for approval_program_if_body@1 -> approval_program_after_if_else@3: tup.1#0
-debug: shared x-stack for approval_program_else_body@2 -> approval_program_after_if_else@3: tup.1#0
-debug: shared x-stack for approval_program_ternary_true@4 -> approval_program_ternary_merge@6: ternary_result%0.1#0
-debug: shared x-stack for approval_program_ternary_false@5 -> approval_program_ternary_merge@6: ternary_result%0.1#0
 debug: test_cases.tuple_support.tuple_support.bytes_multiply f-stack entry: []
 debug: test_cases.tuple_support.tuple_support.bytes_multiply f-stack on first store: ['b#0', 'count#0', 'result#0', '_i#0']
 debug: test_cases.tuple_support.tuple_support.add_three_values f-stack entry: []
-debug: test_cases.tuple_support.tuple_support.add_three_values f-stack on first store: ['total#0', 'loop_counter%0#0']
-debug: test_cases.tuple_support.tuple_support.TupleSupport.approval_program f-stack entry: ['awst_tmp%0#0', 'awst_tmp%1#0', 'ternary_result%0.0#0', 'tup.0#0']
-debug: test_cases.tuple_support.tuple_support.TupleSupport.approval_program f-stack on first store: []
+debug: test_cases.tuple_support.tuple_support.add_three_values f-stack on first store: ['total#0', 'loop_counter%0#0', 'value#0']
+debug: test_cases.tuple_support.tuple_support.TupleSupport.approval_program f-stack entry: ['awst_tmp%0#0', 'awst_tmp%1#0', 'ternary_result%0.0#0', 'ternary_result%0.1#0', 'tup.0#0', 'tup.1#0']
+debug: test_cases.tuple_support.tuple_support.TupleSupport.approval_program f-stack on first store: ['tmp%7#0']
 debug: optimizing TEAL subroutine ops test_cases.tuple_support.tuple_support.TupleSupport.__algopy_entrypoint_with_init() -> uint64:
 tuple_support/tuple_support.py:71 debug: optimizing TEAL subroutine ops test_cases.tuple_support.tuple_support.get_tuple(a: uint64, b: uint64) -> uint64, uint64:
 tuple_support/tuple_support.py:76 debug: optimizing TEAL subroutine ops test_cases.tuple_support.tuple_support.single_tuple() -> void:
@@ -3285,16 +3272,8 @@ debug: Inserted approval_program_after_inlined_test_cases.tuple_support.tuple_st
 debug: Replaced approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__algopy_default_create@13.ops[3]: 'v-load test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0' with 'l-load test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@16.ops[1]: 'l-store-copy test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@16.ops[3]: 'v-load test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0' with 'l-load test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__algopy_entrypoint_with_init
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_bootstrap_route@3 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_mutate_tuple_route@4 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_mutate_box_route@5 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_mutate_global_route@6 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_mutate_local_route@7 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__algopy_default_create@13 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@16 -> approval_program_after_inlined_test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__puya_arc4_router__@17: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__algopy_entrypoint_with_init() -> uint64:
 tuple_support/tuple_storage.py:12 debug: optimizing TEAL subroutine ops test_cases.tuple_support.tuple_storage.NestedTuplesStorage.__init__() -> void:
 tuple_support/tuple_storage.py:23 debug: optimizing TEAL subroutine ops test_cases.tuple_support.tuple_storage.NestedTuplesStorage.bootstrap() -> void:
@@ -6997,67 +6976,24 @@ debug: Inserted approval_program_after_inlined_test_cases.tuple_support.nested_t
 debug: Replaced approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__algopy_default_create@22.ops[3]: 'v-load test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__%0#0' with 'l-load test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@25.ops[1]: 'l-store-copy test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@25.ops[3]: 'v-load test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__%0#0' with 'l-load test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.tuple_support.nested_tuples.NestedTuples.__algopy_entrypoint_with_init
-debug: Found 1 edge set/s for test_cases.tuple_support.nested_tuples.test_nested_singles
-debug: Found 6 edge set/s for test_cases.tuple_support.nested_tuples.test_nested_iteration
-debug: Allocated 2 variable/s to x-stack: b#0, t.1#0
-debug: shared x-stack for test_nested_iteration_block@0 -> test_nested_iteration_for_body@1: t.1#0
-debug: shared x-stack for test_nested_iteration_for_header_1@3 -> test_nested_iteration_for_body@1: t.1#0
-debug: shared x-stack for test_nested_iteration_for_header_2@4 -> test_nested_iteration_for_body@1: t.1#0
-debug: shared x-stack for test_nested_iteration_for_header_3@5 -> test_nested_iteration_for_body@1: t.1#0
-debug: shared x-stack for test_nested_iteration_after_for@6 -> test_nested_iteration_for_body@7: b#0
-debug: shared x-stack for test_nested_iteration_for_header_1@9 -> test_nested_iteration_for_body@7: b#0
-debug: shared x-stack for test_nested_iteration_for_header_2@10 -> test_nested_iteration_for_body@7: b#0
-debug: shared x-stack for test_nested_iteration_for_header_3@11 -> test_nested_iteration_for_body@7: b#0
-debug: Found 2 edge set/s for test_cases.tuple_support.nested_tuples.NestedTuples.maybe_load_tuple_from_box
-debug: Allocated 1 variable/s to x-stack: ternary_result%0.b#0
-debug: shared x-stack for maybe_load_tuple_from_box_ternary_true@1 -> maybe_load_tuple_from_box_ternary_merge@3: ternary_result%0.b#0
-debug: shared x-stack for maybe_load_tuple_from_box_ternary_false@2 -> maybe_load_tuple_from_box_ternary_merge@3: ternary_result%0.b#0
-debug: Found 2 edge set/s for test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_box_or_default
-debug: Allocated 1 variable/s to x-stack: ternary_result%0.b#0
-debug: shared x-stack for load_tuple_from_box_or_default_ternary_true@1 -> load_tuple_from_box_or_default_ternary_merge@3: ternary_result%0.b#0
-debug: shared x-stack for load_tuple_from_box_or_default_ternary_false@2 -> load_tuple_from_box_or_default_ternary_merge@3: ternary_result%0.b#0
-debug: Found 2 edge set/s for test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_local_state_or_default
-debug: Allocated 1 variable/s to x-stack: ternary_result%0.b#0
-debug: shared x-stack for load_tuple_from_local_state_or_default_ternary_true@1 -> load_tuple_from_local_state_or_default_ternary_merge@3: ternary_result%0.b#0
-debug: shared x-stack for load_tuple_from_local_state_or_default_ternary_false@2 -> load_tuple_from_local_state_or_default_ternary_merge@3: ternary_result%0.b#0
-debug: Found 3 edge set/s for test_cases.tuple_support.nested_tuples.NestedTuples.mutate_local_tuple
-debug: Found 2 edge set/s for test_cases.tuple_support.nested_tuples.NestedTuples.test_single_evaluation_nested
-debug: Allocated 1 variable/s to x-stack: ternary_result%0.0.0#0
-debug: shared x-stack for test_single_evaluation_nested_ternary_true@1 -> test_single_evaluation_nested_ternary_merge@3: ternary_result%0.0.0#0
-debug: shared x-stack for test_single_evaluation_nested_ternary_false@2 -> test_single_evaluation_nested_ternary_merge@3: ternary_result%0.0.0#0
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_store_tuple_route@3 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_load_tuple_route@4 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_store_tuple_in_box_route@5 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_is_tuple_in_box_route@6 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_load_tuple_from_box_route@7 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_maybe_load_tuple_from_box_route@8 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_load_tuple_from_box_or_default_route@9 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_load_tuple_from_local_state_or_default_route@10 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_mutate_local_tuple_route@11 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_mutate_tuple_in_storage_currently_supported_method_route@12 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_run_tests_route@13 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_nested_tuple_params_route@14 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_named_tuple_route@15 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_nested_named_tuple_params_route@16 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__algopy_default_create@22 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@25 -> approval_program_after_inlined_test_cases.tuple_support.nested_tuples.NestedTuples.__puya_arc4_router__@26: tmp%0#0
 debug: test_cases.tuple_support.nested_tuples.test_nested_singles f-stack entry: []
 debug: test_cases.tuple_support.nested_tuples.test_nested_singles f-stack on first store: ['s.0.0#0', 's.1.0#0', 's.2.0#0', 't.0#0']
-debug: test_cases.tuple_support.nested_tuples.test_nested_iteration f-stack entry: ['a#0', 'loop_counter%1#0']
-debug: test_cases.tuple_support.nested_tuples.test_nested_iteration f-stack on first store: ['total#0', 'loop_counter%0#0', 't.0#0']
-debug: test_cases.tuple_support.nested_tuples.NestedTuples.maybe_load_tuple_from_box f-stack entry: ['ternary_result%0.a#0']
+debug: test_cases.tuple_support.nested_tuples.test_nested_iteration f-stack entry: ['a#0', 'b#0', 'loop_counter%1#0']
+debug: test_cases.tuple_support.nested_tuples.test_nested_iteration f-stack on first store: ['total#0', 'loop_counter%0#0', 't.0#0', 't.1#0']
+debug: test_cases.tuple_support.nested_tuples.NestedTuples.is_tuple_in_box f-stack entry: []
+debug: test_cases.tuple_support.nested_tuples.NestedTuples.is_tuple_in_box f-stack on first store: ['_%0#0']
+debug: test_cases.tuple_support.nested_tuples.NestedTuples.maybe_load_tuple_from_box f-stack entry: ['ternary_result%0.a#0', 'ternary_result%0.b#0']
 debug: test_cases.tuple_support.nested_tuples.NestedTuples.maybe_load_tuple_from_box f-stack on first store: ['maybe_exists%0#0', 'maybe_value%0#0']
-debug: test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_box_or_default f-stack entry: ['ternary_result%0.a#0']
+debug: test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_box_or_default f-stack entry: ['ternary_result%0.a#0', 'ternary_result%0.b#0']
 debug: test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_box_or_default f-stack on first store: ['tmp%1#0', 'tmp%0#0', 'maybe_value%0#0']
-debug: test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_local_state_or_default f-stack entry: ['ternary_result%0.a#0']
+debug: test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_local_state_or_default f-stack entry: ['ternary_result%0.a#0', 'ternary_result%0.b#0']
 debug: test_cases.tuple_support.nested_tuples.NestedTuples.load_tuple_from_local_state_or_default f-stack on first store: ['tmp%3#0', 'tmp%2#0', 'maybe_value%0#0']
 debug: test_cases.tuple_support.nested_tuples.NestedTuples.mutate_local_tuple f-stack entry: []
 debug: test_cases.tuple_support.nested_tuples.NestedTuples.mutate_local_tuple f-stack on first store: ['twm.arr#0', 'i#0']
-debug: test_cases.tuple_support.nested_tuples.NestedTuples.test_single_evaluation_nested f-stack entry: []
+debug: test_cases.tuple_support.nested_tuples.NestedTuples.test_single_evaluation_nested f-stack entry: ['ternary_result%0.0.0#0', 'ternary_result%0.1#1', 'ternary_result%0.0.1#1']
 debug: test_cases.tuple_support.nested_tuples.NestedTuples.test_single_evaluation_nested f-stack on first store: ['awst_tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.tuple_support.nested_tuples.NestedTuples.__algopy_entrypoint_with_init() -> uint64:
 tuple_support/nested_tuples.py:179 debug: optimizing TEAL subroutine ops test_cases.tuple_support.nested_tuples.get_sender_inefficiently() -> bytes:
 tuple_support/nested_tuples.py:185 debug: optimizing TEAL subroutine ops test_cases.tuple_support.nested_tuples.simple_tup(a: uint64, b: uint64) -> uint64, uint64:

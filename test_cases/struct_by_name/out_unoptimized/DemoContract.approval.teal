@@ -4,7 +4,8 @@
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 main:
     intcblock 0 1
-    bytecblock 0x151f7c75 0x 0x01
+    bytecblock 0x 0x151f7c75 0x01
+    bytec_0 // ""
 
 main_block@0:
 
@@ -35,8 +36,10 @@ main_after_if_else@13:
     // struct_by_name/contract.py:18
     // class DemoContract(ARC4Contract):
     intc_0 // 0
+    bury 1
 
 main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__puya_arc4_router__@14:
+    dup
     return
 
 main_compare_route@6:
@@ -55,11 +58,12 @@ main_compare_route@6:
     intc_0 // 0
     uncover 2
     setbit
-    bytec_0 // 0x151f7c75
+    bytec_1 // 0x151f7c75
     swap
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__puya_arc4_router__@14
 
 main_get_three_route@5:
@@ -75,16 +79,17 @@ main_get_three_route@5:
     assert // can only call when not creating
     callsub get_three
     swap
-    bytec_1 // 0x
+    bytec_0 // 0x
     swap
     concat
     swap
     concat
-    bytec_0 // 0x151f7c75
+    bytec_1 // 0x151f7c75
     swap
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__puya_arc4_router__@14
 
 main_get_two_route@4:
@@ -100,16 +105,17 @@ main_get_two_route@4:
     assert // can only call when not creating
     callsub get_two
     swap
-    bytec_1 // 0x
+    bytec_0 // 0x
     swap
     concat
     swap
     concat
-    bytec_0 // 0x151f7c75
+    bytec_1 // 0x151f7c75
     swap
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__puya_arc4_router__@14
 
 main_get_one_route@3:
@@ -125,16 +131,17 @@ main_get_one_route@3:
     assert // can only call when not creating
     callsub get_one
     swap
-    bytec_1 // 0x
+    bytec_0 // 0x
     swap
     concat
     swap
     concat
-    bytec_0 // 0x151f7c75
+    bytec_1 // 0x151f7c75
     swap
     concat
     log
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__puya_arc4_router__@14
 
 main_bare_routing@9:
@@ -160,6 +167,7 @@ main_block@15:
 
 main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__algopy_default_create@16:
     intc_1 // 1
+    bury 1
     b main_after_inlined_test_cases.struct_by_name.contract.DemoContract.__puya_arc4_router__@14
 
 
@@ -219,6 +227,11 @@ get_three_block@0:
 
 // test_cases.struct_by_name.contract.DemoContract.compare() -> uint64:
 compare:
+    // struct_by_name/contract.py:46-47
+    // @arc4.abimethod()
+    // def compare(self) -> bool:
+    proto 0 1
+    bytec_0 // ""
 
 compare_block@0:
     // struct_by_name/contract.py:48
@@ -250,12 +263,16 @@ compare_and_contd@1:
 
 compare_bool_true@2:
     intc_1 // 1
+    frame_bury 0
 
 compare_bool_merge@4:
     // struct_by_name/contract.py:48
     // return self.get_one() == self.get_two() and self.get_two() == self.get_three()  # type: ignore[comparison-overlap]
+    frame_dig 0
+    swap
     retsub
 
 compare_bool_false@3:
     intc_0 // 0
+    frame_bury 0
     b compare_bool_merge@4

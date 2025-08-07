@@ -3,7 +3,7 @@
   "sources": [
     "../uint_overflow.py"
   ],
-  "mappings": ";;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;AAAA;;AAWK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AAG6B;;AAAmB;;;AAAnB;AAAX;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AACc;;;AAAjB;AAAP;;AAIsB;;AAAmB;;;;AAAnB;AAAZ;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AACc;;;;AAAjB;AAAP;;AAIsB;;AAAmB;;;;;;AAAnB;AAAZ;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AACc;;;;;;AAAjB;AAAP;",
+  "mappings": ";;;;;;;AAGA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;;;AAAA;;;;;AAWK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AALA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AAG6B;;AAAmB;;;AAAnB;AAAX;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AACc;;;AAAjB;AAAP;;AAIsB;;AAAmB;;;;AAAnB;AAAZ;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;;AAAA;AACc;;;;AAAjB;AAAP;;AAIsB;;AAAmB;;;;;;AAAnB;AAAZ;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;AACc;;;;;;AAAjB;AAAP;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -14,63 +14,80 @@
       "op": "intcblock 0 1"
     },
     "5": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "7": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "7": {
+    "9": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "8": {
+    "10": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "9": {
+    "11": {
       "op": "bz main_bare_routing@8",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "12": {
+    "14": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "15": {
+    "17": {
       "op": "pushbytes 0xea71ee7d // method \"test_uint8()void\"",
       "defined_out": [
         "Method(test_uint8()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_uint8()void)"
       ]
     },
-    "21": {
+    "23": {
       "op": "pushbytes 0xe31958f9 // method \"test_uint16()void\"",
       "defined_out": [
         "Method(test_uint16()void)",
@@ -78,12 +95,13 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_uint8()void)",
         "Method(test_uint16()void)"
       ]
     },
-    "27": {
+    "29": {
       "op": "pushbytes 0xc7ed8497 // method \"test_uint32()void\"",
       "defined_out": [
         "Method(test_uint16()void)",
@@ -92,392 +110,503 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_uint8()void)",
         "Method(test_uint16()void)",
         "Method(test_uint32()void)"
       ]
     },
-    "33": {
+    "35": {
       "op": "uncover 3",
       "stack_out": [
+        "tmp%0#0",
         "Method(test_uint8()void)",
         "Method(test_uint16()void)",
         "Method(test_uint32()void)",
         "tmp%2#0"
       ]
     },
-    "35": {
+    "37": {
       "op": "match main_test_uint8_route@3 main_test_uint16_route@4 main_test_uint32_route@5",
-      "stack_out": []
-    },
-    "43": {
-      "block": "main_after_if_else@12",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "44": {
+    "45": {
+      "block": "main_after_if_else@12",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ]
+    },
+    "46": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "48": {
       "block": "main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__@13",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "45": {
+    "49": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "50": {
       "block": "main_test_uint32_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "47": {
+    "52": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "NoOp"
       ]
     },
-    "48": {
+    "53": {
       "op": "==",
       "defined_out": [
         "tmp%12#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%12#0"
       ]
     },
-    "49": {
+    "54": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "50": {
+    "55": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0"
       ]
     },
-    "52": {
+    "57": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%13#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%13#0",
         "0"
       ]
     },
-    "53": {
+    "58": {
       "op": "!=",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "54": {
+    "59": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "55": {
-      "callsub": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint32",
-      "op": "callsub test_uint32"
-    },
-    "58": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "59": {
+    "60": {
+      "callsub": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint32",
+      "op": "callsub test_uint32"
+    },
+    "63": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ]
+    },
+    "64": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "66": {
       "op": "b main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__@13"
     },
-    "62": {
+    "69": {
       "block": "main_test_uint16_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "64": {
+    "71": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "65": {
+    "72": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "66": {
+    "73": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "67": {
+    "74": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "69": {
+    "76": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "70": {
+    "77": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "71": {
+    "78": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "72": {
-      "callsub": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint16",
-      "op": "callsub test_uint16"
-    },
-    "75": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "76": {
+    "79": {
+      "callsub": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint16",
+      "op": "callsub test_uint16"
+    },
+    "82": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ]
+    },
+    "83": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "85": {
       "op": "b main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__@13"
     },
-    "79": {
+    "88": {
       "block": "main_test_uint8_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "81": {
+    "90": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "82": {
+    "91": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "83": {
+    "92": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
-    },
-    "84": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0"
-      ]
-    },
-    "86": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0",
-        "0"
-      ]
-    },
-    "87": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%6#0"
-      ],
-      "stack_out": [
-        "tmp%6#0"
-      ]
-    },
-    "88": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "89": {
-      "callsub": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint8",
-      "op": "callsub test_uint8"
-    },
-    "92": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "93": {
-      "op": "b main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__@13"
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%5#0"
+      ]
+    },
+    "95": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%5#0",
+        "0"
+      ]
     },
     "96": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%6#0"
+      ]
+    },
+    "97": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "98": {
+      "callsub": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint8",
+      "op": "callsub test_uint8"
+    },
+    "101": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ]
+    },
+    "102": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "104": {
+      "op": "b main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__@13"
+    },
+    "107": {
       "block": "main_bare_routing@8",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%15#0"
-      ]
-    },
-    "98": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%15#0"
-      ],
-      "stack_out": [
-        "tmp%15#0",
-        "0"
-      ]
-    },
-    "99": {
-      "op": "swap",
-      "stack_out": [
-        "0",
-        "tmp%15#0"
-      ]
-    },
-    "100": {
-      "op": "match main___algopy_default_create@9",
-      "stack_out": []
-    },
-    "104": {
-      "block": "main_switch_case_next@11",
-      "stack_in": [],
-      "op": "b main_after_if_else@12"
-    },
-    "107": {
-      "block": "main___algopy_default_create@9",
-      "stack_in": [],
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%16#0"
-      ],
-      "stack_out": [
-        "tmp%16#0"
       ]
     },
     "109": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
-        "tmp%16#0"
+        "tmp%15#0"
       ],
       "stack_out": [
-        "tmp%16#0",
+        "tmp%0#0",
+        "tmp%15#0",
         "0"
       ]
     },
     "110": {
+      "op": "swap",
+      "stack_out": [
+        "tmp%0#0",
+        "0",
+        "tmp%15#0"
+      ]
+    },
+    "111": {
+      "op": "match main___algopy_default_create@9",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "115": {
+      "block": "main_switch_case_next@11",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "b main_after_if_else@12"
+    },
+    "118": {
+      "block": "main___algopy_default_create@9",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%16#0"
+      ]
+    },
+    "120": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%16#0",
+        "0"
+      ]
+    },
+    "121": {
       "op": "==",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "111": {
+    "122": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "112": {
-      "block": "main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__algopy_default_create@15",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "113": {
+    "123": {
+      "block": "main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__algopy_default_create@15",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__%0#0"
+      ]
+    },
+    "124": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "126": {
       "op": "b main_after_inlined_test_cases.arc4_types.uint_overflow.UIntOverflow.__puya_arc4_router__@13"
     },
-    "116": {
+    "129": {
       "subroutine": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint8",
       "params": {},
       "block": "test_uint8_block@0",
@@ -490,7 +619,7 @@
         "tmp%0#0"
       ]
     },
-    "118": {
+    "131": {
       "op": "pushint 256 // 256",
       "defined_out": [
         "256",
@@ -501,7 +630,7 @@
         "256"
       ]
     },
-    "121": {
+    "134": {
       "op": "+",
       "defined_out": [
         "tmp%1#0"
@@ -510,7 +639,7 @@
         "tmp%1#0"
       ]
     },
-    "122": {
+    "135": {
       "op": "itob",
       "defined_out": [
         "aggregate%val_as_bytes%0#0"
@@ -519,7 +648,7 @@
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "123": {
+    "136": {
       "op": "dup",
       "defined_out": [
         "aggregate%val_as_bytes%0#0",
@@ -530,7 +659,7 @@
         "aggregate%val_as_bytes%0#0 (copy)"
       ]
     },
-    "124": {
+    "137": {
       "op": "bitlen",
       "defined_out": [
         "aggregate%bitlen%0#0",
@@ -541,7 +670,7 @@
         "aggregate%bitlen%0#0"
       ]
     },
-    "125": {
+    "138": {
       "op": "pushint 8 // 8",
       "defined_out": [
         "8",
@@ -554,7 +683,7 @@
         "8"
       ]
     },
-    "127": {
+    "140": {
       "op": "<=",
       "defined_out": [
         "aggregate%no_overflow%0#0",
@@ -565,14 +694,14 @@
         "aggregate%no_overflow%0#0"
       ]
     },
-    "128": {
+    "141": {
       "error": "overflow",
       "op": "assert // overflow",
       "stack_out": [
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "129": {
+    "142": {
       "op": "pushint 7 // 7",
       "defined_out": [
         "7",
@@ -583,7 +712,7 @@
         "7"
       ]
     },
-    "131": {
+    "144": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -596,7 +725,7 @@
         "1"
       ]
     },
-    "132": {
+    "145": {
       "op": "extract3",
       "defined_out": [
         "too_big#0"
@@ -605,7 +734,7 @@
         "too_big#0"
       ]
     },
-    "133": {
+    "146": {
       "op": "pushbytes 0x01",
       "defined_out": [
         "0x01",
@@ -616,7 +745,7 @@
         "0x01"
       ]
     },
-    "136": {
+    "149": {
       "op": "!=",
       "defined_out": [
         "tmp%3#0"
@@ -625,16 +754,16 @@
         "tmp%3#0"
       ]
     },
-    "137": {
+    "150": {
       "error": "this should not happen",
       "op": "assert // this should not happen",
       "stack_out": []
     },
-    "138": {
+    "151": {
       "retsub": true,
       "op": "retsub"
     },
-    "139": {
+    "152": {
       "subroutine": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint16",
       "params": {},
       "block": "test_uint16_block@0",
@@ -647,7 +776,7 @@
         "tmp%0#0"
       ]
     },
-    "141": {
+    "154": {
       "op": "pushint 65536 // 65536",
       "defined_out": [
         "65536",
@@ -658,7 +787,7 @@
         "65536"
       ]
     },
-    "145": {
+    "158": {
       "op": "+",
       "defined_out": [
         "tmp%1#0"
@@ -667,7 +796,7 @@
         "tmp%1#0"
       ]
     },
-    "146": {
+    "159": {
       "op": "itob",
       "defined_out": [
         "aggregate%val_as_bytes%0#0"
@@ -676,7 +805,7 @@
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "147": {
+    "160": {
       "op": "dup",
       "defined_out": [
         "aggregate%val_as_bytes%0#0",
@@ -687,7 +816,7 @@
         "aggregate%val_as_bytes%0#0 (copy)"
       ]
     },
-    "148": {
+    "161": {
       "op": "bitlen",
       "defined_out": [
         "aggregate%bitlen%0#0",
@@ -698,7 +827,7 @@
         "aggregate%bitlen%0#0"
       ]
     },
-    "149": {
+    "162": {
       "op": "pushint 16 // 16",
       "defined_out": [
         "16",
@@ -711,7 +840,7 @@
         "16"
       ]
     },
-    "151": {
+    "164": {
       "op": "<=",
       "defined_out": [
         "aggregate%no_overflow%0#0",
@@ -722,14 +851,14 @@
         "aggregate%no_overflow%0#0"
       ]
     },
-    "152": {
+    "165": {
       "error": "overflow",
       "op": "assert // overflow",
       "stack_out": [
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "153": {
+    "166": {
       "op": "pushint 6 // 6",
       "defined_out": [
         "6",
@@ -740,7 +869,7 @@
         "6"
       ]
     },
-    "155": {
+    "168": {
       "op": "pushint 2 // 2",
       "defined_out": [
         "2",
@@ -753,7 +882,7 @@
         "2"
       ]
     },
-    "157": {
+    "170": {
       "op": "extract3",
       "defined_out": [
         "too_big#0"
@@ -762,7 +891,7 @@
         "too_big#0"
       ]
     },
-    "158": {
+    "171": {
       "op": "pushbytes 0x0001",
       "defined_out": [
         "0x0001",
@@ -773,7 +902,7 @@
         "0x0001"
       ]
     },
-    "162": {
+    "175": {
       "op": "!=",
       "defined_out": [
         "tmp%3#0"
@@ -782,16 +911,16 @@
         "tmp%3#0"
       ]
     },
-    "163": {
+    "176": {
       "error": "this should not happen",
       "op": "assert // this should not happen",
       "stack_out": []
     },
-    "164": {
+    "177": {
       "retsub": true,
       "op": "retsub"
     },
-    "165": {
+    "178": {
       "subroutine": "test_cases.arc4_types.uint_overflow.UIntOverflow.test_uint32",
       "params": {},
       "block": "test_uint32_block@0",
@@ -804,7 +933,7 @@
         "tmp%0#0"
       ]
     },
-    "167": {
+    "180": {
       "op": "pushint 4294967296 // 4294967296",
       "defined_out": [
         "4294967296",
@@ -815,7 +944,7 @@
         "4294967296"
       ]
     },
-    "173": {
+    "186": {
       "op": "+",
       "defined_out": [
         "tmp%1#0"
@@ -824,7 +953,7 @@
         "tmp%1#0"
       ]
     },
-    "174": {
+    "187": {
       "op": "itob",
       "defined_out": [
         "aggregate%val_as_bytes%0#0"
@@ -833,7 +962,7 @@
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "175": {
+    "188": {
       "op": "dup",
       "defined_out": [
         "aggregate%val_as_bytes%0#0",
@@ -844,7 +973,7 @@
         "aggregate%val_as_bytes%0#0 (copy)"
       ]
     },
-    "176": {
+    "189": {
       "op": "bitlen",
       "defined_out": [
         "aggregate%bitlen%0#0",
@@ -855,7 +984,7 @@
         "aggregate%bitlen%0#0"
       ]
     },
-    "177": {
+    "190": {
       "op": "pushint 32 // 32",
       "defined_out": [
         "32",
@@ -868,7 +997,7 @@
         "32"
       ]
     },
-    "179": {
+    "192": {
       "op": "<=",
       "defined_out": [
         "aggregate%no_overflow%0#0",
@@ -879,14 +1008,14 @@
         "aggregate%no_overflow%0#0"
       ]
     },
-    "180": {
+    "193": {
       "error": "overflow",
       "op": "assert // overflow",
       "stack_out": [
         "aggregate%val_as_bytes%0#0"
       ]
     },
-    "181": {
+    "194": {
       "op": "pushint 4 // 4",
       "defined_out": [
         "4",
@@ -897,7 +1026,7 @@
         "4"
       ]
     },
-    "183": {
+    "196": {
       "op": "dup",
       "stack_out": [
         "aggregate%val_as_bytes%0#0",
@@ -905,7 +1034,7 @@
         "4"
       ]
     },
-    "184": {
+    "197": {
       "op": "extract3",
       "defined_out": [
         "too_big#0"
@@ -914,7 +1043,7 @@
         "too_big#0"
       ]
     },
-    "185": {
+    "198": {
       "op": "pushbytes 0x00000001",
       "defined_out": [
         "0x00000001",
@@ -925,7 +1054,7 @@
         "0x00000001"
       ]
     },
-    "191": {
+    "204": {
       "op": "!=",
       "defined_out": [
         "tmp%3#0"
@@ -934,12 +1063,12 @@
         "tmp%3#0"
       ]
     },
-    "192": {
+    "205": {
       "error": "this should not happen",
       "op": "assert // this should not happen",
       "stack_out": []
     },
-    "193": {
+    "206": {
       "retsub": true,
       "op": "retsub"
     }

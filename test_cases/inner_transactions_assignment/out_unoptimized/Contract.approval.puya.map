@@ -3,7 +3,7 @@
   "sources": [
     "../contract.py"
   ],
-  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAUA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;AAkBK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAjBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;AAiEA;;;AAEI;;AAAA;AAlEJ;;;AAQqC;;AAC7B;;AAAA;;AAEA;AAEc;AAL0C;;;AAAR;;;;;AAAzC;;;AAAA;;;AAK8B;AAP3B;;;AADD;;;AADM;;;AADD;;;;AADP;;;AAAA;;;AAWoC;AALpC;;;AAAyC;;;;;;;AAElC;;;AAFP;;;AAK0C;AAL1C;;;AAAyC;;;;;;;AAIlC;;;;AAJP;;;AAKO;;;;;;;;AACgB;AAAvB;AAAP;AAC8B;AAAvB;AAAP;;AAER;;;;;;AAQqC;;AAAA;;AAC7B;;AAEA;AAGS;;AAAL;;;AAAA;AACA;AAPoD;;;AAAR;;;;;AAAzC;;;AAAA;;;AAOoB;AATjB;;;AADD;;;AADM;;;AADD;;;;AADP;;;AAAA;;;AAa0B;AAP1B;;;AAAyC;;;;;;;AAElC;;;AAFP;;;AAOgC;AAPhC;;;AAAyC;;;;;;;AAIlC;;;;AAJP;;;AAOH;AACK;;AAAL;;;AAHJ;;AAAA;AAAA;;AAAA;;AAAA;AAAA;;AAAA;;;;;;;;;;;;;;;;;;AAK0B;;AAAnB;AAAP;AACO;AAA2B;AAA3B;AAAP;AACO;;AAA2B;AAA3B;AAAP;AACO;;AAAmB;;AAAnB;AAAP;;;;;AAOQ;;AAAL;;;AAAyB;;AAAzB;AAAX;;;AAEqB;;AAAL;;;AAAA;;AACA;AAvBgD;;;AAAR;;;;;;;AAAzC;;;AAAA;;;AAuBwB;AAzBrB;;;AAkBI;;;;AApBC;;;AADD;;;;AADP;;;AAAA;;;AA6B8B;AAvB9B;;;AAAyC;;;;;;;AAkBlC;;;;AAlBP;;;AAuBC;AACK;;AAAL;;;AAHJ;;AAAA;;AAAA;;;;;;;;;;;AAKG;;AAAmB;;AAAnB;AAAP;AACO;;AAAA;AAA2B;;AAA3B;AAAP;AACO;;AAAA;AAA2B;;AAA3B;AAAP;AACO;;AAAmB;;AAAnB;AAAP;;;;;;;;;;AAI4B;AAArB;AAAP;AAC4B;AAArB;AAAP;AAC+B;;AAAxB;AAAP;AAC+B;;AAAxB;AAAP;",
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAUA;;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;;;;;;AAAA;;;;;;AAAA;;AAAA;;;;;;AAAA;;;;;AAkBK;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AAjBA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;;;AADL;;AAAA;AAAA;AAAA;;;;;;;;;;;;;;;;;;AAiEA;;;AAEI;;AAAA;AAlEJ;;;AAQqC;;AAC7B;;AAAA;;AAEA;AAEc;AAL0C;;;AAAR;;;;;AAAzC;;;AAAA;;;AAK8B;AAP3B;;;AADD;;;AADM;;;AADD;;;;AADP;;;AAAA;;;AAWoC;AALpC;;;AAAyC;;;;;;;AAElC;;;AAFP;;;AAK0C;AAL1C;;;AAAyC;;;;;;;AAIlC;;;;AAJP;;;AAKO;;;;;;;;AACgB;AAAvB;AAAP;AAC8B;AAAvB;AAAP;;AAER;;;;;;AAQqC;;AAAA;;AAC7B;;AAEA;AAGS;;AAAL;;;AAAA;AACA;AAPoD;;;AAAR;;;;;AAAzC;;;AAAA;;;AAOoB;AATjB;;;AADD;;;AADM;;;AADD;;;;AADP;;;AAAA;;;AAa0B;AAP1B;;;AAAyC;;;;;;;AAElC;;;AAFP;;;AAOgC;AAPhC;;;AAAyC;;;;;;;AAIlC;;;;AAJP;;;AAOH;AACK;;AAAL;;;AAHJ;;AAAA;AAAA;;AAAA;;AAAA;AAAA;;AAAA;;;;;;;;;;;;;;;;;;AAK0B;;AAAnB;AAAP;AACO;AAA2B;AAA3B;AAAP;AACO;;AAA2B;AAA3B;AAAP;AACO;;AAAmB;;AAAnB;AAAP;;;;;AAOQ;;AAAL;;;AAAyB;;AAAzB;AAAX;;;AAEqB;;AAAL;;;AAAA;;AACA;AAvBgD;;;AAAR;;;;;;;AAAzC;;;AAAA;;;AAuBwB;AAzBrB;;;AAkBI;;;;AApBC;;;AADD;;;;AADP;;;AAAA;;;AA6B8B;AAvB9B;;;AAAyC;;;;;;;AAkBlC;;;;AAlBP;;;AAuBC;AACK;;AAAL;;;AAHJ;;AAAA;;AAAA;;;;;;;;;;;AAKG;;AAAmB;;AAAnB;AAAP;AACO;;AAAA;AAA2B;;AAA3B;AAAP;AACO;;AAAA;AAA2B;;AAA3B;AAAP;AACO;;AAAmB;;AAAnB;AAAP;;;;;;;;;;AAI4B;AAArB;AAAP;AAC4B;AAArB;AAAP;AAC+B;;AAAxB;AAAP;AAC+B;;AAAxB;AAAP;",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -17,63 +17,80 @@
       "op": "bytecblock 0x61636667 0x70617932 \"pay1\" \"TEST\" \"TST\" 0x6163666732 0x70617935 \"pay3\" 0x6869 0x7468657265 0x6d61796265 0x686932 0x746865726532"
     },
     "74": {
+      "op": "pushbytes \"\"",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "76": {
       "block": "main_block@1",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "76": {
+    "78": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "77": {
+    "79": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "78": {
+    "80": {
       "op": "bz main_bare_routing@7",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "81": {
+    "83": {
       "block": "main_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "84": {
+    "86": {
       "op": "pushbytes 0xe46d9019 // method \"test_itxn_slice()void\"",
       "defined_out": [
         "Method(test_itxn_slice()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_itxn_slice()void)"
       ]
     },
-    "90": {
+    "92": {
       "op": "pushbytes 0xf883853e // method \"test_itxn_nested()void\"",
       "defined_out": [
         "Method(test_itxn_nested()void)",
@@ -81,304 +98,395 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%2#0",
         "Method(test_itxn_slice()void)",
         "Method(test_itxn_nested()void)"
       ]
     },
-    "96": {
+    "98": {
       "op": "uncover 2",
       "stack_out": [
+        "tmp%0#0",
         "Method(test_itxn_slice()void)",
         "Method(test_itxn_nested()void)",
         "tmp%2#0"
       ]
     },
-    "98": {
+    "100": {
       "op": "match main_test_itxn_slice_route@3 main_test_itxn_nested_route@4",
-      "stack_out": []
-    },
-    "104": {
-      "block": "main_after_if_else@11",
-      "stack_in": [],
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "105": {
+    "106": {
+      "block": "main_after_if_else@11",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "107": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "109": {
       "block": "main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12",
       "stack_in": [
         "tmp%0#0"
       ],
-      "op": "return",
-      "defined_out": [],
-      "stack_out": []
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0"
+      ]
     },
-    "106": {
+    "110": {
+      "op": "return",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "111": {
       "block": "main_test_itxn_nested_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "108": {
+    "113": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "109": {
+    "114": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "110": {
+    "115": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "111": {
+    "116": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0"
       ]
     },
-    "113": {
+    "118": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%9#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%9#0",
         "0"
       ]
     },
-    "114": {
+    "119": {
       "op": "!=",
       "defined_out": [
         "tmp%10#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%10#0"
       ]
     },
-    "115": {
+    "120": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "116": {
-      "callsub": "test_cases.inner_transactions_assignment.contract.Contract.test_itxn_nested",
-      "op": "callsub test_itxn_nested"
-    },
-    "119": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "120": {
+    "121": {
+      "callsub": "test_cases.inner_transactions_assignment.contract.Contract.test_itxn_nested",
+      "op": "callsub test_itxn_nested"
+    },
+    "124": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "125": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "127": {
       "op": "b main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12"
     },
-    "123": {
+    "130": {
       "block": "main_test_itxn_slice_route@3",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0"
       ]
     },
-    "125": {
+    "132": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%3#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%3#0",
         "NoOp"
       ]
     },
-    "126": {
+    "133": {
       "op": "==",
       "defined_out": [
         "tmp%4#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%4#0"
       ]
     },
-    "127": {
+    "134": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "tmp%0#0"
+      ]
     },
-    "128": {
+    "135": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0"
       ]
     },
-    "130": {
+    "137": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%5#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%5#0",
         "0"
       ]
     },
-    "131": {
+    "138": {
       "op": "!=",
       "defined_out": [
         "tmp%6#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%6#0"
       ]
     },
-    "132": {
+    "139": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "133": {
-      "callsub": "test_cases.inner_transactions_assignment.contract.Contract.test_itxn_slice",
-      "op": "callsub test_itxn_slice"
-    },
-    "136": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
         "tmp%0#0"
       ]
     },
-    "137": {
+    "140": {
+      "callsub": "test_cases.inner_transactions_assignment.contract.Contract.test_itxn_slice",
+      "op": "callsub test_itxn_slice"
+    },
+    "143": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "144": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "146": {
       "op": "b main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12"
     },
-    "140": {
+    "149": {
       "block": "main_bare_routing@7",
-      "stack_in": [],
+      "stack_in": [
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0"
       ]
     },
-    "142": {
+    "151": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%11#0"
       ],
       "stack_out": [
+        "tmp%0#0",
         "tmp%11#0",
         "0"
       ]
     },
-    "143": {
+    "152": {
       "op": "swap",
       "stack_out": [
+        "tmp%0#0",
         "0",
         "tmp%11#0"
       ]
     },
-    "144": {
-      "op": "match main___algopy_default_create@8",
-      "stack_out": []
-    },
-    "148": {
-      "block": "main_switch_case_next@10",
-      "stack_in": [],
-      "op": "b main_after_if_else@11"
-    },
-    "151": {
-      "block": "main___algopy_default_create@8",
-      "stack_in": [],
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "tmp%12#0"
-      ]
-    },
     "153": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "tmp%12#0",
-        "0"
-      ]
-    },
-    "154": {
-      "op": "==",
-      "defined_out": [
-        "tmp%13#0"
-      ],
-      "stack_out": [
-        "tmp%13#0"
-      ]
-    },
-    "155": {
-      "error": "can only call when creating",
-      "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "156": {
-      "block": "main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__algopy_default_create@14",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
+      "op": "match main___algopy_default_create@8",
       "stack_out": [
         "tmp%0#0"
       ]
     },
     "157": {
-      "op": "b main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12"
+      "block": "main_switch_case_next@10",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "b main_after_if_else@11"
     },
     "160": {
+      "block": "main___algopy_default_create@8",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%12#0"
+      ]
+    },
+    "162": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%12#0",
+        "0"
+      ]
+    },
+    "163": {
+      "op": "==",
+      "defined_out": [
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%13#0"
+      ]
+    },
+    "164": {
+      "error": "can only call when creating",
+      "op": "assert // can only call when creating",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "165": {
+      "block": "main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__algopy_default_create@14",
+      "stack_in": [
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__%0#0"
+      ]
+    },
+    "166": {
+      "op": "bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "168": {
+      "op": "b main_after_inlined_test_cases.inner_transactions_assignment.contract.Contract.__puya_arc4_router__@12"
+    },
+    "171": {
       "subroutine": "test_cases.inner_transactions_assignment.contract.echo",
       "params": {
         "value#0": "bytes"
@@ -387,7 +495,7 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "163": {
+    "174": {
       "block": "echo_block@0",
       "stack_in": [],
       "op": "frame_dig -1",
@@ -398,18 +506,18 @@
         "value#0 (copy)"
       ]
     },
-    "165": {
+    "176": {
       "retsub": true,
       "op": "retsub"
     },
-    "166": {
+    "177": {
       "subroutine": "test_cases.inner_transactions_assignment.contract.Contract.test_itxn_slice",
       "params": {},
       "block": "test_itxn_slice",
       "stack_in": [],
       "op": "proto 0 0"
     },
-    "169": {
+    "180": {
       "block": "test_itxn_slice_block@0",
       "stack_in": [],
       "op": "txn Sender",
@@ -420,37 +528,36 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "171": {
+    "182": {
       "op": "dupn 2",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0",
+        "pay2%%param_Receiver_idx_0#0 (copy)"
       ],
       "stack_out": [
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0 (copy)"
       ]
     },
-    "173": {
+    "184": {
       "op": "cover 2",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay1%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ]
     },
-    "175": {
+    "186": {
       "op": "swap",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -458,16 +565,15 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "176": {
+    "187": {
       "op": "itxn_begin"
     },
-    "177": {
+    "188": {
       "op": "bytec_2 // \"pay1\"",
       "defined_out": [
         "\"pay1\"",
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -476,7 +582,7 @@
         "\"pay1\""
       ]
     },
-    "178": {
+    "189": {
       "op": "itxn_field Note",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -484,7 +590,7 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "180": {
+    "191": {
       "op": "intc_0 // 0",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -493,7 +599,7 @@
         "0"
       ]
     },
-    "181": {
+    "192": {
       "op": "itxn_field Amount",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -501,19 +607,18 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "183": {
+    "194": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "185": {
+    "196": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -521,14 +626,14 @@
         "pay"
       ]
     },
-    "186": {
+    "197": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "188": {
+    "199": {
       "op": "intc_0 // 0",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -536,14 +641,14 @@
         "0"
       ]
     },
-    "189": {
+    "200": {
       "op": "itxn_field Fee",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "191": {
+    "202": {
       "block": "test_itxn_slice_next_txn@1",
       "stack_in": [
         "pay2%%param_Receiver_idx_0#0",
@@ -551,7 +656,7 @@
       ],
       "op": "itxn_next"
     },
-    "192": {
+    "203": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -562,14 +667,14 @@
         "1"
       ]
     },
-    "193": {
+    "204": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "195": {
+    "206": {
       "op": "bytec_0 // \"acfg\"",
       "defined_out": [
         "\"acfg\""
@@ -580,14 +685,14 @@
         "\"acfg\""
       ]
     },
-    "196": {
+    "207": {
       "op": "itxn_field Note",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "198": {
+    "209": {
       "op": "bytec_3 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -598,14 +703,14 @@
         "\"TEST\""
       ]
     },
-    "199": {
+    "210": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "201": {
+    "212": {
       "op": "bytec 4 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -616,14 +721,14 @@
         "\"TST\""
       ]
     },
-    "203": {
+    "214": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "205": {
+    "216": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -634,14 +739,14 @@
         "acfg"
       ]
     },
-    "206": {
+    "217": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "208": {
+    "219": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -652,14 +757,14 @@
         "0"
       ]
     },
-    "209": {
+    "220": {
       "op": "itxn_field Fee",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "211": {
+    "222": {
       "block": "test_itxn_slice_next_txn@2",
       "stack_in": [
         "pay2%%param_Receiver_idx_0#0",
@@ -667,7 +772,7 @@
       ],
       "op": "itxn_next"
     },
-    "212": {
+    "223": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay"
@@ -678,14 +783,14 @@
         "pay"
       ]
     },
-    "213": {
+    "224": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "215": {
+    "226": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -696,14 +801,14 @@
         "0"
       ]
     },
-    "216": {
+    "227": {
       "op": "itxn_field Amount",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "218": {
+    "229": {
       "op": "frame_dig 0",
       "defined_out": [
         "pay2%%param_Receiver_idx_0#0"
@@ -714,14 +819,14 @@
         "pay2%%param_Receiver_idx_0#0"
       ]
     },
-    "220": {
+    "231": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "222": {
+    "233": {
       "op": "bytec_1 // \"pay2\"",
       "defined_out": [
         "\"pay2\"",
@@ -733,14 +838,14 @@
         "\"pay2\""
       ]
     },
-    "223": {
+    "234": {
       "op": "itxn_field Note",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "225": {
+    "236": {
       "op": "intc_0 // 0",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -748,14 +853,14 @@
         "0"
       ]
     },
-    "226": {
+    "237": {
       "op": "itxn_field Fee",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "228": {
+    "239": {
       "block": "test_itxn_slice_next_txn@3",
       "stack_in": [
         "pay2%%param_Receiver_idx_0#0",
@@ -763,7 +868,7 @@
       ],
       "op": "itxn_next"
     },
-    "229": {
+    "240": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay"
@@ -774,14 +879,14 @@
         "pay"
       ]
     },
-    "230": {
+    "241": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "232": {
+    "243": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -792,14 +897,14 @@
         "0"
       ]
     },
-    "233": {
+    "244": {
       "op": "itxn_field Amount",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "235": {
+    "246": {
       "op": "frame_dig 1",
       "defined_out": [
         "pay3%%param_Receiver_idx_0#0"
@@ -810,14 +915,14 @@
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "237": {
+    "248": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "239": {
+    "250": {
       "op": "bytec 7 // \"pay3\"",
       "defined_out": [
         "\"pay3\"",
@@ -829,14 +934,14 @@
         "\"pay3\""
       ]
     },
-    "241": {
+    "252": {
       "op": "itxn_field Note",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "243": {
+    "254": {
       "op": "intc_0 // 0",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -844,14 +949,14 @@
         "0"
       ]
     },
-    "244": {
+    "255": {
       "op": "itxn_field Fee",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "246": {
+    "257": {
       "block": "test_itxn_slice_next_txn@4",
       "stack_in": [
         "pay2%%param_Receiver_idx_0#0",
@@ -859,7 +964,7 @@
       ],
       "op": "itxn_submit"
     },
-    "247": {
+    "258": {
       "op": "gitxn 1 Note",
       "defined_out": [
         "sliced_txns.0.Note#0"
@@ -870,7 +975,7 @@
         "sliced_txns.0.Note#0"
       ]
     },
-    "250": {
+    "261": {
       "op": "gitxn 2 Note",
       "defined_out": [
         "sliced_txns.0.Note#0",
@@ -883,7 +988,7 @@
         "sliced_txns.1.Note#0"
       ]
     },
-    "253": {
+    "264": {
       "op": "swap",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -892,7 +997,7 @@
         "sliced_txns.0.Note#0"
       ]
     },
-    "254": {
+    "265": {
       "op": "bytec_0 // 0x61636667",
       "defined_out": [
         "0x61636667",
@@ -907,7 +1012,7 @@
         "0x61636667"
       ]
     },
-    "255": {
+    "266": {
       "op": "==",
       "defined_out": [
         "sliced_txns.1.Note#0",
@@ -920,7 +1025,7 @@
         "tmp%0#0"
       ]
     },
-    "256": {
+    "267": {
       "op": "assert",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
@@ -928,7 +1033,7 @@
         "sliced_txns.1.Note#0"
       ]
     },
-    "257": {
+    "268": {
       "op": "bytec_1 // 0x70617932",
       "defined_out": [
         "0x70617932",
@@ -941,7 +1046,7 @@
         "0x70617932"
       ]
     },
-    "258": {
+    "269": {
       "op": "==",
       "defined_out": [
         "tmp%1#0"
@@ -952,31 +1057,31 @@
         "tmp%1#0"
       ]
     },
-    "259": {
+    "270": {
       "op": "assert",
       "stack_out": [
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "260": {
+    "271": {
       "retsub": true,
       "op": "retsub"
     },
-    "261": {
+    "272": {
       "subroutine": "test_cases.inner_transactions_assignment.contract.Contract.test_itxn_nested",
       "params": {},
       "block": "test_itxn_nested",
       "stack_in": [],
       "op": "proto 0 0"
     },
-    "264": {
+    "275": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0"
       ]
     },
-    "265": {
+    "276": {
       "op": "dupn 6",
       "stack_out": [
         "nested_tuple.0#0",
@@ -988,7 +1093,7 @@
         "tmp%8#0"
       ]
     },
-    "267": {
+    "278": {
       "block": "test_itxn_nested_block@0",
       "stack_in": [
         "nested_tuple.0#0",
@@ -1014,11 +1119,12 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "269": {
+    "280": {
       "op": "dupn 3",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0",
+        "pay2%%param_Receiver_idx_0#0 (copy)"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -1031,15 +1137,14 @@
         "pay1%%param_Receiver_idx_0#0",
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0 (copy)"
       ]
     },
-    "271": {
+    "282": {
       "op": "cover 2",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -1052,15 +1157,14 @@
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
         "pay1%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ]
     },
-    "273": {
+    "284": {
       "op": "swap",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -1076,13 +1180,12 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "274": {
+    "285": {
       "op": "bytec 8 // 0x6869",
       "defined_out": [
         "0x6869",
         "pay1%%param_Receiver_idx_0#0",
-        "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0"
+        "pay2%%param_Receiver_idx_0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -1099,13 +1202,12 @@
         "0x6869"
       ]
     },
-    "276": {
+    "287": {
       "callsub": "test_cases.inner_transactions_assignment.contract.echo",
       "op": "callsub echo",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -1123,12 +1225,11 @@
         "tmp%0#0"
       ]
     },
-    "279": {
+    "290": {
       "op": "swap",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -1146,16 +1247,15 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "280": {
+    "291": {
       "op": "itxn_begin"
     },
-    "281": {
+    "292": {
       "op": "bytec_2 // \"pay1\"",
       "defined_out": [
         "\"pay1\"",
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -1174,7 +1274,7 @@
         "\"pay1\""
       ]
     },
-    "282": {
+    "293": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1191,7 +1291,7 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "284": {
+    "295": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1209,7 +1309,7 @@
         "0"
       ]
     },
-    "285": {
+    "296": {
       "op": "itxn_field Amount",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1226,7 +1326,7 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "287": {
+    "298": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1242,13 +1342,12 @@
         "tmp%0#0"
       ]
     },
-    "289": {
+    "300": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay",
         "pay1%%param_Receiver_idx_0#0",
         "pay2%%param_Receiver_idx_0#0",
-        "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0"
       ],
       "stack_out": [
@@ -1266,7 +1365,7 @@
         "pay"
       ]
     },
-    "290": {
+    "301": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1282,7 +1381,7 @@
         "tmp%0#0"
       ]
     },
-    "292": {
+    "303": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1299,7 +1398,7 @@
         "0"
       ]
     },
-    "293": {
+    "304": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1315,7 +1414,7 @@
         "tmp%0#0"
       ]
     },
-    "295": {
+    "306": {
       "block": "test_itxn_nested_next_txn@1",
       "stack_in": [
         "nested_tuple.0#0",
@@ -1332,7 +1431,7 @@
       ],
       "op": "itxn_next"
     },
-    "296": {
+    "307": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -1352,7 +1451,7 @@
         "1"
       ]
     },
-    "297": {
+    "308": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1368,7 +1467,7 @@
         "tmp%0#0"
       ]
     },
-    "299": {
+    "310": {
       "op": "bytec_0 // \"acfg\"",
       "defined_out": [
         "\"acfg\""
@@ -1388,7 +1487,7 @@
         "\"acfg\""
       ]
     },
-    "300": {
+    "311": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1404,7 +1503,7 @@
         "tmp%0#0"
       ]
     },
-    "302": {
+    "313": {
       "op": "bytec_3 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -1424,7 +1523,7 @@
         "\"TEST\""
       ]
     },
-    "303": {
+    "314": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1440,7 +1539,7 @@
         "tmp%0#0"
       ]
     },
-    "305": {
+    "316": {
       "op": "bytec 4 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -1460,7 +1559,7 @@
         "\"TST\""
       ]
     },
-    "307": {
+    "318": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1476,7 +1575,7 @@
         "tmp%0#0"
       ]
     },
-    "309": {
+    "320": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -1496,7 +1595,7 @@
         "acfg"
       ]
     },
-    "310": {
+    "321": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1512,7 +1611,7 @@
         "tmp%0#0"
       ]
     },
-    "312": {
+    "323": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1532,7 +1631,7 @@
         "0"
       ]
     },
-    "313": {
+    "324": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1548,7 +1647,7 @@
         "tmp%0#0"
       ]
     },
-    "315": {
+    "326": {
       "block": "test_itxn_nested_next_txn@2",
       "stack_in": [
         "nested_tuple.0#0",
@@ -1565,7 +1664,7 @@
       ],
       "op": "itxn_next"
     },
-    "316": {
+    "327": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay"
@@ -1585,7 +1684,7 @@
         "pay"
       ]
     },
-    "317": {
+    "328": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1601,7 +1700,7 @@
         "tmp%0#0"
       ]
     },
-    "319": {
+    "330": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1621,7 +1720,7 @@
         "0"
       ]
     },
-    "320": {
+    "331": {
       "op": "itxn_field Amount",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1637,7 +1736,7 @@
         "tmp%0#0"
       ]
     },
-    "322": {
+    "333": {
       "op": "frame_dig 8",
       "defined_out": [
         "pay2%%param_Receiver_idx_0#0"
@@ -1657,7 +1756,7 @@
         "pay2%%param_Receiver_idx_0#0"
       ]
     },
-    "324": {
+    "335": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1673,7 +1772,7 @@
         "tmp%0#0"
       ]
     },
-    "326": {
+    "337": {
       "op": "bytec_1 // \"pay2\"",
       "defined_out": [
         "\"pay2\"",
@@ -1694,7 +1793,7 @@
         "\"pay2\""
       ]
     },
-    "327": {
+    "338": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1710,7 +1809,7 @@
         "tmp%0#0"
       ]
     },
-    "329": {
+    "340": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1727,7 +1826,7 @@
         "0"
       ]
     },
-    "330": {
+    "341": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1743,7 +1842,7 @@
         "tmp%0#0"
       ]
     },
-    "332": {
+    "343": {
       "block": "test_itxn_nested_next_txn@3",
       "stack_in": [
         "nested_tuple.0#0",
@@ -1760,7 +1859,7 @@
       ],
       "op": "itxn_next"
     },
-    "333": {
+    "344": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay"
@@ -1780,7 +1879,7 @@
         "pay"
       ]
     },
-    "334": {
+    "345": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1796,7 +1895,7 @@
         "tmp%0#0"
       ]
     },
-    "336": {
+    "347": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -1816,7 +1915,7 @@
         "0"
       ]
     },
-    "337": {
+    "348": {
       "op": "itxn_field Amount",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1832,7 +1931,7 @@
         "tmp%0#0"
       ]
     },
-    "339": {
+    "350": {
       "op": "frame_dig 9",
       "defined_out": [
         "pay3%%param_Receiver_idx_0#0"
@@ -1852,7 +1951,7 @@
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "341": {
+    "352": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1868,7 +1967,7 @@
         "tmp%0#0"
       ]
     },
-    "343": {
+    "354": {
       "op": "bytec 7 // \"pay3\"",
       "defined_out": [
         "\"pay3\"",
@@ -1889,7 +1988,7 @@
         "\"pay3\""
       ]
     },
-    "345": {
+    "356": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1905,7 +2004,7 @@
         "tmp%0#0"
       ]
     },
-    "347": {
+    "358": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1922,7 +2021,7 @@
         "0"
       ]
     },
-    "348": {
+    "359": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -1938,7 +2037,7 @@
         "tmp%0#0"
       ]
     },
-    "350": {
+    "361": {
       "block": "test_itxn_nested_next_txn@4",
       "stack_in": [
         "nested_tuple.0#0",
@@ -1955,7 +2054,7 @@
       ],
       "op": "itxn_submit"
     },
-    "351": {
+    "362": {
       "op": "bytec 9 // 0x7468657265",
       "defined_out": [
         "0x7468657265"
@@ -1975,7 +2074,7 @@
         "0x7468657265"
       ]
     },
-    "353": {
+    "364": {
       "callsub": "test_cases.inner_transactions_assignment.contract.echo",
       "op": "callsub echo",
       "defined_out": [
@@ -1996,10 +2095,10 @@
         "tmp%1#0"
       ]
     },
-    "356": {
+    "367": {
       "op": "frame_dig 10",
       "defined_out": [
-        "nested_tuple.0#0",
+        "tmp%0#0",
         "tmp%1#0"
       ],
       "stack_out": [
@@ -2015,11 +2114,16 @@
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
         "tmp%1#0",
-        "nested_tuple.0#0"
+        "tmp%0#0"
       ]
     },
-    "358": {
+    "369": {
       "op": "dup",
+      "defined_out": [
+        "nested_tuple.0#0 (copy)",
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2033,12 +2137,18 @@
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
         "tmp%1#0",
-        "nested_tuple.0#0",
+        "nested_tuple.0#0 (copy)",
         "nested_tuple.0#0 (copy)"
       ]
     },
-    "359": {
+    "370": {
       "op": "cover 2",
+      "defined_out": [
+        "nested_tuple.0#0",
+        "nested_tuple.0#0 (copy)",
+        "tmp%0#0",
+        "tmp%1#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2053,14 +2163,15 @@
         "tmp%0#0",
         "nested_tuple.0#0",
         "tmp%1#0",
-        "nested_tuple.0#0"
+        "nested_tuple.0#0 (copy)"
       ]
     },
-    "361": {
+    "372": {
       "op": "frame_bury 0",
       "defined_out": [
         "nested_tuple.0#0",
-        "nested_tuple.2#0"
+        "tmp%0#0",
+        "tmp%1#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2075,11 +2186,16 @@
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
         "nested_tuple.0#0",
-        "nested_tuple.2#0"
+        "tmp%1#0"
       ]
     },
-    "363": {
+    "374": {
       "op": "dup",
+      "defined_out": [
+        "nested_tuple.0#0",
+        "nested_tuple.2#0 (copy)",
+        "tmp%0#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2093,12 +2209,18 @@
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
         "nested_tuple.0#0",
-        "nested_tuple.2#0",
+        "nested_tuple.2#0 (copy)",
         "nested_tuple.2#0 (copy)"
       ]
     },
-    "364": {
+    "375": {
       "op": "cover 2",
+      "defined_out": [
+        "nested_tuple.0#0",
+        "nested_tuple.2#0",
+        "nested_tuple.2#0 (copy)",
+        "tmp%0#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2113,14 +2235,15 @@
         "tmp%0#0",
         "nested_tuple.2#0",
         "nested_tuple.0#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0 (copy)"
       ]
     },
-    "366": {
+    "377": {
       "op": "frame_bury 3",
       "defined_out": [
         "nested_tuple.0#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2138,12 +2261,13 @@
         "nested_tuple.0#0"
       ]
     },
-    "368": {
+    "379": {
       "op": "gitxn 1 Note",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2162,8 +2286,15 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "371": {
+    "382": {
       "op": "dup",
+      "defined_out": [
+        "nested_tuple.0#0",
+        "nested_tuple.1.0.Note#0",
+        "nested_tuple.1.0.Note#0 (copy)",
+        "nested_tuple.2#0",
+        "tmp%0#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2178,11 +2309,11 @@
         "tmp%0#0",
         "nested_tuple.2#0",
         "nested_tuple.0#0",
-        "nested_tuple.1.0.Note#0",
+        "nested_tuple.1.0.Note#0 (copy)",
         "nested_tuple.1.0.Note#0 (copy)"
       ]
     },
-    "372": {
+    "383": {
       "op": "cover 2",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2199,15 +2330,16 @@
         "nested_tuple.2#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.0#0",
-        "nested_tuple.1.0.Note#0"
+        "nested_tuple.1.0.Note#0 (copy)"
       ]
     },
-    "374": {
+    "385": {
       "op": "frame_bury 1",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2226,13 +2358,14 @@
         "nested_tuple.0#0"
       ]
     },
-    "376": {
+    "387": {
       "op": "gitxn 2 Note",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2252,8 +2385,16 @@
         "nested_tuple.1.1.Note#0"
       ]
     },
-    "379": {
+    "390": {
       "op": "dup",
+      "defined_out": [
+        "nested_tuple.0#0",
+        "nested_tuple.1.0.Note#0",
+        "nested_tuple.1.1.Note#0",
+        "nested_tuple.1.1.Note#0 (copy)",
+        "nested_tuple.2#0",
+        "tmp%0#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2269,11 +2410,11 @@
         "nested_tuple.2#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.0#0",
-        "nested_tuple.1.1.Note#0",
+        "nested_tuple.1.1.Note#0 (copy)",
         "nested_tuple.1.1.Note#0 (copy)"
       ]
     },
-    "380": {
+    "391": {
       "op": "cover 3",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2291,10 +2432,10 @@
         "nested_tuple.1.1.Note#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.0#0",
-        "nested_tuple.1.1.Note#0"
+        "nested_tuple.1.1.Note#0 (copy)"
       ]
     },
-    "382": {
+    "393": {
       "op": "frame_bury 2",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2314,14 +2455,15 @@
         "nested_tuple.0#0"
       ]
     },
-    "384": {
+    "395": {
       "op": "bytec 8 // 0x6869",
       "defined_out": [
         "0x6869",
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2342,13 +2484,14 @@
         "0x6869"
       ]
     },
-    "386": {
+    "397": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "tmp%0#0",
         "tmp%2#0"
       ],
       "stack_out": [
@@ -2369,7 +2512,7 @@
         "tmp%2#0"
       ]
     },
-    "387": {
+    "398": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2388,15 +2531,8 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "388": {
+    "399": {
       "op": "dup",
-      "defined_out": [
-        "nested_tuple.0#0",
-        "nested_tuple.1.0.Note#0",
-        "nested_tuple.1.0.Note#0 (copy)",
-        "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
-      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2415,7 +2551,7 @@
         "nested_tuple.1.0.Note#0 (copy)"
       ]
     },
-    "389": {
+    "400": {
       "op": "bytec_0 // 0x61636667",
       "defined_out": [
         "0x61636667",
@@ -2423,7 +2559,8 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.0.Note#0 (copy)",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2444,13 +2581,14 @@
         "0x61636667"
       ]
     },
-    "390": {
+    "401": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "tmp%0#0",
         "tmp%3#0"
       ],
       "stack_out": [
@@ -2471,7 +2609,7 @@
         "tmp%3#0"
       ]
     },
-    "391": {
+    "402": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2490,15 +2628,8 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "392": {
+    "403": {
       "op": "dig 1",
-      "defined_out": [
-        "nested_tuple.0#0",
-        "nested_tuple.1.0.Note#0",
-        "nested_tuple.1.1.Note#0",
-        "nested_tuple.1.1.Note#0 (copy)",
-        "nested_tuple.2#0"
-      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2517,7 +2648,7 @@
         "nested_tuple.1.1.Note#0 (copy)"
       ]
     },
-    "394": {
+    "405": {
       "op": "bytec_1 // 0x70617932",
       "defined_out": [
         "0x70617932",
@@ -2525,7 +2656,8 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.1.1.Note#0 (copy)",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2546,13 +2678,14 @@
         "0x70617932"
       ]
     },
-    "395": {
+    "406": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "tmp%0#0",
         "tmp%4#0"
       ],
       "stack_out": [
@@ -2573,7 +2706,7 @@
         "tmp%4#0"
       ]
     },
-    "396": {
+    "407": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2592,7 +2725,7 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "397": {
+    "408": {
       "op": "uncover 2",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2611,7 +2744,7 @@
         "nested_tuple.2#0"
       ]
     },
-    "399": {
+    "410": {
       "op": "bytec 9 // 0x7468657265",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2631,13 +2764,14 @@
         "0x7468657265"
       ]
     },
-    "401": {
+    "412": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "tmp%0#0",
         "tmp%5#0"
       ],
       "stack_out": [
@@ -2657,15 +2791,8 @@
         "tmp%5#0"
       ]
     },
-    "402": {
+    "413": {
       "op": "assert",
-      "defined_out": [
-        "nested_tuple.0#0",
-        "nested_tuple.1.0.Note#0",
-        "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0",
-        "nested_tuple_copy.1.0.Note#0"
-      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -2679,18 +2806,17 @@
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple_copy.1.0.Note#0"
+        "nested_tuple.1.0.Note#0"
       ]
     },
-    "403": {
+    "414": {
       "op": "frame_bury 4",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
-        "nested_tuple_copy.1.0.Note#0",
-        "nested_tuple_copy.1.1.Note#0"
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2704,10 +2830,10 @@
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
-        "nested_tuple_copy.1.1.Note#0"
+        "nested_tuple.1.1.Note#0"
       ]
     },
-    "405": {
+    "416": {
       "op": "frame_bury 5",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2723,7 +2849,7 @@
         "tmp%0#0"
       ]
     },
-    "407": {
+    "418": {
       "op": "bytec 10 // 0x6d61796265",
       "defined_out": [
         "0x6d61796265",
@@ -2731,8 +2857,7 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
-        "nested_tuple_copy.1.0.Note#0",
-        "nested_tuple_copy.1.1.Note#0"
+        "tmp%0#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -2749,7 +2874,7 @@
         "0x6d61796265"
       ]
     },
-    "409": {
+    "420": {
       "callsub": "test_cases.inner_transactions_assignment.contract.echo",
       "op": "callsub echo",
       "defined_out": [
@@ -2757,8 +2882,7 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
-        "nested_tuple_copy.1.0.Note#0",
-        "nested_tuple_copy.1.1.Note#0",
+        "tmp%0#0",
         "tmp%6#0"
       ],
       "stack_out": [
@@ -2776,7 +2900,7 @@
         "tmp%6#0"
       ]
     },
-    "412": {
+    "423": {
       "op": "bytec 10 // 0x6d61796265",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2794,15 +2918,14 @@
         "0x6d61796265"
       ]
     },
-    "414": {
+    "425": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
-        "nested_tuple_copy.1.0.Note#0",
-        "nested_tuple_copy.1.1.Note#0",
+        "tmp%0#0",
         "tmp%7#0"
       ],
       "stack_out": [
@@ -2820,7 +2943,7 @@
         "tmp%7#0"
       ]
     },
-    "415": {
+    "426": {
       "op": "bz test_itxn_nested_after_if_else@9",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2836,7 +2959,7 @@
         "tmp%0#0"
       ]
     },
-    "418": {
+    "429": {
       "block": "test_itxn_nested_if_body@5",
       "stack_in": [
         "nested_tuple.0#0",
@@ -2870,7 +2993,7 @@
         "0x686932"
       ]
     },
-    "420": {
+    "431": {
       "callsub": "test_cases.inner_transactions_assignment.contract.echo",
       "op": "callsub echo",
       "defined_out": [
@@ -2891,7 +3014,7 @@
         "tmp%8#0"
       ]
     },
-    "423": {
+    "434": {
       "op": "frame_bury 6",
       "defined_out": [
         "tmp%8#0"
@@ -2910,10 +3033,10 @@
         "tmp%0#0"
       ]
     },
-    "425": {
+    "436": {
       "op": "itxn_begin"
     },
-    "426": {
+    "437": {
       "op": "bytec_2 // \"pay1\"",
       "defined_out": [
         "\"pay1\"",
@@ -2934,7 +3057,7 @@
         "\"pay1\""
       ]
     },
-    "427": {
+    "438": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2950,7 +3073,7 @@
         "tmp%0#0"
       ]
     },
-    "429": {
+    "440": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2967,7 +3090,7 @@
         "0"
       ]
     },
-    "430": {
+    "441": {
       "op": "itxn_field Amount",
       "stack_out": [
         "nested_tuple.0#0",
@@ -2983,7 +3106,7 @@
         "tmp%0#0"
       ]
     },
-    "432": {
+    "443": {
       "op": "frame_dig 7",
       "defined_out": [
         "pay1%%param_Receiver_idx_0#0",
@@ -3004,7 +3127,7 @@
         "pay1%%param_Receiver_idx_0#0"
       ]
     },
-    "434": {
+    "445": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3020,7 +3143,7 @@
         "tmp%0#0"
       ]
     },
-    "436": {
+    "447": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay",
@@ -3042,7 +3165,7 @@
         "pay"
       ]
     },
-    "437": {
+    "448": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3058,7 +3181,7 @@
         "tmp%0#0"
       ]
     },
-    "439": {
+    "450": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3075,7 +3198,7 @@
         "0"
       ]
     },
-    "440": {
+    "451": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3091,7 +3214,7 @@
         "tmp%0#0"
       ]
     },
-    "442": {
+    "453": {
       "block": "test_itxn_nested_next_txn@6",
       "stack_in": [
         "nested_tuple.0#0",
@@ -3108,7 +3231,7 @@
       ],
       "op": "itxn_next"
     },
-    "443": {
+    "454": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
@@ -3128,7 +3251,7 @@
         "1"
       ]
     },
-    "444": {
+    "455": {
       "op": "itxn_field ConfigAssetTotal",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3144,7 +3267,7 @@
         "tmp%0#0"
       ]
     },
-    "446": {
+    "457": {
       "op": "bytec 5 // \"acfg2\"",
       "defined_out": [
         "\"acfg2\""
@@ -3164,7 +3287,7 @@
         "\"acfg2\""
       ]
     },
-    "448": {
+    "459": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3180,7 +3303,7 @@
         "tmp%0#0"
       ]
     },
-    "450": {
+    "461": {
       "op": "bytec_3 // \"TEST\"",
       "defined_out": [
         "\"TEST\""
@@ -3200,7 +3323,7 @@
         "\"TEST\""
       ]
     },
-    "451": {
+    "462": {
       "op": "itxn_field ConfigAssetName",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3216,7 +3339,7 @@
         "tmp%0#0"
       ]
     },
-    "453": {
+    "464": {
       "op": "bytec 4 // \"TST\"",
       "defined_out": [
         "\"TST\""
@@ -3236,7 +3359,7 @@
         "\"TST\""
       ]
     },
-    "455": {
+    "466": {
       "op": "itxn_field ConfigAssetUnitName",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3252,7 +3375,7 @@
         "tmp%0#0"
       ]
     },
-    "457": {
+    "468": {
       "op": "intc_2 // acfg",
       "defined_out": [
         "acfg"
@@ -3272,7 +3395,7 @@
         "acfg"
       ]
     },
-    "458": {
+    "469": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3288,7 +3411,7 @@
         "tmp%0#0"
       ]
     },
-    "460": {
+    "471": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -3308,7 +3431,7 @@
         "0"
       ]
     },
-    "461": {
+    "472": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3324,7 +3447,7 @@
         "tmp%0#0"
       ]
     },
-    "463": {
+    "474": {
       "block": "test_itxn_nested_next_txn@7",
       "stack_in": [
         "nested_tuple.0#0",
@@ -3341,7 +3464,7 @@
       ],
       "op": "itxn_next"
     },
-    "464": {
+    "475": {
       "op": "intc_1 // pay",
       "defined_out": [
         "pay"
@@ -3361,7 +3484,7 @@
         "pay"
       ]
     },
-    "465": {
+    "476": {
       "op": "itxn_field TypeEnum",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3377,7 +3500,7 @@
         "tmp%0#0"
       ]
     },
-    "467": {
+    "478": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0"
@@ -3397,7 +3520,7 @@
         "0"
       ]
     },
-    "468": {
+    "479": {
       "op": "itxn_field Amount",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3413,7 +3536,7 @@
         "tmp%0#0"
       ]
     },
-    "470": {
+    "481": {
       "op": "frame_dig 9",
       "defined_out": [
         "pay3%%param_Receiver_idx_0#0"
@@ -3433,7 +3556,7 @@
         "pay3%%param_Receiver_idx_0#0"
       ]
     },
-    "472": {
+    "483": {
       "op": "itxn_field Receiver",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3449,7 +3572,7 @@
         "tmp%0#0"
       ]
     },
-    "474": {
+    "485": {
       "op": "bytec 6 // \"pay5\"",
       "defined_out": [
         "\"pay5\"",
@@ -3470,7 +3593,7 @@
         "\"pay5\""
       ]
     },
-    "476": {
+    "487": {
       "op": "itxn_field Note",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3486,7 +3609,7 @@
         "tmp%0#0"
       ]
     },
-    "478": {
+    "489": {
       "op": "intc_0 // 0",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3503,7 +3626,7 @@
         "0"
       ]
     },
-    "479": {
+    "490": {
       "op": "itxn_field Fee",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3519,7 +3642,7 @@
         "tmp%0#0"
       ]
     },
-    "481": {
+    "492": {
       "block": "test_itxn_nested_next_txn@8",
       "stack_in": [
         "nested_tuple.0#0",
@@ -3536,7 +3659,7 @@
       ],
       "op": "itxn_submit"
     },
-    "482": {
+    "493": {
       "op": "bytec 12 // 0x746865726532",
       "defined_out": [
         "0x746865726532"
@@ -3556,7 +3679,7 @@
         "0x746865726532"
       ]
     },
-    "484": {
+    "495": {
       "callsub": "test_cases.inner_transactions_assignment.contract.echo",
       "op": "callsub echo",
       "defined_out": [
@@ -3577,10 +3700,10 @@
         "tmp%9#0"
       ]
     },
-    "487": {
+    "498": {
       "op": "frame_dig 6",
       "defined_out": [
-        "nested_tuple.0#0",
+        "tmp%8#0",
         "tmp%9#0"
       ],
       "stack_out": [
@@ -3596,14 +3719,14 @@
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
         "tmp%9#0",
-        "nested_tuple.0#0"
+        "tmp%8#0"
       ]
     },
-    "489": {
+    "500": {
       "op": "frame_bury 0",
       "defined_out": [
-        "nested_tuple.0#0",
-        "nested_tuple.2#0"
+        "tmp%8#0",
+        "tmp%9#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -3617,14 +3740,13 @@
         "pay2%%param_Receiver_idx_0#0",
         "pay3%%param_Receiver_idx_0#0",
         "tmp%0#0",
-        "nested_tuple.2#0"
+        "tmp%9#0"
       ]
     },
-    "491": {
+    "502": {
       "op": "frame_bury 3",
       "defined_out": [
-        "nested_tuple.0#0",
-        "nested_tuple.2#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -3640,12 +3762,11 @@
         "tmp%0#0"
       ]
     },
-    "493": {
+    "504": {
       "op": "gitxn 1 Note",
       "defined_out": [
-        "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
-        "nested_tuple.2#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -3662,12 +3783,11 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "496": {
+    "507": {
       "op": "frame_bury 1",
       "defined_out": [
-        "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
-        "nested_tuple.2#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -3683,13 +3803,12 @@
         "tmp%0#0"
       ]
     },
-    "498": {
+    "509": {
       "op": "itxn Note",
       "defined_out": [
-        "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "tmp%8#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -3706,7 +3825,7 @@
         "nested_tuple.1.1.Note#0"
       ]
     },
-    "500": {
+    "511": {
       "op": "frame_bury 2",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3722,7 +3841,7 @@
         "tmp%0#0"
       ]
     },
-    "502": {
+    "513": {
       "block": "test_itxn_nested_after_if_else@9",
       "stack_in": [
         "nested_tuple.0#0",
@@ -3756,7 +3875,7 @@
         "nested_tuple.0#0"
       ]
     },
-    "504": {
+    "515": {
       "op": "bytec 11 // 0x686932",
       "defined_out": [
         "0x686932",
@@ -3778,7 +3897,7 @@
         "0x686932"
       ]
     },
-    "506": {
+    "517": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
@@ -3799,7 +3918,7 @@
         "tmp%10#0"
       ]
     },
-    "507": {
+    "518": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3815,7 +3934,7 @@
         "tmp%0#0"
       ]
     },
-    "508": {
+    "519": {
       "op": "frame_dig 1",
       "defined_out": [
         "nested_tuple.0#0",
@@ -3836,7 +3955,7 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "510": {
+    "521": {
       "op": "dup",
       "defined_out": [
         "nested_tuple.0#0",
@@ -3859,7 +3978,7 @@
         "nested_tuple.1.0.Note#0 (copy)"
       ]
     },
-    "511": {
+    "522": {
       "op": "bytec 5 // 0x6163666732",
       "defined_out": [
         "0x6163666732",
@@ -3884,7 +4003,7 @@
         "0x6163666732"
       ]
     },
-    "513": {
+    "524": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
@@ -3907,7 +4026,7 @@
         "tmp%11#0"
       ]
     },
-    "514": {
+    "525": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -3924,7 +4043,7 @@
         "nested_tuple.1.0.Note#0"
       ]
     },
-    "515": {
+    "526": {
       "op": "frame_dig 2",
       "defined_out": [
         "nested_tuple.0#0",
@@ -3947,7 +4066,7 @@
         "nested_tuple.1.1.Note#0"
       ]
     },
-    "517": {
+    "528": {
       "op": "dup",
       "defined_out": [
         "nested_tuple.0#0",
@@ -3972,7 +4091,7 @@
         "nested_tuple.1.1.Note#0 (copy)"
       ]
     },
-    "518": {
+    "529": {
       "op": "bytec 6 // 0x70617935",
       "defined_out": [
         "0x70617935",
@@ -3999,7 +4118,7 @@
         "0x70617935"
       ]
     },
-    "520": {
+    "531": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
@@ -4024,7 +4143,7 @@
         "tmp%12#0"
       ]
     },
-    "521": {
+    "532": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4042,7 +4161,7 @@
         "nested_tuple.1.1.Note#0"
       ]
     },
-    "522": {
+    "533": {
       "op": "frame_dig 3",
       "defined_out": [
         "nested_tuple.0#0",
@@ -4067,7 +4186,7 @@
         "nested_tuple.2#0"
       ]
     },
-    "524": {
+    "535": {
       "op": "bytec 12 // 0x746865726532",
       "defined_out": [
         "0x746865726532",
@@ -4094,7 +4213,7 @@
         "0x746865726532"
       ]
     },
-    "526": {
+    "537": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
@@ -4120,7 +4239,7 @@
         "tmp%13#0"
       ]
     },
-    "527": {
+    "538": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4138,14 +4257,15 @@
         "nested_tuple.1.1.Note#0"
       ]
     },
-    "528": {
+    "539": {
       "op": "frame_dig 4",
       "defined_out": [
         "mish_mash.0.Note#0",
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -4164,15 +4284,16 @@
         "mish_mash.0.Note#0"
       ]
     },
-    "530": {
+    "541": {
       "op": "frame_dig 5",
       "defined_out": [
         "mish_mash.0.Note#0",
-        "mish_mash.1.Note#0",
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -4189,11 +4310,21 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "mish_mash.0.Note#0",
-        "mish_mash.1.Note#0"
+        "nested_tuple_copy.1.1.Note#0"
       ]
     },
-    "532": {
+    "543": {
       "op": "swap",
+      "defined_out": [
+        "mish_mash.0.Note#0",
+        "mish_mash.1.Note#0",
+        "nested_tuple.0#0",
+        "nested_tuple.1.0.Note#0",
+        "nested_tuple.1.1.Note#0",
+        "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0"
+      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -4212,17 +4343,8 @@
         "mish_mash.0.Note#0"
       ]
     },
-    "533": {
+    "544": {
       "op": "uncover 3",
-      "defined_out": [
-        "mish_mash.0.Note#0",
-        "mish_mash.1.Note#0",
-        "mish_mash.2.0.Note#0",
-        "nested_tuple.0#0",
-        "nested_tuple.1.0.Note#0",
-        "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
-      ],
       "stack_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
@@ -4238,10 +4360,10 @@
         "nested_tuple.1.1.Note#0",
         "mish_mash.1.Note#0",
         "mish_mash.0.Note#0",
-        "mish_mash.2.0.Note#0"
+        "nested_tuple.1.0.Note#0"
       ]
     },
-    "535": {
+    "546": {
       "op": "cover 2",
       "defined_out": [
         "mish_mash.0.Note#0",
@@ -4251,7 +4373,9 @@
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -4271,7 +4395,7 @@
         "mish_mash.0.Note#0"
       ]
     },
-    "537": {
+    "548": {
       "op": "bytec_0 // 0x61636667",
       "defined_out": [
         "0x61636667",
@@ -4282,7 +4406,9 @@
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -4303,7 +4429,7 @@
         "0x61636667"
       ]
     },
-    "538": {
+    "549": {
       "op": "==",
       "defined_out": [
         "mish_mash.1.Note#0",
@@ -4313,6 +4439,8 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0",
         "tmp%14#0"
       ],
       "stack_out": [
@@ -4333,7 +4461,7 @@
         "tmp%14#0"
       ]
     },
-    "539": {
+    "550": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4352,7 +4480,7 @@
         "mish_mash.1.Note#0"
       ]
     },
-    "540": {
+    "551": {
       "op": "bytec_1 // 0x70617932",
       "defined_out": [
         "0x70617932",
@@ -4362,7 +4490,9 @@
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
-        "nested_tuple.2#0"
+        "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0"
       ],
       "stack_out": [
         "nested_tuple.0#0",
@@ -4382,7 +4512,7 @@
         "0x70617932"
       ]
     },
-    "541": {
+    "552": {
       "op": "==",
       "defined_out": [
         "mish_mash.2.0.Note#0",
@@ -4391,6 +4521,8 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0",
         "tmp%15#0"
       ],
       "stack_out": [
@@ -4410,7 +4542,7 @@
         "tmp%15#0"
       ]
     },
-    "542": {
+    "553": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4428,7 +4560,7 @@
         "mish_mash.2.0.Note#0"
       ]
     },
-    "543": {
+    "554": {
       "op": "bytec 5 // 0x6163666732",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4447,7 +4579,7 @@
         "0x6163666732"
       ]
     },
-    "545": {
+    "556": {
       "op": "==",
       "defined_out": [
         "mish_mash.2.1.Note#0",
@@ -4455,6 +4587,8 @@
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0",
         "tmp%16#0"
       ],
       "stack_out": [
@@ -4473,7 +4607,7 @@
         "tmp%16#0"
       ]
     },
-    "546": {
+    "557": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4490,7 +4624,7 @@
         "mish_mash.2.1.Note#0"
       ]
     },
-    "547": {
+    "558": {
       "op": "bytec 6 // 0x70617935",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4508,13 +4642,15 @@
         "0x70617935"
       ]
     },
-    "549": {
+    "560": {
       "op": "==",
       "defined_out": [
         "nested_tuple.0#0",
         "nested_tuple.1.0.Note#0",
         "nested_tuple.1.1.Note#0",
         "nested_tuple.2#0",
+        "nested_tuple_copy.1.0.Note#0",
+        "nested_tuple_copy.1.1.Note#0",
         "tmp%17#0"
       ],
       "stack_out": [
@@ -4532,7 +4668,7 @@
         "tmp%17#0"
       ]
     },
-    "550": {
+    "561": {
       "op": "assert",
       "stack_out": [
         "nested_tuple.0#0",
@@ -4548,7 +4684,7 @@
         "tmp%0#0"
       ]
     },
-    "551": {
+    "562": {
       "retsub": true,
       "op": "retsub"
     }

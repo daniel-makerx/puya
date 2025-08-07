@@ -640,11 +640,8 @@ debug: Inserted approval_program_create@4.ops[12]: 'l-store-copy test_cases.stat
 debug: Replaced approval_program_create@4.ops[14]: 'v-load test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0' with 'l-load test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0'
 debug: Inserted approval_program_after_if_else@7.ops[1]: 'l-store-copy test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0 0'
 debug: Replaced approval_program_after_if_else@7.ops[3]: 'v-load test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0' with 'l-load test_cases.state_totals.contract.Contract.__puya_arc4_router__%0#0'
-debug: Found 1 edge set/s for test_cases.state_totals.contract.Contract.__algopy_entrypoint_with_init
-debug: Found 6 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for approval_program_create@4 -> approval_program_after_inlined_test_cases.state_totals.contract.Contract.__puya_arc4_router__@8: tmp%0#0
-debug: shared x-stack for approval_program_after_if_else@7 -> approval_program_after_inlined_test_cases.state_totals.contract.Contract.__puya_arc4_router__@8: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops test_cases.state_totals.contract.Contract.__algopy_entrypoint_with_init() -> uint64:
 state_totals/contract.py:10 debug: optimizing TEAL subroutine ops test_cases.state_totals.contract.Contract.__init__() -> void:
 state_totals/contract.py:14 debug: optimizing TEAL subroutine ops test_cases.state_totals.contract.Contract.create() -> void:

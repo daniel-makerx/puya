@@ -275,6 +275,5 @@ is_opted_asset_block@0:
     global CurrentApplicationAddress
     frame_dig -1
     asset_holding_get AssetBalance
-    bury 1
     assert // asset opted in
     retsub

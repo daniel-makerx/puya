@@ -856,14 +856,8 @@ debug: Inserted get_big_uint_block@0.ops[4]: 'l-store-copy x#0 0'
 debug: Replaced get_big_uint_block@0.ops[19]: 'v-load x#0' with 'l-load x#0'
 debug: Inserted on_delete_block@0.ops[3]: 'l-store-copy tmp%0#0 0'
 debug: Replaced on_delete_block@0.ops[5]: 'v-load tmp%0#0' with 'l-load tmp%0#0'
-debug: Found 10 edge set/s for algopy.arc4.ARC4Contract.approval_program
-debug: Allocated 1 variable/s to x-stack: tmp%0#0
-debug: shared x-stack for main_get_bytes_route@3 -> main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14: tmp%0#0
-debug: shared x-stack for main_get_big_uint_route@4 -> main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14: tmp%0#0
-debug: shared x-stack for main_on_update@8 -> main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14: tmp%0#0
-debug: shared x-stack for main_on_delete@9 -> main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14: tmp%0#0
-debug: shared x-stack for main_after_if_else@13 -> main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14: tmp%0#0
-debug: shared x-stack for main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__algopy_default_create@16 -> main_after_inlined_test_cases.template_variables.contract.TemplateVariablesContract.__puya_arc4_router__@14: tmp%0#0
+debug: algopy.arc4.ARC4Contract.approval_program f-stack entry: ['tmp%0#0']
+debug: algopy.arc4.ARC4Contract.approval_program f-stack on first store: []
 debug: optimizing TEAL subroutine ops algopy.arc4.ARC4Contract.approval_program() -> uint64:
 template_variables/contract.py:6 debug: optimizing TEAL subroutine ops test_cases.template_variables.contract.TemplateVariablesContract.get_bytes() -> bytes:
 template_variables/contract.py:10 debug: optimizing TEAL subroutine ops test_cases.template_variables.contract.TemplateVariablesContract.get_big_uint() -> bytes:

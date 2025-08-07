@@ -110,6 +110,9 @@ __init___block@0:
 
 // examples.global_state.contract.AppStateContract.approval_program() -> uint64:
 approval_program:
+    // global_state/contract.py:32
+    // def approval_program(self) -> bool:
+    proto 0 1
 
 approval_program_block@0:
     // global_state/contract.py:33
@@ -126,7 +129,6 @@ approval_program_block@0:
     intc_0 // 0
     bytec 4 // "global_int_full"
     app_global_get_ex
-    bury 1
     assert
     // global_state/contract.py:35
     // assert self.global_int_full.value == 55
@@ -142,7 +144,6 @@ approval_program_block@0:
     intc_0 // 0
     bytec_2 // "global_int_no_default"
     app_global_get_ex
-    bury 1
     !
     assert
     // global_state/contract.py:37
@@ -184,7 +185,6 @@ approval_program_block@0:
     intc_0 // 0
     bytec_3 // "global_bytes_full"
     app_global_get_ex
-    bury 1
     assert
     // global_state/contract.py:45
     // assert self.global_bytes_full.value == b"Hello"
@@ -213,7 +213,6 @@ approval_program_block@0:
     intc_0 // 0
     bytec_0 // "global_bytes_no_default"
     app_global_get_ex
-    bury 1
     !
     assert
     // global_state/contract.py:48
@@ -250,7 +249,6 @@ approval_program_block@0:
     intc_0 // 0
     bytec_0 // "global_bytes_no_default"
     app_global_get_ex
-    bury 1
     // global_state/contract.py:55
     // assert not b_exists
     !
@@ -274,14 +272,12 @@ approval_program_block@0:
     intc_0 // 0
     bytec 5 // "global_bool_full"
     app_global_get_ex
-    bury 1
     assert
     // global_state/contract.py:61
     // assert not self.global_bool_no_default
     intc_0 // 0
     bytec 8 // "global_bool_no_default"
     app_global_get_ex
-    bury 1
     !
     assert
     // global_state/contract.py:63
@@ -323,4 +319,5 @@ approval_program_block@0:
     // global_state/contract.py:73
     // return True
     intc_1 // 1
+    frame_bury 0
     retsub

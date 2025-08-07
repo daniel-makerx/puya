@@ -3,7 +3,7 @@
   "sources": [
     "../case3_with_mutable_struct.py"
   ],
-  "mappings": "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",
+  "mappings": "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",
   "op_pc_offset": 0,
   "pc_events": {
     "1": {
@@ -816,13 +816,6 @@
     },
     "134": {
       "op": "frame_dig -1",
-      "defined_out": [
-        "aggregate%extract%2#0",
-        "aggregate%write_offset%0#0",
-        "storage_value%1#0",
-        "tup#0 (copy)",
-        "tup%out#0"
-      ],
       "stack_out": [
         "tup%out#0",
         "storage_value%1#0",
@@ -1325,9 +1318,7 @@
       "block": "sum_block@0",
       "stack_in": [],
       "op": "intc_0 // 0",
-      "defined_out": [
-        "total#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "total#0"
       ]
@@ -1335,8 +1326,7 @@
     "197": {
       "op": "bytec_0 // \"tup_bag\"",
       "defined_out": [
-        "\"tup_bag\"",
-        "total#0"
+        "\"tup_bag\""
       ],
       "stack_out": [
         "total#0",
@@ -1347,8 +1337,7 @@
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%0#0",
-        "aggregate%box_get%1#0",
-        "total#0"
+        "aggregate%box_get%1#0"
       ],
       "stack_out": [
         "total#0",
@@ -1360,8 +1349,7 @@
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
-        "storage_value%0#0",
-        "total#0"
+        "storage_value%0#0"
       ],
       "stack_out": [
         "total#0",
@@ -1381,8 +1369,7 @@
       "defined_out": [
         "0",
         "8",
-        "storage_value%0#0",
-        "total#0"
+        "storage_value%0#0"
       ],
       "stack_out": [
         "total#0",
@@ -1394,7 +1381,6 @@
     "202": {
       "op": "extract3",
       "defined_out": [
-        "total#0",
         "tuple_item%0#0"
       ],
       "stack_out": [
@@ -1405,7 +1391,6 @@
     "203": {
       "op": "btoi",
       "defined_out": [
-        "total#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -1417,7 +1402,6 @@
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
-        "total#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -1437,8 +1421,6 @@
     "206": {
       "op": "intc_0 // 0",
       "defined_out": [
-        "i#0",
-        "total#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -1751,6 +1733,11 @@
     },
     "235": {
       "op": "+",
+      "defined_out": [
+        "i#0",
+        "total#0",
+        "tup#0"
+      ],
       "stack_out": [
         "total#0",
         "values%0#0",
@@ -1824,11 +1811,16 @@
     },
     "241": {
       "op": "+",
+      "defined_out": [
+        "i#0",
+        "tmp%1#0",
+        "total#0"
+      ],
       "stack_out": [
         "total#0",
         "values%0#0",
         "i#0",
-        "total#0"
+        "tmp%1#0"
       ]
     },
     "242": {
@@ -1927,95 +1919,106 @@
       "op": "proto 1 0"
     },
     "257": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "add_tup%0#0"
+      ]
+    },
+    "258": {
       "block": "add_many_tups_block@0",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0"
+      ],
       "op": "frame_dig -1",
       "defined_out": [
         "tups#0 (copy)"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tups#0 (copy)"
       ]
     },
-    "259": {
+    "260": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tups#0 (copy)"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tups#0 (copy)",
         "0"
       ]
     },
-    "260": {
+    "261": {
       "op": "extract_uint16",
-      "defined_out": [
-        "tmp%0#0"
-      ],
+      "defined_out": [],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "261": {
+    "262": {
       "op": "intc_1 // 1",
       "defined_out": [
-        "1",
-        "tmp%0#0"
+        "1"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "1"
       ]
     },
-    "262": {
+    "263": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
-      ]
-    },
-    "263": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "i#0",
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "tmp%0#0",
-        "i#0"
       ]
     },
     "264": {
+      "op": "intc_0 // 0",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "i#0"
+      ]
+    },
+    "265": {
       "block": "add_many_tups_for_header@1",
       "stack_in": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0"
       ],
+      "op": "frame_dig 2",
+      "defined_out": [
+        "i#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "i#0",
+        "i#0"
+      ]
+    },
+    "267": {
       "op": "frame_dig 1",
       "defined_out": [
-        "i#0"
-      ],
-      "stack_out": [
-        "tmp%0#0",
-        "i#0",
-        "i#0"
-      ]
-    },
-    "266": {
-      "op": "frame_dig 0",
-      "defined_out": [
         "i#0",
         "tmp%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "i#0",
         "tmp%0#0"
       ]
     },
-    "268": {
+    "269": {
       "op": "<",
       "defined_out": [
         "continue_looping%0#0",
@@ -2023,21 +2026,24 @@
         "tmp%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "continue_looping%0#0"
       ]
     },
-    "269": {
+    "270": {
       "op": "bz add_many_tups_after_for@4",
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0"
       ]
     },
-    "272": {
+    "273": {
       "block": "add_many_tups_for_body@2",
       "stack_in": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0"
       ],
@@ -2046,32 +2052,35 @@
         "tups#0 (copy)"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "tups#0 (copy)"
       ]
     },
-    "274": {
+    "275": {
       "op": "len",
       "defined_out": [
         "aggregate%total_length%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%total_length%0#0"
       ]
     },
-    "275": {
+    "276": {
       "op": "frame_dig -1",
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%total_length%0#0",
         "tups#0 (copy)"
       ]
     },
-    "277": {
+    "278": {
       "op": "pushint 2 // 2",
       "defined_out": [
         "2",
@@ -2079,6 +2088,7 @@
         "tups#0 (copy)"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%total_length%0#0",
@@ -2086,9 +2096,10 @@
         "2"
       ]
     },
-    "279": {
+    "280": {
       "op": "uncover 2",
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "tups#0 (copy)",
@@ -2096,31 +2107,33 @@
         "aggregate%total_length%0#0"
       ]
     },
-    "281": {
+    "282": {
       "op": "substring3",
       "defined_out": [
         "aggregate%array_trimmed%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%array_trimmed%0#0"
       ]
     },
-    "282": {
-      "op": "frame_dig 1",
+    "283": {
+      "op": "frame_dig 2",
       "defined_out": [
         "aggregate%array_trimmed%0#0",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%array_trimmed%0#0",
         "i#0"
       ]
     },
-    "284": {
+    "285": {
       "op": "intc_3 // 16",
       "defined_out": [
         "16",
@@ -2128,6 +2141,7 @@
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%array_trimmed%0#0",
@@ -2135,7 +2149,7 @@
         "16"
       ]
     },
-    "285": {
+    "286": {
       "op": "*",
       "defined_out": [
         "aggregate%array_trimmed%0#0",
@@ -2143,15 +2157,17 @@
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%array_trimmed%0#0",
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "286": {
+    "287": {
       "op": "intc_3 // 16",
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "aggregate%array_trimmed%0#0",
@@ -2159,7 +2175,7 @@
         "16"
       ]
     },
-    "287": {
+    "288": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -2167,12 +2183,13 @@
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "array_item%0#0"
       ]
     },
-    "288": {
+    "289": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_tup",
       "op": "callsub add_tup",
       "defined_out": [
@@ -2180,78 +2197,90 @@
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "add_tup%0#0"
       ]
     },
-    "291": {
-      "op": "pop",
-      "stack_out": [
-        "tmp%0#0",
-        "i#0"
-      ]
-    },
     "292": {
-      "block": "add_many_tups_for_footer@3",
-      "stack_in": [
-        "tmp%0#0",
-        "i#0"
-      ],
-      "op": "frame_dig 1",
+      "op": "frame_bury 0",
       "defined_out": [
+        "add_tup%0#0",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
-        "i#0",
         "i#0"
       ]
     },
     "294": {
-      "op": "intc_1 // 1",
+      "block": "add_many_tups_for_footer@3",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "i#0"
+      ],
+      "op": "frame_dig 2",
       "defined_out": [
-        "1",
         "i#0"
       ],
       "stack_out": [
-        "tmp%0#0",
-        "i#0",
-        "i#0",
-        "1"
-      ]
-    },
-    "295": {
-      "op": "+",
-      "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0",
         "i#0"
       ]
     },
     "296": {
-      "op": "frame_bury 1",
+      "op": "intc_1 // 1",
       "defined_out": [
+        "1",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0",
+        "i#0",
+        "i#0",
+        "1"
+      ]
+    },
+    "297": {
+      "op": "+",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "i#0",
         "i#0"
       ]
     },
     "298": {
+      "op": "frame_bury 2",
+      "defined_out": [
+        "i#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "i#0"
+      ]
+    },
+    "300": {
       "op": "b add_many_tups_for_header@1"
     },
-    "301": {
+    "303": {
       "block": "add_many_tups_after_for@4",
       "stack_in": [
+        "add_tup%0#0",
         "tmp%0#0",
         "i#0"
       ],
       "retsub": true,
       "op": "retsub"
     },
-    "302": {
+    "304": {
       "subroutine": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_fixed_tups",
       "params": {
         "tups#0": "bytes"
@@ -2260,112 +2289,131 @@
       "stack_in": [],
       "op": "proto 1 0"
     },
-    "305": {
+    "307": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "add_tup%0#0"
+      ]
+    },
+    "308": {
       "block": "add_fixed_tups_block@0",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0"
+      ],
       "op": "intc_1 // 1",
       "defined_out": [
         "1"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "1"
       ]
     },
-    "306": {
+    "309": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
-      "stack_out": []
-    },
-    "307": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "i#0"
-      ],
       "stack_out": [
+        "add_tup%0#0"
+      ]
+    },
+    "310": {
+      "op": "intc_0 // 0",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
         "i#0"
       ]
     },
-    "308": {
+    "311": {
       "block": "add_fixed_tups_for_header@1",
       "stack_in": [
+        "add_tup%0#0",
         "i#0"
       ],
-      "op": "frame_dig 0",
+      "op": "frame_dig 1",
       "defined_out": [
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0"
       ]
     },
-    "310": {
+    "313": {
       "op": "pushint 3 // 3",
       "defined_out": [
         "3",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0",
         "3"
       ]
     },
-    "312": {
+    "315": {
       "op": "<",
       "defined_out": [
         "continue_looping%0#0",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "continue_looping%0#0"
       ]
     },
-    "313": {
+    "316": {
       "op": "bz add_fixed_tups_after_for@4",
       "stack_out": [
+        "add_tup%0#0",
         "i#0"
       ]
     },
-    "316": {
+    "319": {
       "block": "add_fixed_tups_for_body@2",
       "stack_in": [
+        "add_tup%0#0",
         "i#0"
       ],
-      "op": "frame_dig 0",
+      "op": "frame_dig 1",
       "defined_out": [
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0"
       ]
     },
-    "318": {
+    "321": {
       "op": "intc_3 // 16",
       "defined_out": [
         "16",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0",
         "16"
       ]
     },
-    "319": {
+    "322": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "320": {
+    "323": {
       "op": "frame_dig -1",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -2373,29 +2421,32 @@
         "tups#0 (copy)"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "aggregate%bytes_offset%0#0",
         "tups#0 (copy)"
       ]
     },
-    "322": {
+    "325": {
       "op": "swap",
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "tups#0 (copy)",
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "323": {
+    "326": {
       "op": "intc_3 // 16",
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "tups#0 (copy)",
         "aggregate%bytes_offset%0#0",
         "16"
       ]
     },
-    "324": {
+    "327": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -2403,11 +2454,12 @@
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "array_item%0#0"
       ]
     },
-    "325": {
+    "328": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_tup",
       "op": "callsub add_tup",
       "defined_out": [
@@ -2415,70 +2467,82 @@
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "add_tup%0#0"
       ]
     },
-    "328": {
-      "op": "pop",
+    "331": {
+      "op": "frame_bury 0",
+      "defined_out": [
+        "add_tup%0#0",
+        "i#0"
+      ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0"
       ]
     },
-    "329": {
+    "333": {
       "block": "add_fixed_tups_for_footer@3",
       "stack_in": [
+        "add_tup%0#0",
         "i#0"
       ],
-      "op": "frame_dig 0",
+      "op": "frame_dig 1",
       "defined_out": [
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0"
       ]
     },
-    "331": {
+    "335": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0",
         "1"
       ]
     },
-    "332": {
+    "336": {
       "op": "+",
       "stack_out": [
+        "add_tup%0#0",
         "i#0",
         "i#0"
       ]
     },
-    "333": {
-      "op": "frame_bury 0",
+    "337": {
+      "op": "frame_bury 1",
       "defined_out": [
         "i#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "i#0"
       ]
     },
-    "335": {
+    "339": {
       "op": "b add_fixed_tups_for_header@1"
     },
-    "338": {
+    "342": {
       "block": "add_fixed_tups_after_for@4",
       "stack_in": [
+        "add_tup%0#0",
         "i#0"
       ],
       "retsub": true,
       "op": "retsub"
     },
-    "339": {
+    "343": {
       "subroutine": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.set_a",
       "params": {
         "a#0": "uint64"
@@ -2487,13 +2551,13 @@
       "stack_in": [],
       "op": "proto 1 0"
     },
-    "342": {
+    "346": {
       "block": "set_a_block@0",
       "stack_in": [],
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct._check_owner",
       "op": "callsub _check_owner"
     },
-    "345": {
+    "349": {
       "op": "bytec_0 // \"tup_bag\"",
       "defined_out": [
         "\"tup_bag\""
@@ -2502,7 +2566,7 @@
         "\"tup_bag\""
       ]
     },
-    "346": {
+    "350": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%0#0",
@@ -2513,7 +2577,7 @@
         "aggregate%box_get%1#0"
       ]
     },
-    "347": {
+    "351": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -2523,7 +2587,7 @@
         "storage_value%0#0"
       ]
     },
-    "348": {
+    "352": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -2534,7 +2598,7 @@
         "0"
       ]
     },
-    "349": {
+    "353": {
       "op": "intc_2 // 8",
       "defined_out": [
         "0",
@@ -2547,7 +2611,7 @@
         "8"
       ]
     },
-    "350": {
+    "354": {
       "op": "extract3",
       "defined_out": [
         "tuple_item%0#0"
@@ -2556,7 +2620,7 @@
         "tuple_item%0#0"
       ]
     },
-    "351": {
+    "355": {
       "op": "btoi",
       "defined_out": [
         "values%0#0"
@@ -2565,7 +2629,7 @@
         "values%0#0"
       ]
     },
-    "352": {
+    "356": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -2576,17 +2640,16 @@
         "1"
       ]
     },
-    "353": {
+    "357": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
         "values%0#0"
       ]
     },
-    "354": {
+    "358": {
       "op": "intc_0 // 0",
       "defined_out": [
-        "i#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -2594,7 +2657,7 @@
         "i#0"
       ]
     },
-    "355": {
+    "359": {
       "block": "set_a_for_header@1",
       "stack_in": [
         "values%0#0",
@@ -2610,7 +2673,7 @@
         "i#0"
       ]
     },
-    "357": {
+    "361": {
       "op": "frame_dig 0",
       "defined_out": [
         "i#0",
@@ -2623,7 +2686,7 @@
         "values%0#0"
       ]
     },
-    "359": {
+    "363": {
       "op": "<",
       "defined_out": [
         "continue_looping%0#0",
@@ -2636,14 +2699,14 @@
         "continue_looping%0#0"
       ]
     },
-    "360": {
+    "364": {
       "op": "bz set_a_after_for@4",
       "stack_out": [
         "values%0#0",
         "i#0"
       ]
     },
-    "363": {
+    "367": {
       "block": "set_a_for_body@2",
       "stack_in": [
         "values%0#0",
@@ -2659,7 +2722,7 @@
         "\"tup_bag\""
       ]
     },
-    "364": {
+    "368": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%2#0",
@@ -2672,7 +2735,7 @@
         "aggregate%box_get%3#0"
       ]
     },
-    "365": {
+    "369": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -2684,7 +2747,7 @@
         "storage_value%1#0"
       ]
     },
-    "366": {
+    "370": {
       "op": "frame_dig -1",
       "defined_out": [
         "a#0 (copy)",
@@ -2697,8 +2760,21 @@
         "a#0 (copy)"
       ]
     },
-    "368": {
+    "372": {
       "op": "itob",
+      "defined_out": [
+        "aggregate%as_Encoded(uint64)%0#0",
+        "storage_value%1#0"
+      ],
+      "stack_out": [
+        "values%0#0",
+        "i#0",
+        "storage_value%1#0",
+        "aggregate%as_Encoded(uint64)%0#0"
+      ]
+    },
+    "373": {
+      "op": "swap",
       "defined_out": [
         "encoded_value%0#0",
         "storage_value%1#0"
@@ -2706,20 +2782,11 @@
       "stack_out": [
         "values%0#0",
         "i#0",
-        "storage_value%1#0",
-        "encoded_value%0#0"
-      ]
-    },
-    "369": {
-      "op": "swap",
-      "stack_out": [
-        "values%0#0",
-        "i#0",
         "encoded_value%0#0",
         "storage_value%1#0"
       ]
     },
-    "370": {
+    "374": {
       "op": "dup",
       "defined_out": [
         "encoded_value%0#0",
@@ -2734,7 +2801,7 @@
         "storage_value%1#0 (copy)"
       ]
     },
-    "371": {
+    "375": {
       "op": "intc_2 // 8",
       "defined_out": [
         "8",
@@ -2751,7 +2818,7 @@
         "8"
       ]
     },
-    "372": {
+    "376": {
       "op": "intc 4 // 128",
       "defined_out": [
         "128",
@@ -2770,7 +2837,7 @@
         "128"
       ]
     },
-    "374": {
+    "378": {
       "op": "extract3",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -2785,7 +2852,7 @@
         "aggregate%extract%1#0"
       ]
     },
-    "375": {
+    "379": {
       "op": "frame_dig 1",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -2802,7 +2869,7 @@
         "i#0"
       ]
     },
-    "377": {
+    "381": {
       "op": "dup",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -2821,7 +2888,7 @@
         "i#0 (copy)"
       ]
     },
-    "378": {
+    "382": {
       "op": "cover 2",
       "stack_out": [
         "values%0#0",
@@ -2833,7 +2900,7 @@
         "i#0 (copy)"
       ]
     },
-    "380": {
+    "384": {
       "op": "intc_3 // 16",
       "defined_out": [
         "16",
@@ -2854,7 +2921,7 @@
         "16"
       ]
     },
-    "381": {
+    "385": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -2873,7 +2940,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "382": {
+    "386": {
       "op": "dig 1",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -2894,7 +2961,7 @@
         "aggregate%extract%1#0 (copy)"
       ]
     },
-    "384": {
+    "388": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -2907,7 +2974,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "385": {
+    "389": {
       "op": "intc_3 // 16",
       "stack_out": [
         "values%0#0",
@@ -2921,7 +2988,7 @@
         "16"
       ]
     },
-    "386": {
+    "390": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -2941,7 +3008,7 @@
         "aggregate%encoded_element%0#0"
       ]
     },
-    "387": {
+    "391": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -2962,7 +3029,7 @@
         "0"
       ]
     },
-    "388": {
+    "392": {
       "op": "uncover 5",
       "stack_out": [
         "values%0#0",
@@ -2975,7 +3042,7 @@
         "encoded_value%0#0"
       ]
     },
-    "390": {
+    "394": {
       "op": "replace3",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -2992,7 +3059,7 @@
         "aggregate%updated_data%0#0"
       ]
     },
-    "391": {
+    "395": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3003,7 +3070,7 @@
         "i#0"
       ]
     },
-    "393": {
+    "397": {
       "op": "intc_3 // 16",
       "stack_out": [
         "values%0#0",
@@ -3015,7 +3082,7 @@
         "16"
       ]
     },
-    "394": {
+    "398": {
       "op": "*",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -3033,7 +3100,7 @@
         "aggregate%write_offset%0#0"
       ]
     },
-    "395": {
+    "399": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3044,7 +3111,7 @@
         "aggregate%extract%1#0"
       ]
     },
-    "397": {
+    "401": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3055,7 +3122,7 @@
         "aggregate%write_offset%0#0"
       ]
     },
-    "398": {
+    "402": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3066,7 +3133,7 @@
         "aggregate%updated_data%0#0"
       ]
     },
-    "400": {
+    "404": {
       "op": "replace3",
       "defined_out": [
         "aggregate%updated_array%0#0",
@@ -3080,7 +3147,7 @@
         "aggregate%updated_array%0#0"
       ]
     },
-    "401": {
+    "405": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3089,7 +3156,7 @@
         "storage_value%1#0"
       ]
     },
-    "402": {
+    "406": {
       "op": "intc_2 // 8",
       "stack_out": [
         "values%0#0",
@@ -3099,7 +3166,7 @@
         "8"
       ]
     },
-    "403": {
+    "407": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3109,7 +3176,7 @@
         "aggregate%updated_array%0#0"
       ]
     },
-    "405": {
+    "409": {
       "op": "replace3",
       "defined_out": [
         "i#0",
@@ -3121,7 +3188,7 @@
         "updated_tuple%0#0"
       ]
     },
-    "406": {
+    "410": {
       "op": "bytec_0 // \"tup_bag\"",
       "stack_out": [
         "values%0#0",
@@ -3130,7 +3197,7 @@
         "\"tup_bag\""
       ]
     },
-    "407": {
+    "411": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3139,14 +3206,14 @@
         "updated_tuple%0#0"
       ]
     },
-    "408": {
+    "412": {
       "op": "box_put",
       "stack_out": [
         "values%0#0",
         "i#0"
       ]
     },
-    "409": {
+    "413": {
       "block": "set_a_for_footer@3",
       "stack_in": [
         "values%0#0",
@@ -3162,7 +3229,7 @@
         "i#0"
       ]
     },
-    "411": {
+    "415": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -3175,7 +3242,7 @@
         "1"
       ]
     },
-    "412": {
+    "416": {
       "op": "+",
       "stack_out": [
         "values%0#0",
@@ -3183,7 +3250,7 @@
         "i#0"
       ]
     },
-    "413": {
+    "417": {
       "op": "frame_bury 1",
       "defined_out": [
         "i#0"
@@ -3193,10 +3260,10 @@
         "i#0"
       ]
     },
-    "415": {
+    "419": {
       "op": "b set_a_for_header@1"
     },
-    "418": {
+    "422": {
       "block": "set_a_after_for@4",
       "stack_in": [
         "values%0#0",
@@ -3205,7 +3272,7 @@
       "retsub": true,
       "op": "retsub"
     },
-    "419": {
+    "423": {
       "subroutine": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.set_b",
       "params": {
         "b#0": "uint64"
@@ -3214,13 +3281,13 @@
       "stack_in": [],
       "op": "proto 1 0"
     },
-    "422": {
+    "426": {
       "block": "set_b_block@0",
       "stack_in": [],
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct._check_owner",
       "op": "callsub _check_owner"
     },
-    "425": {
+    "429": {
       "op": "bytec_0 // \"tup_bag\"",
       "defined_out": [
         "\"tup_bag\""
@@ -3229,7 +3296,7 @@
         "\"tup_bag\""
       ]
     },
-    "426": {
+    "430": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%0#0",
@@ -3240,7 +3307,7 @@
         "aggregate%box_get%1#0"
       ]
     },
-    "427": {
+    "431": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -3250,7 +3317,7 @@
         "storage_value%0#0"
       ]
     },
-    "428": {
+    "432": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -3261,7 +3328,7 @@
         "0"
       ]
     },
-    "429": {
+    "433": {
       "op": "intc_2 // 8",
       "defined_out": [
         "0",
@@ -3274,7 +3341,7 @@
         "8"
       ]
     },
-    "430": {
+    "434": {
       "op": "extract3",
       "defined_out": [
         "tuple_item%0#0"
@@ -3283,7 +3350,7 @@
         "tuple_item%0#0"
       ]
     },
-    "431": {
+    "435": {
       "op": "btoi",
       "defined_out": [
         "values%0#0"
@@ -3292,7 +3359,7 @@
         "values%0#0"
       ]
     },
-    "432": {
+    "436": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -3303,17 +3370,16 @@
         "1"
       ]
     },
-    "433": {
+    "437": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
         "values%0#0"
       ]
     },
-    "434": {
+    "438": {
       "op": "intc_0 // 0",
       "defined_out": [
-        "i#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -3321,7 +3387,7 @@
         "i#0"
       ]
     },
-    "435": {
+    "439": {
       "block": "set_b_for_header@1",
       "stack_in": [
         "values%0#0",
@@ -3337,7 +3403,7 @@
         "i#0"
       ]
     },
-    "437": {
+    "441": {
       "op": "frame_dig 0",
       "defined_out": [
         "i#0",
@@ -3350,7 +3416,7 @@
         "values%0#0"
       ]
     },
-    "439": {
+    "443": {
       "op": "<",
       "defined_out": [
         "continue_looping%0#0",
@@ -3363,14 +3429,14 @@
         "continue_looping%0#0"
       ]
     },
-    "440": {
+    "444": {
       "op": "bz set_b_after_for@4",
       "stack_out": [
         "values%0#0",
         "i#0"
       ]
     },
-    "443": {
+    "447": {
       "block": "set_b_for_body@2",
       "stack_in": [
         "values%0#0",
@@ -3386,7 +3452,7 @@
         "\"tup_bag\""
       ]
     },
-    "444": {
+    "448": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%2#0",
@@ -3399,7 +3465,7 @@
         "aggregate%box_get%3#0"
       ]
     },
-    "445": {
+    "449": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -3411,7 +3477,7 @@
         "storage_value%1#0"
       ]
     },
-    "446": {
+    "450": {
       "op": "frame_dig -1",
       "defined_out": [
         "b#0 (copy)",
@@ -3424,8 +3490,21 @@
         "b#0 (copy)"
       ]
     },
-    "448": {
+    "452": {
       "op": "itob",
+      "defined_out": [
+        "aggregate%as_Encoded(uint64)%0#0",
+        "storage_value%1#0"
+      ],
+      "stack_out": [
+        "values%0#0",
+        "i#0",
+        "storage_value%1#0",
+        "aggregate%as_Encoded(uint64)%0#0"
+      ]
+    },
+    "453": {
+      "op": "swap",
       "defined_out": [
         "encoded_value%0#0",
         "storage_value%1#0"
@@ -3433,20 +3512,11 @@
       "stack_out": [
         "values%0#0",
         "i#0",
-        "storage_value%1#0",
-        "encoded_value%0#0"
-      ]
-    },
-    "449": {
-      "op": "swap",
-      "stack_out": [
-        "values%0#0",
-        "i#0",
         "encoded_value%0#0",
         "storage_value%1#0"
       ]
     },
-    "450": {
+    "454": {
       "op": "dup",
       "defined_out": [
         "encoded_value%0#0",
@@ -3461,7 +3531,7 @@
         "storage_value%1#0 (copy)"
       ]
     },
-    "451": {
+    "455": {
       "op": "intc_2 // 8",
       "defined_out": [
         "8",
@@ -3478,7 +3548,7 @@
         "8"
       ]
     },
-    "452": {
+    "456": {
       "op": "intc 4 // 128",
       "defined_out": [
         "128",
@@ -3497,7 +3567,7 @@
         "128"
       ]
     },
-    "454": {
+    "458": {
       "op": "extract3",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -3512,7 +3582,7 @@
         "aggregate%extract%1#0"
       ]
     },
-    "455": {
+    "459": {
       "op": "frame_dig 1",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -3529,7 +3599,7 @@
         "i#0"
       ]
     },
-    "457": {
+    "461": {
       "op": "dup",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -3548,7 +3618,7 @@
         "i#0 (copy)"
       ]
     },
-    "458": {
+    "462": {
       "op": "cover 2",
       "stack_out": [
         "values%0#0",
@@ -3560,7 +3630,7 @@
         "i#0 (copy)"
       ]
     },
-    "460": {
+    "464": {
       "op": "intc_3 // 16",
       "defined_out": [
         "16",
@@ -3581,7 +3651,7 @@
         "16"
       ]
     },
-    "461": {
+    "465": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -3600,7 +3670,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "462": {
+    "466": {
       "op": "dig 1",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -3621,7 +3691,7 @@
         "aggregate%extract%1#0 (copy)"
       ]
     },
-    "464": {
+    "468": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3634,7 +3704,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "465": {
+    "469": {
       "op": "intc_3 // 16",
       "stack_out": [
         "values%0#0",
@@ -3648,7 +3718,7 @@
         "16"
       ]
     },
-    "466": {
+    "470": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -3668,7 +3738,7 @@
         "aggregate%encoded_element%0#0"
       ]
     },
-    "467": {
+    "471": {
       "op": "intc_2 // 8",
       "stack_out": [
         "values%0#0",
@@ -3681,7 +3751,7 @@
         "8"
       ]
     },
-    "468": {
+    "472": {
       "op": "uncover 5",
       "stack_out": [
         "values%0#0",
@@ -3694,7 +3764,7 @@
         "encoded_value%0#0"
       ]
     },
-    "470": {
+    "474": {
       "op": "replace3",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -3711,7 +3781,7 @@
         "aggregate%updated_data%0#0"
       ]
     },
-    "471": {
+    "475": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3722,7 +3792,7 @@
         "i#0"
       ]
     },
-    "473": {
+    "477": {
       "op": "intc_3 // 16",
       "stack_out": [
         "values%0#0",
@@ -3734,7 +3804,7 @@
         "16"
       ]
     },
-    "474": {
+    "478": {
       "op": "*",
       "defined_out": [
         "aggregate%extract%1#0",
@@ -3752,7 +3822,7 @@
         "aggregate%write_offset%0#0"
       ]
     },
-    "475": {
+    "479": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3763,7 +3833,7 @@
         "aggregate%extract%1#0"
       ]
     },
-    "477": {
+    "481": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3774,7 +3844,7 @@
         "aggregate%write_offset%0#0"
       ]
     },
-    "478": {
+    "482": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3785,7 +3855,7 @@
         "aggregate%updated_data%0#0"
       ]
     },
-    "480": {
+    "484": {
       "op": "replace3",
       "defined_out": [
         "aggregate%updated_array%0#0",
@@ -3799,7 +3869,7 @@
         "aggregate%updated_array%0#0"
       ]
     },
-    "481": {
+    "485": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3808,7 +3878,7 @@
         "storage_value%1#0"
       ]
     },
-    "482": {
+    "486": {
       "op": "intc_2 // 8",
       "stack_out": [
         "values%0#0",
@@ -3818,7 +3888,7 @@
         "8"
       ]
     },
-    "483": {
+    "487": {
       "op": "uncover 2",
       "stack_out": [
         "values%0#0",
@@ -3828,7 +3898,7 @@
         "aggregate%updated_array%0#0"
       ]
     },
-    "485": {
+    "489": {
       "op": "replace3",
       "defined_out": [
         "i#0",
@@ -3840,7 +3910,7 @@
         "updated_tuple%0#0"
       ]
     },
-    "486": {
+    "490": {
       "op": "bytec_0 // \"tup_bag\"",
       "stack_out": [
         "values%0#0",
@@ -3849,7 +3919,7 @@
         "\"tup_bag\""
       ]
     },
-    "487": {
+    "491": {
       "op": "swap",
       "stack_out": [
         "values%0#0",
@@ -3858,14 +3928,14 @@
         "updated_tuple%0#0"
       ]
     },
-    "488": {
+    "492": {
       "op": "box_put",
       "stack_out": [
         "values%0#0",
         "i#0"
       ]
     },
-    "489": {
+    "493": {
       "block": "set_b_for_footer@3",
       "stack_in": [
         "values%0#0",
@@ -3881,7 +3951,7 @@
         "i#0"
       ]
     },
-    "491": {
+    "495": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -3894,7 +3964,7 @@
         "1"
       ]
     },
-    "492": {
+    "496": {
       "op": "+",
       "stack_out": [
         "values%0#0",
@@ -3902,7 +3972,7 @@
         "i#0"
       ]
     },
-    "493": {
+    "497": {
       "op": "frame_bury 1",
       "defined_out": [
         "i#0"
@@ -3912,10 +3982,10 @@
         "i#0"
       ]
     },
-    "495": {
+    "499": {
       "op": "b set_b_for_header@1"
     },
-    "498": {
+    "502": {
       "block": "set_b_after_for@4",
       "stack_in": [
         "values%0#0",
@@ -3924,7 +3994,7 @@
       "retsub": true,
       "op": "retsub"
     },
-    "499": {
+    "503": {
       "subroutine": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.get_3_tups",
       "params": {
         "start#0": "uint64"
@@ -3933,7 +4003,7 @@
       "stack_in": [],
       "op": "proto 1 1"
     },
-    "502": {
+    "506": {
       "block": "get_3_tups_block@0",
       "stack_in": [],
       "op": "bytec_0 // \"tup_bag\"",
@@ -3944,7 +4014,7 @@
         "\"tup_bag\""
       ]
     },
-    "503": {
+    "507": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%0#0",
@@ -3955,7 +4025,7 @@
         "aggregate%box_get%1#0"
       ]
     },
-    "504": {
+    "508": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -3965,7 +4035,7 @@
         "storage_value%0#0"
       ]
     },
-    "505": {
+    "509": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -3976,7 +4046,7 @@
         "0"
       ]
     },
-    "506": {
+    "510": {
       "op": "intc_2 // 8",
       "defined_out": [
         "0",
@@ -3989,7 +4059,7 @@
         "8"
       ]
     },
-    "507": {
+    "511": {
       "op": "extract3",
       "defined_out": [
         "tuple_item%0#0"
@@ -3998,7 +4068,7 @@
         "tuple_item%0#0"
       ]
     },
-    "508": {
+    "512": {
       "op": "btoi",
       "defined_out": [
         "values%0#0"
@@ -4007,7 +4077,7 @@
         "values%0#0"
       ]
     },
-    "509": {
+    "513": {
       "op": "frame_dig -1",
       "defined_out": [
         "start#0 (copy)",
@@ -4018,7 +4088,7 @@
         "start#0 (copy)"
       ]
     },
-    "511": {
+    "515": {
       "op": "pushint 3 // 3",
       "defined_out": [
         "3",
@@ -4031,7 +4101,7 @@
         "3"
       ]
     },
-    "513": {
+    "517": {
       "op": "+",
       "defined_out": [
         "tmp%0#0",
@@ -4042,7 +4112,7 @@
         "tmp%0#0"
       ]
     },
-    "514": {
+    "518": {
       "op": ">=",
       "defined_out": [
         "tmp%1#0"
@@ -4051,18 +4121,18 @@
         "tmp%1#0"
       ]
     },
-    "515": {
+    "519": {
       "error": "not enough items",
       "op": "assert // not enough items",
       "stack_out": []
     },
-    "516": {
+    "520": {
       "op": "bytec_0 // \"tup_bag\"",
       "stack_out": [
         "\"tup_bag\""
       ]
     },
-    "517": {
+    "521": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%2#0",
@@ -4073,7 +4143,7 @@
         "aggregate%box_get%3#0"
       ]
     },
-    "518": {
+    "522": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -4083,14 +4153,14 @@
         "storage_value%1#0"
       ]
     },
-    "519": {
+    "523": {
       "op": "intc_2 // 8",
       "stack_out": [
         "storage_value%1#0",
         "8"
       ]
     },
-    "520": {
+    "524": {
       "op": "intc 4 // 128",
       "defined_out": [
         "128",
@@ -4103,7 +4173,7 @@
         "128"
       ]
     },
-    "522": {
+    "526": {
       "op": "extract3",
       "defined_out": [
         "items#0"
@@ -4112,14 +4182,14 @@
         "items#0"
       ]
     },
-    "523": {
+    "527": {
       "op": "frame_dig -1",
       "stack_out": [
         "items#0",
         "start#0 (copy)"
       ]
     },
-    "525": {
+    "529": {
       "op": "intc_3 // 16",
       "defined_out": [
         "16",
@@ -4132,7 +4202,7 @@
         "16"
       ]
     },
-    "526": {
+    "530": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -4143,7 +4213,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "527": {
+    "531": {
       "op": "dig 1",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -4156,7 +4226,7 @@
         "items#0 (copy)"
       ]
     },
-    "529": {
+    "533": {
       "op": "swap",
       "stack_out": [
         "items#0",
@@ -4164,7 +4234,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "530": {
+    "534": {
       "op": "intc_3 // 16",
       "stack_out": [
         "items#0",
@@ -4173,26 +4243,30 @@
         "16"
       ]
     },
-    "531": {
+    "535": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
+      "defined_out": [
+        "aggregate%encoded_element%0#0",
+        "items#0"
+      ],
+      "stack_out": [
+        "items#0",
+        "aggregate%encoded_element%0#0"
+      ]
+    },
+    "536": {
+      "op": "swap",
       "defined_out": [
         "array_item%0#0",
         "items#0"
       ],
       "stack_out": [
-        "items#0",
-        "array_item%0#0"
-      ]
-    },
-    "532": {
-      "op": "swap",
-      "stack_out": [
         "array_item%0#0",
         "items#0"
       ]
     },
-    "533": {
+    "537": {
       "op": "frame_dig -1",
       "stack_out": [
         "array_item%0#0",
@@ -4200,7 +4274,7 @@
         "start#0 (copy)"
       ]
     },
-    "535": {
+    "539": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -4215,7 +4289,7 @@
         "1"
       ]
     },
-    "536": {
+    "540": {
       "op": "+",
       "defined_out": [
         "array_item%0#0",
@@ -4228,7 +4302,7 @@
         "tmp%2#0"
       ]
     },
-    "537": {
+    "541": {
       "op": "intc_3 // 16",
       "stack_out": [
         "array_item%0#0",
@@ -4237,7 +4311,7 @@
         "16"
       ]
     },
-    "538": {
+    "542": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%1#0",
@@ -4250,7 +4324,7 @@
         "aggregate%bytes_offset%1#0"
       ]
     },
-    "539": {
+    "543": {
       "op": "dig 1",
       "stack_out": [
         "array_item%0#0",
@@ -4259,7 +4333,7 @@
         "items#0 (copy)"
       ]
     },
-    "541": {
+    "545": {
       "op": "swap",
       "stack_out": [
         "array_item%0#0",
@@ -4268,7 +4342,7 @@
         "aggregate%bytes_offset%1#0"
       ]
     },
-    "542": {
+    "546": {
       "op": "intc_3 // 16",
       "stack_out": [
         "array_item%0#0",
@@ -4278,9 +4352,22 @@
         "16"
       ]
     },
-    "543": {
+    "547": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
+      "defined_out": [
+        "aggregate%encoded_element%1#0",
+        "array_item%0#0",
+        "items#0"
+      ],
+      "stack_out": [
+        "array_item%0#0",
+        "items#0",
+        "aggregate%encoded_element%1#0"
+      ]
+    },
+    "548": {
+      "op": "swap",
       "defined_out": [
         "array_item%0#0",
         "array_item%1#0",
@@ -4288,19 +4375,11 @@
       ],
       "stack_out": [
         "array_item%0#0",
-        "items#0",
-        "array_item%1#0"
-      ]
-    },
-    "544": {
-      "op": "swap",
-      "stack_out": [
-        "array_item%0#0",
         "array_item%1#0",
         "items#0"
       ]
     },
-    "545": {
+    "549": {
       "op": "frame_dig -1",
       "stack_out": [
         "array_item%0#0",
@@ -4309,7 +4388,7 @@
         "start#0 (copy)"
       ]
     },
-    "547": {
+    "551": {
       "op": "pushint 2 // 2",
       "defined_out": [
         "2",
@@ -4326,7 +4405,7 @@
         "2"
       ]
     },
-    "549": {
+    "553": {
       "op": "+",
       "defined_out": [
         "array_item%0#0",
@@ -4341,7 +4420,7 @@
         "tmp%3#0"
       ]
     },
-    "550": {
+    "554": {
       "op": "intc_3 // 16",
       "stack_out": [
         "array_item%0#0",
@@ -4351,7 +4430,7 @@
         "16"
       ]
     },
-    "551": {
+    "555": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%2#0",
@@ -4366,7 +4445,7 @@
         "aggregate%bytes_offset%2#0"
       ]
     },
-    "552": {
+    "556": {
       "op": "intc_3 // 16",
       "stack_out": [
         "array_item%0#0",
@@ -4376,7 +4455,7 @@
         "16"
       ]
     },
-    "553": {
+    "557": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -4390,7 +4469,7 @@
         "array_item%2#0"
       ]
     },
-    "554": {
+    "558": {
       "op": "bytec_2 // 0x",
       "defined_out": [
         "0x",
@@ -4405,7 +4484,7 @@
         "0x"
       ]
     },
-    "555": {
+    "559": {
       "op": "uncover 3",
       "stack_out": [
         "array_item%1#0",
@@ -4414,7 +4493,7 @@
         "array_item%0#0"
       ]
     },
-    "557": {
+    "561": {
       "op": "concat",
       "defined_out": [
         "aggregate%head%0#0",
@@ -4427,7 +4506,7 @@
         "aggregate%head%0#0"
       ]
     },
-    "558": {
+    "562": {
       "op": "uncover 2",
       "stack_out": [
         "array_item%2#0",
@@ -4435,7 +4514,7 @@
         "array_item%1#0"
       ]
     },
-    "560": {
+    "564": {
       "op": "concat",
       "defined_out": [
         "aggregate%head%1#0",
@@ -4446,14 +4525,14 @@
         "aggregate%head%1#0"
       ]
     },
-    "561": {
+    "565": {
       "op": "swap",
       "stack_out": [
         "aggregate%head%1#0",
         "array_item%2#0"
       ]
     },
-    "562": {
+    "566": {
       "op": "concat",
       "defined_out": [
         "encoded_array%0#0"
@@ -4462,18 +4541,18 @@
         "encoded_array%0#0"
       ]
     },
-    "563": {
+    "567": {
       "retsub": true,
       "op": "retsub"
     },
-    "564": {
+    "568": {
       "subroutine": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.get_all_tups",
       "params": {},
       "block": "get_all_tups",
       "stack_in": [],
       "op": "proto 0 1"
     },
-    "567": {
+    "571": {
       "block": "get_all_tups_block@0",
       "stack_in": [],
       "op": "intc_0 // 0",
@@ -4484,7 +4563,7 @@
         "0"
       ]
     },
-    "568": {
+    "572": {
       "op": "itob",
       "defined_out": [
         "aggregate%as_bytes%0#0"
@@ -4493,32 +4572,28 @@
         "aggregate%as_bytes%0#0"
       ]
     },
-    "569": {
+    "573": {
       "op": "extract 6 2",
-      "defined_out": [
-        "result#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "result#0"
       ]
     },
-    "572": {
+    "576": {
       "op": "bytec_0 // \"tup_bag\"",
       "defined_out": [
-        "\"tup_bag\"",
-        "result#0"
+        "\"tup_bag\""
       ],
       "stack_out": [
         "result#0",
         "\"tup_bag\""
       ]
     },
-    "573": {
+    "577": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%0#0",
-        "aggregate%box_get%1#0",
-        "result#0"
+        "aggregate%box_get%1#0"
       ],
       "stack_out": [
         "result#0",
@@ -4526,11 +4601,10 @@
         "aggregate%box_get%1#0"
       ]
     },
-    "574": {
+    "578": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
-        "result#0",
         "storage_value%0#0"
       ],
       "stack_out": [
@@ -4538,11 +4612,10 @@
         "storage_value%0#0"
       ]
     },
-    "575": {
+    "579": {
       "op": "intc_2 // 8",
       "defined_out": [
         "8",
-        "result#0",
         "storage_value%0#0"
       ],
       "stack_out": [
@@ -4551,12 +4624,11 @@
         "8"
       ]
     },
-    "576": {
+    "580": {
       "op": "intc 4 // 128",
       "defined_out": [
         "128",
         "8",
-        "result#0",
         "storage_value%0#0"
       ],
       "stack_out": [
@@ -4566,18 +4638,15 @@
         "128"
       ]
     },
-    "578": {
+    "582": {
       "op": "extract3",
-      "defined_out": [
-        "items#0",
-        "result#0"
-      ],
+      "defined_out": [],
       "stack_out": [
         "result#0",
         "items#0"
       ]
     },
-    "579": {
+    "583": {
       "op": "bytec_0 // \"tup_bag\"",
       "stack_out": [
         "result#0",
@@ -4585,13 +4654,11 @@
         "\"tup_bag\""
       ]
     },
-    "580": {
+    "584": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%2#0",
-        "aggregate%box_get%3#0",
-        "items#0",
-        "result#0"
+        "aggregate%box_get%3#0"
       ],
       "stack_out": [
         "result#0",
@@ -4600,12 +4667,10 @@
         "aggregate%box_get%3#0"
       ]
     },
-    "581": {
+    "585": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
-        "items#0",
-        "result#0",
         "storage_value%1#0"
       ],
       "stack_out": [
@@ -4614,7 +4679,7 @@
         "storage_value%1#0"
       ]
     },
-    "582": {
+    "586": {
       "op": "intc_0 // 0",
       "stack_out": [
         "result#0",
@@ -4623,7 +4688,7 @@
         "0"
       ]
     },
-    "583": {
+    "587": {
       "op": "intc_2 // 8",
       "stack_out": [
         "result#0",
@@ -4633,11 +4698,9 @@
         "8"
       ]
     },
-    "584": {
+    "588": {
       "op": "extract3",
       "defined_out": [
-        "items#0",
-        "result#0",
         "tuple_item%1#0"
       ],
       "stack_out": [
@@ -4646,11 +4709,9 @@
         "tuple_item%1#0"
       ]
     },
-    "585": {
+    "589": {
       "op": "btoi",
       "defined_out": [
-        "items#0",
-        "result#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -4659,12 +4720,10 @@
         "values%0#0"
       ]
     },
-    "586": {
+    "590": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
-        "items#0",
-        "result#0",
         "values%0#0"
       ],
       "stack_out": [
@@ -4674,7 +4733,7 @@
         "1"
       ]
     },
-    "587": {
+    "591": {
       "error": "Step cannot be zero",
       "op": "assert // Step cannot be zero",
       "stack_out": [
@@ -4683,14 +4742,8 @@
         "values%0#0"
       ]
     },
-    "588": {
+    "592": {
       "op": "intc_0 // 0",
-      "defined_out": [
-        "i#0",
-        "items#0",
-        "result#0",
-        "values%0#0"
-      ],
       "stack_out": [
         "result#0",
         "items#0",
@@ -4698,7 +4751,7 @@
         "i#0"
       ]
     },
-    "589": {
+    "593": {
       "block": "get_all_tups_for_header@1",
       "stack_in": [
         "result#0",
@@ -4718,7 +4771,7 @@
         "i#0"
       ]
     },
-    "591": {
+    "595": {
       "op": "frame_dig 2",
       "defined_out": [
         "i#0",
@@ -4733,7 +4786,7 @@
         "values%0#0"
       ]
     },
-    "593": {
+    "597": {
       "op": "<",
       "defined_out": [
         "continue_looping%0#0",
@@ -4748,7 +4801,7 @@
         "continue_looping%0#0"
       ]
     },
-    "594": {
+    "598": {
       "op": "bz get_all_tups_after_for@4",
       "stack_out": [
         "result#0",
@@ -4757,7 +4810,7 @@
         "i#0"
       ]
     },
-    "597": {
+    "601": {
       "block": "get_all_tups_for_body@2",
       "stack_in": [
         "result#0",
@@ -4777,7 +4830,7 @@
         "i#0"
       ]
     },
-    "599": {
+    "603": {
       "op": "intc_3 // 16",
       "defined_out": [
         "16",
@@ -4792,7 +4845,7 @@
         "16"
       ]
     },
-    "600": {
+    "604": {
       "op": "*",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -4806,7 +4859,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "601": {
+    "605": {
       "op": "frame_dig 1",
       "defined_out": [
         "aggregate%bytes_offset%0#0",
@@ -4822,7 +4875,7 @@
         "items#0"
       ]
     },
-    "603": {
+    "607": {
       "op": "swap",
       "stack_out": [
         "result#0",
@@ -4833,7 +4886,7 @@
         "aggregate%bytes_offset%0#0"
       ]
     },
-    "604": {
+    "608": {
       "op": "intc_3 // 16",
       "stack_out": [
         "result#0",
@@ -4845,7 +4898,7 @@
         "16"
       ]
     },
-    "605": {
+    "609": {
       "error": "index access is out of bounds",
       "op": "extract3 // on error: index access is out of bounds",
       "defined_out": [
@@ -4861,7 +4914,7 @@
         "array_item%0#0"
       ]
     },
-    "606": {
+    "610": {
       "op": "bytec_2 // 0x",
       "defined_out": [
         "0x",
@@ -4878,7 +4931,7 @@
         "0x"
       ]
     },
-    "607": {
+    "611": {
       "op": "swap",
       "stack_out": [
         "result#0",
@@ -4889,7 +4942,7 @@
         "array_item%0#0"
       ]
     },
-    "608": {
+    "612": {
       "op": "concat",
       "defined_out": [
         "i#0",
@@ -4904,7 +4957,7 @@
         "tmp%0#0"
       ]
     },
-    "609": {
+    "613": {
       "op": "frame_dig 0",
       "defined_out": [
         "i#0",
@@ -4921,7 +4974,7 @@
         "result#0"
       ]
     },
-    "611": {
+    "615": {
       "op": "dup",
       "defined_out": [
         "i#0",
@@ -4940,7 +4993,7 @@
         "result#0 (copy)"
       ]
     },
-    "612": {
+    "616": {
       "op": "cover 2",
       "stack_out": [
         "result#0",
@@ -4952,7 +5005,7 @@
         "result#0 (copy)"
       ]
     },
-    "614": {
+    "618": {
       "op": "swap",
       "stack_out": [
         "result#0",
@@ -4964,7 +5017,7 @@
         "tmp%0#0"
       ]
     },
-    "615": {
+    "619": {
       "error": "max array length exceeded",
       "op": "concat // on error: max array length exceeded",
       "defined_out": [
@@ -4982,7 +5035,7 @@
         "concat%0#0"
       ]
     },
-    "616": {
+    "620": {
       "op": "swap",
       "stack_out": [
         "result#0",
@@ -4993,7 +5046,7 @@
         "result#0"
       ]
     },
-    "617": {
+    "621": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
@@ -5012,7 +5065,7 @@
         "0"
       ]
     },
-    "618": {
+    "622": {
       "op": "extract_uint16",
       "defined_out": [
         "concat%0#0",
@@ -5030,7 +5083,7 @@
         "extract_uint16%0#0"
       ]
     },
-    "619": {
+    "623": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -5050,7 +5103,7 @@
         "1"
       ]
     },
-    "620": {
+    "624": {
       "op": "+",
       "defined_out": [
         "add%0#0",
@@ -5068,7 +5121,7 @@
         "add%0#0"
       ]
     },
-    "621": {
+    "625": {
       "op": "itob",
       "defined_out": [
         "as_bytes%0#0",
@@ -5086,7 +5139,7 @@
         "as_bytes%0#0"
       ]
     },
-    "622": {
+    "626": {
       "op": "extract 6 2",
       "defined_out": [
         "as_u16_bytes%0#0",
@@ -5104,7 +5157,7 @@
         "as_u16_bytes%0#0"
       ]
     },
-    "625": {
+    "629": {
       "op": "swap",
       "stack_out": [
         "result#0",
@@ -5115,7 +5168,7 @@
         "concat%0#0"
       ]
     },
-    "626": {
+    "630": {
       "op": "intc_0 // 0",
       "stack_out": [
         "result#0",
@@ -5127,7 +5180,7 @@
         "0"
       ]
     },
-    "627": {
+    "631": {
       "op": "uncover 2",
       "stack_out": [
         "result#0",
@@ -5139,17 +5192,23 @@
         "as_u16_bytes%0#0"
       ]
     },
-    "629": {
+    "633": {
       "op": "replace3",
+      "defined_out": [
+        "as_Encoded(len+(uint64,uint64)[])%0#0",
+        "i#0",
+        "items#0",
+        "result#0"
+      ],
       "stack_out": [
         "result#0",
         "items#0",
         "values%0#0",
         "i#0",
-        "result#0"
+        "as_Encoded(len+(uint64,uint64)[])%0#0"
       ]
     },
-    "630": {
+    "634": {
       "op": "frame_bury 0",
       "defined_out": [
         "i#0",
@@ -5163,7 +5222,7 @@
         "i#0"
       ]
     },
-    "632": {
+    "636": {
       "block": "get_all_tups_for_footer@3",
       "stack_in": [
         "result#0",
@@ -5183,7 +5242,7 @@
         "i#0"
       ]
     },
-    "634": {
+    "638": {
       "op": "intc_1 // 1",
       "defined_out": [
         "1",
@@ -5198,7 +5257,7 @@
         "1"
       ]
     },
-    "635": {
+    "639": {
       "op": "+",
       "stack_out": [
         "result#0",
@@ -5208,7 +5267,7 @@
         "i#0"
       ]
     },
-    "636": {
+    "640": {
       "op": "frame_bury 3",
       "defined_out": [
         "i#0"
@@ -5220,10 +5279,10 @@
         "i#0"
       ]
     },
-    "638": {
+    "642": {
       "op": "b get_all_tups_for_header@1"
     },
-    "641": {
+    "645": {
       "block": "get_all_tups_after_for@4",
       "stack_in": [
         "result#0",
@@ -5244,7 +5303,7 @@
         "result#0"
       ]
     },
-    "642": {
+    "646": {
       "subroutine": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct._check_owner",
       "params": {},
       "block": "_check_owner_block@0",
@@ -5257,7 +5316,7 @@
         "\"tup_bag\""
       ]
     },
-    "643": {
+    "647": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%0#0",
@@ -5268,7 +5327,7 @@
         "aggregate%box_get%1#0"
       ]
     },
-    "644": {
+    "648": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -5278,7 +5337,7 @@
         "storage_value%0#0"
       ]
     },
-    "645": {
+    "649": {
       "op": "intc 5 // 34176",
       "defined_out": [
         "34176",
@@ -5289,7 +5348,7 @@
         "34176"
       ]
     },
-    "647": {
+    "651": {
       "op": "getbit",
       "defined_out": [
         "values%0#0"
@@ -5298,18 +5357,18 @@
         "values%0#0"
       ]
     },
-    "648": {
+    "652": {
       "error": "app not bootstrapped",
       "op": "assert // app not bootstrapped",
       "stack_out": []
     },
-    "649": {
+    "653": {
       "op": "bytec_0 // \"tup_bag\"",
       "stack_out": [
         "\"tup_bag\""
       ]
     },
-    "650": {
+    "654": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%2#0",
@@ -5320,7 +5379,7 @@
         "aggregate%box_get%3#0"
       ]
     },
-    "651": {
+    "655": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -5330,7 +5389,7 @@
         "storage_value%1#0"
       ]
     },
-    "652": {
+    "656": {
       "op": "pushint 136 // 136",
       "defined_out": [
         "136",
@@ -5341,7 +5400,7 @@
         "136"
       ]
     },
-    "655": {
+    "659": {
       "op": "pushint 32 // 32",
       "defined_out": [
         "136",
@@ -5354,7 +5413,7 @@
         "32"
       ]
     },
-    "657": {
+    "661": {
       "op": "extract3",
       "defined_out": [
         "values%1#0"
@@ -5363,7 +5422,7 @@
         "values%1#0"
       ]
     },
-    "658": {
+    "662": {
       "op": "txn Sender",
       "defined_out": [
         "tmp%0#0",
@@ -5374,7 +5433,7 @@
         "tmp%0#0"
       ]
     },
-    "660": {
+    "664": {
       "op": "==",
       "defined_out": [
         "tmp%1#0"
@@ -5383,18 +5442,18 @@
         "tmp%1#0"
       ]
     },
-    "661": {
+    "665": {
       "error": "sender not authorized",
       "op": "assert // sender not authorized",
       "stack_out": []
     },
-    "662": {
+    "666": {
       "op": "bytec_0 // \"tup_bag\"",
       "stack_out": [
         "\"tup_bag\""
       ]
     },
-    "663": {
+    "667": {
       "op": "box_get",
       "defined_out": [
         "aggregate%box_get%4#0",
@@ -5405,7 +5464,7 @@
         "aggregate%box_get%5#0"
       ]
     },
-    "664": {
+    "668": {
       "error": "check self.tup_bag exists",
       "op": "assert // check self.tup_bag exists",
       "defined_out": [
@@ -5415,7 +5474,7 @@
         "storage_value%2#0"
       ]
     },
-    "665": {
+    "669": {
       "op": "pushint 168 // 168",
       "defined_out": [
         "168",
@@ -5426,7 +5485,7 @@
         "168"
       ]
     },
-    "668": {
+    "672": {
       "op": "intc_2 // 8",
       "defined_out": [
         "168",
@@ -5439,7 +5498,7 @@
         "8"
       ]
     },
-    "669": {
+    "673": {
       "op": "extract3",
       "defined_out": [
         "tuple_item%2#0"
@@ -5448,7 +5507,7 @@
         "tuple_item%2#0"
       ]
     },
-    "670": {
+    "674": {
       "op": "btoi",
       "defined_out": [
         "values%2#0"
@@ -5457,7 +5516,7 @@
         "values%2#0"
       ]
     },
-    "671": {
+    "675": {
       "op": "global CurrentApplicationID",
       "defined_out": [
         "tmp%2#0",
@@ -5468,7 +5527,7 @@
         "tmp%2#0"
       ]
     },
-    "673": {
+    "677": {
       "op": "==",
       "defined_out": [
         "tmp%3#0"
@@ -5477,75 +5536,112 @@
         "tmp%3#0"
       ]
     },
-    "674": {
+    "678": {
       "error": "this error should be impossible",
       "op": "assert // this error should be impossible",
       "stack_out": []
     },
-    "675": {
+    "679": {
       "retsub": true,
       "op": "retsub"
     },
-    "676": {
+    "680": {
       "subroutine": "algopy.arc4.ARC4Contract.approval_program",
       "params": {},
-      "block": "approval_program_block@1",
+      "block": "approval_program",
       "stack_in": [],
+      "op": "proto 0 1"
+    },
+    "683": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "add_tup%0#0"
+      ]
+    },
+    "684": {
+      "op": "bytec_2 // \"\"",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "685": {
+      "block": "approval_program_block@1",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn NumAppArgs",
       "defined_out": [
         "tmp%0#1"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%0#1"
       ]
     },
-    "678": {
+    "687": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%0#1"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%0#1",
         "0"
       ]
     },
-    "679": {
+    "688": {
       "op": "!=",
       "defined_out": [
         "tmp%1#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%1#0"
       ]
     },
-    "680": {
+    "689": {
       "op": "bz approval_program_bare_routing@16",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "683": {
+    "692": {
       "block": "approval_program_abi_routing@2",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txna ApplicationArgs 0",
       "defined_out": [
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0"
       ]
     },
-    "686": {
+    "695": {
       "op": "pushbytes 0xa67ea2ab // method \"create_box()void\"",
       "defined_out": [
         "Method(create_box()void)",
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)"
       ]
     },
-    "692": {
+    "701": {
       "op": "pushbytes 0x028840ea // method \"num_tups()uint64\"",
       "defined_out": [
         "Method(create_box()void)",
@@ -5553,12 +5649,14 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)"
       ]
     },
-    "698": {
+    "707": {
       "op": "pushbytes 0xf75cee9d // method \"add_tup((uint64,uint64))void\"",
       "defined_out": [
         "Method(add_tup((uint64,uint64))void)",
@@ -5567,13 +5665,15 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
         "Method(add_tup((uint64,uint64))void)"
       ]
     },
-    "704": {
+    "713": {
       "op": "pushbytes 0x880b5534 // method \"get_tup(uint64)(uint64,uint64)\"",
       "defined_out": [
         "Method(add_tup((uint64,uint64))void)",
@@ -5583,6 +5683,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5590,7 +5692,7 @@
         "Method(get_tup(uint64)(uint64,uint64))"
       ]
     },
-    "710": {
+    "719": {
       "op": "pushbytes 0x53030b41 // method \"sum()uint64\"",
       "defined_out": [
         "Method(add_tup((uint64,uint64))void)",
@@ -5601,6 +5703,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5609,7 +5713,7 @@
         "Method(sum()uint64)"
       ]
     },
-    "716": {
+    "725": {
       "op": "pushbytes 0x7d39df51 // method \"add_many_tups((uint64,uint64)[])void\"",
       "defined_out": [
         "Method(add_many_tups((uint64,uint64)[])void)",
@@ -5621,6 +5725,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5630,7 +5736,7 @@
         "Method(add_many_tups((uint64,uint64)[])void)"
       ]
     },
-    "722": {
+    "731": {
       "op": "pushbytes 0x7a1e7b43 // method \"add_fixed_tups((uint64,uint64)[3])void\"",
       "defined_out": [
         "Method(add_fixed_tups((uint64,uint64)[3])void)",
@@ -5643,6 +5749,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5653,7 +5761,7 @@
         "Method(add_fixed_tups((uint64,uint64)[3])void)"
       ]
     },
-    "728": {
+    "737": {
       "op": "pushbytes 0x3447847f // method \"set_a(uint64)void\"",
       "defined_out": [
         "Method(add_fixed_tups((uint64,uint64)[3])void)",
@@ -5667,6 +5775,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5678,7 +5788,7 @@
         "Method(set_a(uint64)void)"
       ]
     },
-    "734": {
+    "743": {
       "op": "pushbytes 0x2ba64852 // method \"set_b(uint64)void\"",
       "defined_out": [
         "Method(add_fixed_tups((uint64,uint64)[3])void)",
@@ -5693,6 +5803,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5705,7 +5817,7 @@
         "Method(set_b(uint64)void)"
       ]
     },
-    "740": {
+    "749": {
       "op": "pushbytes 0xabc9be78 // method \"get_3_tups(uint64)(uint64,uint64)[3]\"",
       "defined_out": [
         "Method(add_fixed_tups((uint64,uint64)[3])void)",
@@ -5721,6 +5833,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5734,7 +5848,7 @@
         "Method(get_3_tups(uint64)(uint64,uint64)[3])"
       ]
     },
-    "746": {
+    "755": {
       "op": "pushbytes 0x73457a19 // method \"get_all_tups()(uint64,uint64)[]\"",
       "defined_out": [
         "Method(add_fixed_tups((uint64,uint64)[3])void)",
@@ -5751,6 +5865,8 @@
         "tmp%2#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%2#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
@@ -5765,9 +5881,11 @@
         "Method(get_all_tups()(uint64,uint64)[])"
       ]
     },
-    "752": {
+    "761": {
       "op": "uncover 11",
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "Method(create_box()void)",
         "Method(num_tups()uint64)",
         "Method(add_tup((uint64,uint64))void)",
@@ -5782,500 +5900,549 @@
         "tmp%2#0"
       ]
     },
-    "754": {
+    "763": {
       "op": "match approval_program_create_box_route@3 approval_program_num_tups_route@4 approval_program_add_tup_route@5 approval_program_get_tup_route@6 approval_program_sum_route@7 approval_program_add_many_tups_route@8 approval_program_add_fixed_tups_route@9 approval_program_set_a_route@10 approval_program_set_b_route@11 approval_program_get_3_tups_route@12 approval_program_get_all_tups_route@13",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "778": {
+    "787": {
       "block": "approval_program_after_if_else@22",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "intc_0 // 0",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "788": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "790": {
+      "block": "approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
+      "op": "frame_dig 1",
       "defined_out": [
         "tmp%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%0#0"
       ]
     },
-    "779": {
-      "block": "approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23",
+    "792": {
+      "op": "frame_bury 0"
+    },
+    "794": {
+      "retsub": true,
+      "op": "retsub"
+    },
+    "795": {
+      "block": "approval_program_get_all_tups_route@13",
       "stack_in": [
+        "add_tup%0#0",
         "tmp%0#0"
       ],
-      "retsub": true,
-      "op": "retsub",
-      "defined_out": [
-        "tmp%0#0"
-      ]
-    },
-    "780": {
-      "block": "approval_program_get_all_tups_route@13",
-      "stack_in": [],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%57#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%57#0"
       ]
     },
-    "782": {
+    "797": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%57#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%57#0",
         "NoOp"
       ]
     },
-    "783": {
+    "798": {
       "op": "==",
       "defined_out": [
         "tmp%58#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%58#0"
       ]
     },
-    "784": {
+    "799": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "785": {
+    "800": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%59#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%59#0"
       ]
     },
-    "787": {
+    "802": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%59#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%59#0",
         "0"
       ]
     },
-    "788": {
+    "803": {
       "op": "!=",
       "defined_out": [
         "tmp%60#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%60#0"
       ]
     },
-    "789": {
+    "804": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "790": {
+    "805": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.get_all_tups",
       "op": "callsub get_all_tups",
       "defined_out": [
         "tmp%61#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%61#0"
       ]
     },
-    "793": {
+    "808": {
       "op": "bytec_1 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%61#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%61#0",
         "0x151f7c75"
       ]
     },
-    "794": {
+    "809": {
       "op": "swap",
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%61#0"
       ]
     },
-    "795": {
+    "810": {
       "op": "concat",
       "defined_out": [
         "tmp%62#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%62#0"
       ]
     },
-    "796": {
+    "811": {
       "op": "log",
-      "stack_out": []
-    },
-    "797": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "798": {
+    "812": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "813": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "815": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
-    "801": {
+    "818": {
       "block": "approval_program_get_3_tups_route@12",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%50#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%50#0"
       ]
     },
-    "803": {
+    "820": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%50#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%50#0",
         "NoOp"
       ]
     },
-    "804": {
+    "821": {
       "op": "==",
       "defined_out": [
         "tmp%51#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%51#0"
       ]
     },
-    "805": {
+    "822": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "806": {
+    "823": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%52#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%52#0"
       ]
     },
-    "808": {
+    "825": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%52#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%52#0",
         "0"
       ]
     },
-    "809": {
+    "826": {
       "op": "!=",
       "defined_out": [
         "tmp%53#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%53#0"
       ]
     },
-    "810": {
+    "827": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "811": {
+    "828": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%3#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%3#0"
       ]
     },
-    "814": {
+    "831": {
       "op": "btoi",
       "defined_out": [
         "tmp%54#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%54#0"
       ]
     },
-    "815": {
+    "832": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.get_3_tups",
       "op": "callsub get_3_tups",
       "defined_out": [
         "tmp%55#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%55#0"
       ]
     },
-    "818": {
+    "835": {
       "op": "bytec_1 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%55#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%55#0",
         "0x151f7c75"
       ]
     },
-    "819": {
+    "836": {
       "op": "swap",
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%55#0"
       ]
     },
-    "820": {
+    "837": {
       "op": "concat",
       "defined_out": [
         "tmp%56#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%56#0"
       ]
     },
-    "821": {
+    "838": {
       "op": "log",
-      "stack_out": []
-    },
-    "822": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "823": {
+    "839": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "840": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "842": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
-    "826": {
+    "845": {
       "block": "approval_program_set_b_route@11",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%45#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%45#0"
       ]
     },
-    "828": {
+    "847": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%45#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%45#0",
         "NoOp"
       ]
     },
-    "829": {
+    "848": {
       "op": "==",
       "defined_out": [
         "tmp%46#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%46#0"
       ]
     },
-    "830": {
+    "849": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "831": {
+    "850": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%47#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%47#0"
       ]
     },
-    "833": {
+    "852": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%47#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%47#0",
         "0"
       ]
     },
-    "834": {
+    "853": {
       "op": "!=",
       "defined_out": [
         "tmp%48#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%48#0"
-      ]
-    },
-    "835": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "836": {
-      "op": "txna ApplicationArgs 1",
-      "defined_out": [
-        "reinterpret_Encoded(uint64)%2#0"
-      ],
-      "stack_out": [
-        "reinterpret_Encoded(uint64)%2#0"
-      ]
-    },
-    "839": {
-      "op": "btoi",
-      "defined_out": [
-        "tmp%49#0"
-      ],
-      "stack_out": [
-        "tmp%49#0"
-      ]
-    },
-    "840": {
-      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.set_b",
-      "op": "callsub set_b",
-      "stack_out": []
-    },
-    "843": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "tmp%0#0"
-      ]
-    },
-    "844": {
-      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
-    },
-    "847": {
-      "block": "approval_program_set_a_route@10",
-      "stack_in": [],
-      "op": "txn OnCompletion",
-      "defined_out": [
-        "tmp%40#0"
-      ],
-      "stack_out": [
-        "tmp%40#0"
-      ]
-    },
-    "849": {
-      "op": "intc_0 // NoOp",
-      "defined_out": [
-        "NoOp",
-        "tmp%40#0"
-      ],
-      "stack_out": [
-        "tmp%40#0",
-        "NoOp"
-      ]
-    },
-    "850": {
-      "op": "==",
-      "defined_out": [
-        "tmp%41#0"
-      ],
-      "stack_out": [
-        "tmp%41#0"
-      ]
-    },
-    "851": {
-      "error": "OnCompletion is not NoOp",
-      "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
-    },
-    "852": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%42#0"
-      ],
-      "stack_out": [
-        "tmp%42#0"
       ]
     },
     "854": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%42#0"
-      ],
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
       "stack_out": [
-        "tmp%42#0",
-        "0"
+        "add_tup%0#0",
+        "tmp%0#0"
       ]
     },
     "855": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%43#0"
-      ],
-      "stack_out": [
-        "tmp%43#0"
-      ]
-    },
-    "856": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "857": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
-        "reinterpret_Encoded(uint64)%1#0"
+        "reinterpret_Encoded(uint64)%2#0"
       ],
       "stack_out": [
-        "reinterpret_Encoded(uint64)%1#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "reinterpret_Encoded(uint64)%2#0"
       ]
     },
-    "860": {
+    "858": {
       "op": "btoi",
       "defined_out": [
-        "tmp%44#0"
+        "tmp%49#0"
       ],
       "stack_out": [
-        "tmp%44#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%49#0"
       ]
     },
-    "861": {
-      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.set_a",
-      "op": "callsub set_a",
-      "stack_out": []
+    "859": {
+      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.set_b",
+      "op": "callsub set_b",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "864": {
+    "862": {
       "op": "intc_1 // 1",
       "defined_out": [
-        "tmp%0#0"
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "863": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
@@ -6283,879 +6450,1343 @@
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
     "868": {
-      "block": "approval_program_add_fixed_tups_route@9",
-      "stack_in": [],
+      "block": "approval_program_set_a_route@10",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
-        "tmp%36#0"
+        "tmp%40#0"
       ],
       "stack_out": [
-        "tmp%36#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%40#0"
       ]
     },
     "870": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
-        "tmp%36#0"
+        "tmp%40#0"
       ],
       "stack_out": [
-        "tmp%36#0",
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%40#0",
         "NoOp"
       ]
     },
     "871": {
       "op": "==",
       "defined_out": [
-        "tmp%37#0"
+        "tmp%41#0"
       ],
       "stack_out": [
-        "tmp%37#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%41#0"
       ]
     },
     "872": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
     "873": {
       "op": "txn ApplicationID",
       "defined_out": [
-        "tmp%38#0"
+        "tmp%42#0"
       ],
       "stack_out": [
-        "tmp%38#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%42#0"
       ]
     },
     "875": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
-        "tmp%38#0"
+        "tmp%42#0"
       ],
       "stack_out": [
-        "tmp%38#0",
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%42#0",
         "0"
       ]
     },
     "876": {
       "op": "!=",
       "defined_out": [
-        "tmp%39#0"
+        "tmp%43#0"
       ],
       "stack_out": [
-        "tmp%39#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%43#0"
       ]
     },
     "877": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
     "878": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
-        "reinterpret_Encoded((uint64,uint64)[3])%0#0"
+        "reinterpret_Encoded(uint64)%1#0"
       ],
       "stack_out": [
-        "reinterpret_Encoded((uint64,uint64)[3])%0#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "reinterpret_Encoded(uint64)%1#0"
       ]
     },
     "881": {
-      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_fixed_tups",
-      "op": "callsub add_fixed_tups",
-      "stack_out": []
-    },
-    "884": {
-      "op": "intc_1 // 1",
+      "op": "btoi",
       "defined_out": [
-        "tmp%0#0"
+        "tmp%44#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%44#0"
+      ]
+    },
+    "882": {
+      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.set_a",
+      "op": "callsub set_a",
+      "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
     "885": {
-      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "886": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
     "888": {
+      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
+    },
+    "891": {
+      "block": "approval_program_add_fixed_tups_route@9",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%36#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%36#0"
+      ]
+    },
+    "893": {
+      "op": "intc_0 // NoOp",
+      "defined_out": [
+        "NoOp",
+        "tmp%36#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%36#0",
+        "NoOp"
+      ]
+    },
+    "894": {
+      "op": "==",
+      "defined_out": [
+        "tmp%37#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%37#0"
+      ]
+    },
+    "895": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "896": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%38#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%38#0"
+      ]
+    },
+    "898": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%38#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%38#0",
+        "0"
+      ]
+    },
+    "899": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%39#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%39#0"
+      ]
+    },
+    "900": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "901": {
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "reinterpret_Encoded((uint64,uint64)[3])%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "reinterpret_Encoded((uint64,uint64)[3])%0#0"
+      ]
+    },
+    "904": {
+      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_fixed_tups",
+      "op": "callsub add_fixed_tups",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "907": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "908": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "910": {
+      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
+    },
+    "913": {
       "block": "approval_program_add_many_tups_route@8",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%32#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%32#0"
       ]
     },
-    "890": {
+    "915": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%32#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%32#0",
         "NoOp"
       ]
     },
-    "891": {
+    "916": {
       "op": "==",
       "defined_out": [
         "tmp%33#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%33#0"
       ]
     },
-    "892": {
+    "917": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "893": {
+    "918": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%34#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%34#0"
       ]
     },
-    "895": {
+    "920": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%34#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%34#0",
         "0"
       ]
     },
-    "896": {
+    "921": {
       "op": "!=",
       "defined_out": [
         "tmp%35#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%35#0"
       ]
     },
-    "897": {
+    "922": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "898": {
+    "923": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(len+(uint64,uint64)[])%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "reinterpret_Encoded(len+(uint64,uint64)[])%0#0"
       ]
     },
-    "901": {
+    "926": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_many_tups",
       "op": "callsub add_many_tups",
-      "stack_out": []
-    },
-    "904": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "905": {
+    "929": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "930": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "932": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
-    "908": {
+    "935": {
       "block": "approval_program_sum_route@7",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%25#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%25#0"
       ]
     },
-    "910": {
+    "937": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%25#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%25#0",
         "NoOp"
       ]
     },
-    "911": {
+    "938": {
       "op": "==",
       "defined_out": [
         "tmp%26#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%26#0"
       ]
     },
-    "912": {
+    "939": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "913": {
+    "940": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%27#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%27#0"
       ]
     },
-    "915": {
+    "942": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%27#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%27#0",
         "0"
       ]
     },
-    "916": {
+    "943": {
       "op": "!=",
       "defined_out": [
         "tmp%28#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%28#0"
       ]
     },
-    "917": {
+    "944": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "918": {
+    "945": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.sum",
       "op": "callsub sum",
       "defined_out": [
         "tmp%29#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%29#0"
       ]
     },
-    "921": {
+    "948": {
       "op": "itob",
       "defined_out": [
         "tmp%30#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%30#0"
       ]
     },
-    "922": {
+    "949": {
       "op": "bytec_1 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%30#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%30#0",
         "0x151f7c75"
       ]
     },
-    "923": {
+    "950": {
       "op": "swap",
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%30#0"
       ]
     },
-    "924": {
+    "951": {
       "op": "concat",
       "defined_out": [
         "tmp%31#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%31#0"
       ]
     },
-    "925": {
+    "952": {
       "op": "log",
-      "stack_out": []
-    },
-    "926": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "927": {
+    "953": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "954": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "956": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
-    "930": {
+    "959": {
       "block": "approval_program_get_tup_route@6",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%18#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%18#0"
       ]
     },
-    "932": {
+    "961": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%18#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%18#0",
         "NoOp"
       ]
     },
-    "933": {
+    "962": {
       "op": "==",
       "defined_out": [
         "tmp%19#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%19#0"
       ]
     },
-    "934": {
+    "963": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "935": {
+    "964": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%20#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%20#0"
       ]
     },
-    "937": {
+    "966": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%20#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%20#0",
         "0"
       ]
     },
-    "938": {
+    "967": {
       "op": "!=",
       "defined_out": [
         "tmp%21#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%21#0"
       ]
     },
-    "939": {
+    "968": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "940": {
+    "969": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64)%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "reinterpret_Encoded(uint64)%0#0"
       ]
     },
-    "943": {
+    "972": {
       "op": "btoi",
       "defined_out": [
         "tmp%22#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%22#0"
       ]
     },
-    "944": {
+    "973": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.get_tup",
       "op": "callsub get_tup",
       "defined_out": [
         "tmp%23#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%23#0"
       ]
     },
-    "947": {
+    "976": {
       "op": "bytec_1 // 0x151f7c75",
       "defined_out": [
         "0x151f7c75",
         "tmp%23#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%23#0",
         "0x151f7c75"
       ]
     },
-    "948": {
+    "977": {
       "op": "swap",
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "0x151f7c75",
         "tmp%23#0"
       ]
     },
-    "949": {
+    "978": {
       "op": "concat",
       "defined_out": [
         "tmp%24#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%24#0"
       ]
     },
-    "950": {
+    "979": {
       "op": "log",
-      "stack_out": []
-    },
-    "951": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "952": {
+    "980": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "981": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "983": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
-    "955": {
+    "986": {
       "block": "approval_program_add_tup_route@5",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%14#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%14#0"
       ]
     },
-    "957": {
+    "988": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%14#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%14#0",
         "NoOp"
       ]
     },
-    "958": {
+    "989": {
       "op": "==",
       "defined_out": [
         "tmp%15#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%15#0"
       ]
     },
-    "959": {
+    "990": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "960": {
+    "991": {
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%16#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%16#0"
       ]
     },
-    "962": {
+    "993": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%16#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%16#0",
         "0"
       ]
     },
-    "963": {
+    "994": {
       "op": "!=",
       "defined_out": [
         "tmp%17#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%17#0"
       ]
     },
-    "964": {
+    "995": {
       "error": "can only call when not creating",
       "op": "assert // can only call when not creating",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "965": {
+    "996": {
       "op": "txna ApplicationArgs 1",
       "defined_out": [
         "reinterpret_Encoded(uint64,uint64)%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "reinterpret_Encoded(uint64,uint64)%0#0"
       ]
     },
-    "968": {
+    "999": {
       "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.add_tup",
       "op": "callsub add_tup",
       "defined_out": [
         "add_tup%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "add_tup%0#0"
       ]
     },
-    "971": {
-      "op": "pop",
-      "stack_out": []
-    },
-    "972": {
-      "op": "intc_1 // 1",
+    "1002": {
+      "op": "frame_bury 0",
       "defined_out": [
-        "tmp%0#0"
+        "add_tup%0#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "973": {
+    "1004": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "add_tup%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1005": {
+      "op": "frame_bury 1",
+      "defined_out": [
+        "add_tup%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1007": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
-    "976": {
+    "1010": {
       "block": "approval_program_num_tups_route@4",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn OnCompletion",
       "defined_out": [
         "tmp%7#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%7#0"
       ]
     },
-    "978": {
+    "1012": {
       "op": "intc_0 // NoOp",
       "defined_out": [
         "NoOp",
         "tmp%7#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%7#0",
         "NoOp"
       ]
     },
-    "979": {
+    "1013": {
       "op": "==",
       "defined_out": [
         "tmp%8#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%8#0"
       ]
     },
-    "980": {
+    "1014": {
       "error": "OnCompletion is not NoOp",
       "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
-    },
-    "981": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%9#0"
-      ],
       "stack_out": [
-        "tmp%9#0"
-      ]
-    },
-    "983": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%9#0"
-      ],
-      "stack_out": [
-        "tmp%9#0",
-        "0"
-      ]
-    },
-    "984": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%10#0"
-      ],
-      "stack_out": [
-        "tmp%10#0"
-      ]
-    },
-    "985": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "986": {
-      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.num_tups",
-      "op": "callsub num_tups",
-      "defined_out": [
-        "tmp%11#0"
-      ],
-      "stack_out": [
-        "tmp%11#0"
-      ]
-    },
-    "989": {
-      "op": "itob",
-      "defined_out": [
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "tmp%12#0"
-      ]
-    },
-    "990": {
-      "op": "bytec_1 // 0x151f7c75",
-      "defined_out": [
-        "0x151f7c75",
-        "tmp%12#0"
-      ],
-      "stack_out": [
-        "tmp%12#0",
-        "0x151f7c75"
-      ]
-    },
-    "991": {
-      "op": "swap",
-      "stack_out": [
-        "0x151f7c75",
-        "tmp%12#0"
-      ]
-    },
-    "992": {
-      "op": "concat",
-      "defined_out": [
-        "tmp%13#0"
-      ],
-      "stack_out": [
-        "tmp%13#0"
-      ]
-    },
-    "993": {
-      "op": "log",
-      "stack_out": []
-    },
-    "994": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
-    },
-    "995": {
-      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
-    },
-    "998": {
-      "block": "approval_program_create_box_route@3",
-      "stack_in": [],
-      "op": "txn OnCompletion",
-      "defined_out": [
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0"
-      ]
-    },
-    "1000": {
-      "op": "intc_0 // NoOp",
-      "defined_out": [
-        "NoOp",
-        "tmp%3#0"
-      ],
-      "stack_out": [
-        "tmp%3#0",
-        "NoOp"
-      ]
-    },
-    "1001": {
-      "op": "==",
-      "defined_out": [
-        "tmp%4#0"
-      ],
-      "stack_out": [
-        "tmp%4#0"
-      ]
-    },
-    "1002": {
-      "error": "OnCompletion is not NoOp",
-      "op": "assert // OnCompletion is not NoOp",
-      "stack_out": []
-    },
-    "1003": {
-      "op": "txn ApplicationID",
-      "defined_out": [
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0"
-      ]
-    },
-    "1005": {
-      "op": "intc_0 // 0",
-      "defined_out": [
-        "0",
-        "tmp%5#0"
-      ],
-      "stack_out": [
-        "tmp%5#0",
-        "0"
-      ]
-    },
-    "1006": {
-      "op": "!=",
-      "defined_out": [
-        "tmp%6#0"
-      ],
-      "stack_out": [
-        "tmp%6#0"
-      ]
-    },
-    "1007": {
-      "error": "can only call when not creating",
-      "op": "assert // can only call when not creating",
-      "stack_out": []
-    },
-    "1008": {
-      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.create_box",
-      "op": "callsub create_box"
-    },
-    "1011": {
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
-      "stack_out": [
-        "tmp%0#0"
-      ]
-    },
-    "1012": {
-      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     },
     "1015": {
-      "block": "approval_program_bare_routing@16",
-      "stack_in": [],
-      "op": "txn OnCompletion",
+      "op": "txn ApplicationID",
       "defined_out": [
-        "tmp%63#0"
+        "tmp%9#0"
       ],
       "stack_out": [
-        "tmp%63#0"
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%9#0"
       ]
     },
     "1017": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
-        "tmp%63#0"
+        "tmp%9#0"
       ],
       "stack_out": [
-        "tmp%63#0",
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%9#0",
         "0"
       ]
     },
     "1018": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%10#0"
+      ]
+    },
+    "1019": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1020": {
+      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.num_tups",
+      "op": "callsub num_tups",
+      "defined_out": [
+        "tmp%11#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%11#0"
+      ]
+    },
+    "1023": {
+      "op": "itob",
+      "defined_out": [
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%12#0"
+      ]
+    },
+    "1024": {
+      "op": "bytec_1 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%12#0",
+        "0x151f7c75"
+      ]
+    },
+    "1025": {
       "op": "swap",
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "0x151f7c75",
+        "tmp%12#0"
+      ]
+    },
+    "1026": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%13#0"
+      ]
+    },
+    "1027": {
+      "op": "log",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1028": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1029": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1031": {
+      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
+    },
+    "1034": {
+      "block": "approval_program_create_box_route@3",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%3#0"
+      ]
+    },
+    "1036": {
+      "op": "intc_0 // NoOp",
+      "defined_out": [
+        "NoOp",
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%3#0",
+        "NoOp"
+      ]
+    },
+    "1037": {
+      "op": "==",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%4#0"
+      ]
+    },
+    "1038": {
+      "error": "OnCompletion is not NoOp",
+      "op": "assert // OnCompletion is not NoOp",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1039": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%5#0"
+      ]
+    },
+    "1041": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%5#0",
+        "0"
+      ]
+    },
+    "1042": {
+      "op": "!=",
+      "defined_out": [
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%6#0"
+      ]
+    },
+    "1043": {
+      "error": "can only call when not creating",
+      "op": "assert // can only call when not creating",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1044": {
+      "callsub": "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.create_box",
+      "op": "callsub create_box"
+    },
+    "1047": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1048": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1050": {
+      "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
+    },
+    "1053": {
+      "block": "approval_program_bare_routing@16",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%63#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%63#0"
+      ]
+    },
+    "1055": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%63#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "tmp%63#0",
+        "0"
+      ]
+    },
+    "1056": {
+      "op": "swap",
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "0",
         "tmp%63#0"
       ]
     },
-    "1019": {
+    "1057": {
       "op": "match approval_program___algopy_default_create@17",
-      "stack_out": []
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
     },
-    "1023": {
+    "1061": {
       "block": "approval_program_switch_case_next@21",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "b approval_program_after_if_else@22"
     },
-    "1026": {
+    "1064": {
       "block": "approval_program___algopy_default_create@17",
-      "stack_in": [],
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
       "op": "txn ApplicationID",
       "defined_out": [
         "tmp%64#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%64#0"
       ]
     },
-    "1028": {
+    "1066": {
       "op": "intc_0 // 0",
       "defined_out": [
         "0",
         "tmp%64#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%64#0",
         "0"
       ]
     },
-    "1029": {
+    "1067": {
       "op": "==",
       "defined_out": [
         "tmp%65#0"
       ],
       "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
         "tmp%65#0"
       ]
     },
-    "1030": {
+    "1068": {
       "error": "can only call when creating",
       "op": "assert // can only call when creating",
-      "stack_out": []
-    },
-    "1031": {
-      "block": "approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__algopy_default_create@19",
-      "stack_in": [],
-      "op": "intc_1 // 1",
-      "defined_out": [
-        "tmp%0#0"
-      ],
       "stack_out": [
+        "add_tup%0#0",
         "tmp%0#0"
       ]
     },
-    "1032": {
+    "1069": {
+      "block": "approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__algopy_default_create@19",
+      "stack_in": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ],
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0",
+        "test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__%0#0"
+      ]
+    },
+    "1070": {
+      "op": "frame_bury 1",
+      "defined_out": [],
+      "stack_out": [
+        "add_tup%0#0",
+        "tmp%0#0"
+      ]
+    },
+    "1072": {
       "op": "b approval_program_after_inlined_test_cases.mutable_native_types.case3_with_mutable_struct.Case3WithStruct.__puya_arc4_router__@23"
     }
   }

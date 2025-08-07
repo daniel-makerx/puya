@@ -976,7 +976,6 @@ debug: Inserted tuples_block@0.ops[71]: 'l-store-copy tmp%5#0 1'
 debug: Replaced tuples_block@0.ops[99]: 'v-load tmp%5#0' with 'l-load tmp%5#0'
 debug: Inserted tuples_block@0.ops[79]: 'l-store-copy encoded_array%0#0 2'
 debug: Replaced tuples_block@0.ops[110]: 'v-load encoded_array%0#0' with 'l-load encoded_array%0#0'
-debug: Found 3 edge set/s for _puya_lib.bytes_.is_substring
 debug: _puya_lib.bytes_.is_substring f-stack entry: []
 debug: _puya_lib.bytes_.is_substring f-stack on first store: ['start#0']
 literals/folding.py:94 debug: optimizing TEAL subroutine ops test_cases.literals.folding.LiteralFolding.approval_program() -> uint64:

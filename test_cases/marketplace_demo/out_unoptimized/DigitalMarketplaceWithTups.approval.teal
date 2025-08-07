@@ -87,7 +87,8 @@ quantity_price_block@0:
     uncover 3
     uncover 3
     divmodw
-    popn 2
+    cover 3
+    cover 2
     swap
     // marketplace_demo/marketplace_with_tups.py:75
     // assert _quotient_high == 0
@@ -96,6 +97,7 @@ quantity_price_block@0:
     assert
     // marketplace_demo/marketplace_with_tups.py:77
     // return amount_to_be_paid
+    frame_bury 0
     retsub
 
 
@@ -122,7 +124,6 @@ allow_asset_block@0:
     global CurrentApplicationAddress
     frame_dig -1
     asset_holding_get AssetBalance
-    bury 1
     !
     assert
     // marketplace_demo/marketplace_with_tups.py:87
@@ -227,7 +228,8 @@ first_deposit_block@0:
     swap
     concat
     box_len
-    bury 1
+    swap
+    cover 4
     !
     assert
     // marketplace_demo/marketplace_with_tups.py:109
@@ -1127,6 +1129,7 @@ accept_bid:
     // def accept_bid(self, asset: Asset, nonce: UInt64) -> None:
     proto 2 0
     bytec_0 // ""
+    dup
 
 accept_bid_block@0:
     // marketplace_demo/marketplace_with_tups.py:239
@@ -1216,11 +1219,13 @@ accept_bid_block@0:
 accept_bid_ternary_true@1:
     // marketplace_demo/marketplace_with_tups.py:244
     // min_quantity = listing.deposited if listing.deposited < listing.bid else listing.bid
-    frame_dig 4
+    frame_dig 5
+    frame_bury 1
 
 accept_bid_ternary_merge@3:
     // marketplace_demo/marketplace_with_tups.py:244
     // min_quantity = listing.deposited if listing.deposited < listing.bid else listing.bid
+    frame_dig 1
     dup
     frame_bury 0
     // marketplace_demo/marketplace_with_tups.py:247
@@ -1233,7 +1238,7 @@ accept_bid_ternary_merge@3:
     //     min_quantity, listing.bidUnitaryPrice, asset.decimals
     // )
     swap
-    frame_dig 8
+    frame_dig 9
     uncover 2
     callsub quantity_price
     // marketplace_demo/marketplace_with_tups.py:250
@@ -1262,7 +1267,7 @@ accept_bid_next_txn@4:
     frame_dig -2
     // marketplace_demo/marketplace_with_tups.py:241
     // listing = self.listings[key]
-    frame_dig 6
+    frame_dig 7
     // marketplace_demo/marketplace_with_tups.py:253
     // xfer_asset=asset, asset_receiver=listing.bidder, asset_amount=min_quantity
     frame_dig 0
@@ -1284,7 +1289,7 @@ accept_bid_next_txn@5:
     itxn_submit
     // marketplace_demo/marketplace_with_tups.py:260
     // deposited=listing.deposited - min_quantity,
-    frame_dig 4
+    frame_dig 5
     frame_dig 0
     dup
     cover 2
@@ -1292,20 +1297,20 @@ accept_bid_next_txn@5:
     swap
     // marketplace_demo/marketplace_with_tups.py:261
     // bid=listing.bid - min_quantity,
-    frame_dig 7
+    frame_dig 8
     swap
     -
     swap
     // marketplace_demo/marketplace_with_tups.py:256
     // self.listings[key] = ListingValue(
-    frame_dig 1
+    frame_dig 2
     bytec_0 // 0x
     swap
     concat
-    frame_dig 2
+    frame_dig 3
     itob
     concat
-    frame_dig 3
+    frame_dig 4
     itob
     concat
     bytec_1 // 0x6c697374696e6773
@@ -1316,15 +1321,15 @@ accept_bid_next_txn@5:
     bytec_0 // 0x
     swap
     concat
-    frame_dig 5
+    frame_dig 6
     itob
     concat
-    frame_dig 6
+    frame_dig 7
     concat
     uncover 2
     itob
     concat
-    frame_dig 8
+    frame_dig 9
     itob
     concat
     // marketplace_demo/marketplace_with_tups.py:256-262
@@ -1341,12 +1346,15 @@ accept_bid_next_txn@5:
 accept_bid_ternary_false@2:
     // marketplace_demo/marketplace_with_tups.py:244
     // min_quantity = listing.deposited if listing.deposited < listing.bid else listing.bid
-    frame_dig 7
+    frame_dig 8
+    frame_bury 1
     b accept_bid_ternary_merge@3
 
 
 // algopy.arc4.ARC4Contract.approval_program() -> uint64:
 approval_program:
+    proto 0 1
+    bytec_0 // ""
 
 approval_program_block@0:
 
@@ -1382,8 +1390,11 @@ approval_program_after_if_else@20:
     // marketplace_demo/marketplace_with_tups.py:38
     // class DigitalMarketplaceWithTups(arc4.ARC4Contract):
     intc_0 // 0
+    frame_bury 0
 
 approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21:
+    frame_dig 0
+    swap
     retsub
 
 approval_program_acceptBid_route@11:
@@ -1407,6 +1418,7 @@ approval_program_acceptBid_route@11:
     // @arc4.abimethod(name="acceptBid")
     callsub accept_bid
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_bid_route@10:
@@ -1449,6 +1461,7 @@ approval_program_bid_route@10:
     uncover 5
     callsub bid
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_withdraw_route@9:
@@ -1472,6 +1485,7 @@ approval_program_withdraw_route@9:
     // @arc4.abimethod
     callsub withdraw
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_buy_route@8:
@@ -1511,6 +1525,7 @@ approval_program_buy_route@8:
     uncover 4
     callsub buy
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_setPrice_route@7:
@@ -1539,6 +1554,7 @@ approval_program_setPrice_route@7:
     uncover 2
     callsub set_price
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_deposit_route@6:
@@ -1568,6 +1584,7 @@ approval_program_deposit_route@6:
     // @arc4.abimethod
     callsub deposit
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_firstDeposit_route@5:
@@ -1611,6 +1628,7 @@ approval_program_firstDeposit_route@5:
     uncover 3
     callsub first_deposit
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_allowAsset_route@4:
@@ -1640,6 +1658,7 @@ approval_program_allowAsset_route@4:
     // @arc4.abimethod(name="allowAsset")
     callsub allow_asset
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_getListingsMbr_route@3:
@@ -1660,6 +1679,7 @@ approval_program_getListingsMbr_route@3:
     concat
     log
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
 
 approval_program_bare_routing@14:
@@ -1685,4 +1705,5 @@ approval_program_block@16:
 
 approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__algopy_default_create@17:
     intc_1 // 1
+    frame_bury 0
     b approval_program_after_inlined_test_cases.marketplace_demo.marketplace_with_tups.DigitalMarketplaceWithTups.__puya_arc4_router__@21
