@@ -105,7 +105,7 @@ xfail_strict = true
 pythonpath = [
     "src/puyapy/_vendor",
 ]
-asyncio_default_fixture_loop_scope = "function"
+asyncio_mode = "auto" # this makes pytest_asyncio automatically handle any async test method/fixture
 
 [tool.mypy]
 python_version = "3.12"
