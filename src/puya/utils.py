@@ -5,6 +5,7 @@ import math
 import os
 import typing
 from collections.abc import Callable, Iterable, Iterator, MutableMapping, MutableSet, Sequence, Set
+from contextvars import ContextVar
 from pathlib import Path
 
 import attrs
@@ -153,8 +154,21 @@ def make_path_relative_to(*, to: Path, path: Path, walk_up: bool = False) -> str
     return normalize_path(path)
 
 
+CWD = ContextVar[Path]("CWD")
+CWD.set(Path.cwd())
+
+
+@contextlib.contextmanager
+def set_cwd(cwd: Path) -> Iterator[None]:
+    token = CWD.set(cwd)
+    try:
+        yield
+    finally:
+        CWD.reset(token)
+
+
 def make_path_relative_to_cwd(path: Path) -> str:
-    return make_path_relative_to(to=Path.cwd(), path=path)
+    return make_path_relative_to(to=CWD.get(), path=path)
 
 
 def unique[T](items: Iterable[T]) -> list[T]:
