@@ -132,6 +132,7 @@ def optimize_program_ir(
     qualifier: str,
 ) -> None:
     pipeline = [o for o in get_subroutine_optimizations() if o.can_optimize(context.options)]
+    inlining_enabled = perform_subroutine_inlining.__name__ in (o.id for o in pipeline)
     opt_context = attrs_extend(
         IROptimizationContext,
         context,
@@ -141,7 +142,8 @@ def optimize_program_ir(
     for pass_num in range(1, MAX_PASSES + 1):
         program_modified = False
         logger.debug(f"Begin optimization pass {pass_num}/{MAX_PASSES}")
-        analyse_subroutines_for_inlining(opt_context, program, routable_method_ids)
+        if inlining_enabled:
+            analyse_subroutines_for_inlining(opt_context, program, routable_method_ids)
         for subroutine in program.all_subroutines:
             logger.debug(f"Optimizing subroutine {subroutine.id}")
             for optimizer in pipeline:
