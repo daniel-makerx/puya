@@ -13,6 +13,7 @@ from contextvars import ContextVar
 from enum import IntEnum, StrEnum, auto
 from io import StringIO
 from pathlib import Path
+from typing import BinaryIO, TextIO
 
 import attrs
 import structlog
@@ -475,6 +476,11 @@ def logging_context() -> Iterator[LoggingContext]:
 
 @functools.cache  # only run this once
 def configure_stdio() -> None:
+    sys.stdout = wrap_io(sys.stdout.buffer)
+    sys.stderr = wrap_io(sys.stderr.buffer)
+
+
+def wrap_io(buffer: BinaryIO) -> TextIO:
     encoding = None  # keep the default
     if platform.system() == "Windows":
         encoding = "utf-8"  # force UTF-8
@@ -482,14 +488,8 @@ def configure_stdio() -> None:
     on_encoding_error = "backslashreplace"
     # enable line buffering, making a flush implicit when a newline character occurs
     line_buffering = True
-    sys.stdout = io.TextIOWrapper(
-        sys.stdout.buffer,
-        encoding=encoding,
-        errors=on_encoding_error,
-        line_buffering=line_buffering,
-    )
-    sys.stderr = io.TextIOWrapper(
-        sys.stderr.buffer,
+    return io.TextIOWrapper(
+        buffer,
         encoding=encoding,
         errors=on_encoding_error,
         line_buffering=line_buffering,

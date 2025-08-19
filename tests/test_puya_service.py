@@ -1,4 +1,3 @@
-import json
 import shutil
 import subprocess
 import sys
@@ -9,14 +8,11 @@ import pytest_asyncio
 from pygls.client import JsonRPCClient
 from pygls.exceptions import JsonRpcException, PyglsError
 
+from puya._compile_stdin import CompileParams
 from puya.awst.serialize import get_converter
 from puya.log import Log, LogLevel
 from puya.main import PuyaOptionsWithCompilationSet
-from puya.puya_service import (
-    CompileParams,
-    CompileResult,
-    PuyaProtocol,
-)
+from puya.service import PuyaProtocol
 from puya.utils import unique
 from tests import EXAMPLES_DIR
 from tests.utils import get_awst_cache, narrow_sources, narrowed_parse_result
@@ -53,7 +49,7 @@ async def client() -> AsyncGenerator[JsonRPCClient]:
 def hello_world_arc4_compile_params() -> CompileParams:
     example_path = EXAMPLES_DIR / "hello_world_arc4"
 
-    cache = get_awst_cache()
+    cache = get_awst_cache(EXAMPLES_DIR)
     narrow_sources_by_path, base_compilation_set = narrow_sources(cache, example_path)
     # this should be correct and exhaustive but relies on independence of examples
     awst = [n for n in cache.module_awst if n.source_location.file in narrow_sources_by_path]
@@ -83,23 +79,11 @@ def hello_world_arc4_compile_params() -> CompileParams:
     )
 
 
-@pytest.mark.asyncio(loop_scope="module")
-async def test_puya_service_compile(
-    client: JsonRPCClient,
-    hello_world_arc4_compile_params: CompileParams,
-) -> None:
-    response = await client.protocol.send_request_async("compile", hello_world_arc4_compile_params)
-    assert isinstance(response, CompileResult), "expected compile result"
-
-    log_errors = [log for log in response.logs if log.level == LogLevel.error]
-    assert log_errors == [], "analysis contained errors"
-
-
-def test_puya_oneshot(hello_world_arc4_compile_params: CompileParams) -> None:
+def test_puya_service_compile(hello_world_arc4_compile_params: CompileParams) -> None:
     puya_path = shutil.which("puya")
     assert puya_path is not None, "could not find puya"
     process = subprocess.Popen(
-        [puya_path, "oneshot"],
+        [puya_path, "compile"],
         stdin=subprocess.PIPE,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
@@ -108,12 +92,15 @@ def test_puya_oneshot(hello_world_arc4_compile_params: CompileParams) -> None:
     )
     converter = get_converter()
     data = converter.dumps(hello_world_arc4_compile_params)
-    stdout_data, stderr_data = process.communicate(input=f"{len(data)}\n{data}")
+    stdout_data, stderr_data = process.communicate(
+        input=f"Content-Length: {len(data)}\r\n\r\n{data}"
+    )
 
-    assert process.returncode == 0, "expected process to end successfully"
+    assert (
+        process.returncode == 0
+    ), f"expected process to end successfully: {stdout_data=} {stderr_data=}"
     assert not stderr_data, "expected no stderr output"
-    log_json = [json.loads(line) for line in stdout_data.splitlines()]
-    logs = converter.structure(log_json, list[Log])
+    logs = [converter.loads(line, Log) for line in stdout_data.splitlines()]
 
     log_errors = [log for log in logs if log.level == LogLevel.error]
     assert log_errors == [], "analysis contained errors"

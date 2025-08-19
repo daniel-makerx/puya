@@ -11,7 +11,6 @@ from importlib.metadata import version
 from pathlib import Path
 
 import attrs
-from immutabledict import immutabledict
 from pygls.protocol.json_rpc import JsonRPCProtocol
 from pygls.server import JsonRPCServer
 
@@ -19,10 +18,9 @@ from puya.awst.nodes import AWST
 from puya.awst.serialize import get_converter
 from puya.compile import awst_to_teal
 from puya.errors import PuyaExitError, log_exceptions
-from puya.log import Log, LogLevel, logging_context
-from puya.main import PuyaOptionsWithCompilationSet, match_compilation_set
+from puya.log import Log, LogLevel, configure_logging, logging_context
+from puya.main import match_compilation_set
 from puya.options import PuyaOptions
-from puya.utils import get_cwd, set_cwd
 
 NAME = "puyad"
 VERSION = version("puyapy")
@@ -43,24 +41,6 @@ class AnalyseResult:
     timings: Mapping[str, tuple[float, int]]
 
 
-@attrs.frozen
-class CompileParams:
-    awst: AWST
-    options: PuyaOptionsWithCompilationSet
-    """compilation options"""
-    log_level: LogLevel = LogLevel.info
-    """logs at and above this level will be in the response"""
-    source_annotations: Mapping[Path, Sequence[str] | None] = immutabledict()
-    """absolute paths mapped to their lines"""
-    base_path: Path | None = None
-    """base path to use when making paths relative"""
-
-
-@attrs.frozen
-class CompileResult:
-    logs: Sequence[Log]
-
-
 @attrs.frozen(kw_only=True)
 class _RPCMessage:
     id: int | str
@@ -78,21 +58,9 @@ class AnalyseResponse(_RPCMessage):
     result: AnalyseResult
 
 
-@attrs.frozen(kw_only=True)
-class CompileRequest(_RPCMessage):
-    params: CompileParams
-    method: typing.Literal["compile"] = "compile"
-
-
-@attrs.frozen(kw_only=True)
-class CompileResponse(_RPCMessage):
-    result: CompileResult
-
-
 # Map of method name to (request type, response type)
 _TYPES: dict[str, tuple[type | None, type | None]] = {
     "analyse": (AnalyseRequest, AnalyseResponse),
-    "compile": (CompileRequest, CompileResponse),
 }
 
 
@@ -155,28 +123,6 @@ def create_server(thread_count: int = 2) -> PuyaServer:
     def shutdown(ls: PuyaServer, _params: object) -> None:
         ls.shutdown()  # type: ignore[no-untyped-call]
 
-    @server.feature("compile")
-    @server.thread()
-    def compile_(params: CompileParams) -> CompileResult:
-        with (
-            logging_context() as log_ctx,
-            contextlib.suppress(PuyaExitError),
-            log_exceptions(),
-            set_cwd(params.base_path or get_cwd()),
-        ):
-            compilation_set = match_compilation_set(params.options.compilation_set, params.awst)
-            awst_to_teal(
-                log_ctx,
-                params.options,
-                compilation_set,
-                params.source_annotations,
-                params.awst,
-            )
-
-        log_level = params.log_level
-        result = CompileResult(logs=[log for log in log_ctx.logs if log.level >= log_level])
-        return result
-
     @server.feature("analyse")
     @server.thread()
     def analyse(params: AnalyseParams) -> AnalyseResult:
@@ -215,3 +161,13 @@ def create_server(thread_count: int = 2) -> PuyaServer:
         return result
 
     return server
+
+
+def start_puya_service(log_level: LogLevel) -> None:
+    # log to stderr to prevent interference with jsonrpc
+    configure_logging(min_log_level=log_level, file=sys.stderr)
+
+    logger.info("Starting puyad server...")
+    puyad_server = create_server()
+
+    puyad_server.start_io()
