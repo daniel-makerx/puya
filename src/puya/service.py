@@ -163,7 +163,7 @@ def create_server(thread_count: int = 2) -> PuyaServer:
     return server
 
 
-def start_puya_service(log_level: LogLevel) -> None:
+def start_puya_service(log_level: LogLevel, *, single_request: bool) -> None:
     # log to stderr to prevent interference with jsonrpc
     configure_logging(min_log_level=log_level, file=sys.stderr)
 

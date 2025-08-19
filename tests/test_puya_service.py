@@ -79,25 +79,19 @@ def hello_world_arc4_compile_params() -> CompileParams:
     )
 
 
-def test_puya_service_compile(hello_world_arc4_compile_params: CompileParams) -> None:
-    puya_path = shutil.which("puya")
-    assert puya_path is not None, "could not find puya"
-    process = subprocess.Popen(
-        [puya_path, "compile"],
-        stdin=subprocess.PIPE,
-        stdout=subprocess.PIPE,
-        stderr=subprocess.PIPE,
-        text=True,
-        encoding="utf-8",
-    )
+async def test_puya_service_compile(
+    compile_client: JsonRPCClient,
+    hello_world_arc4_compile_params: CompileParams,
+) -> None:
     converter = get_converter()
     data = converter.dumps(hello_world_arc4_compile_params)
-    stdout_data, stderr_data = process.communicate(
+    compile_client.
+    stdout_data, stderr_data = puya_compile.communicate(
         input=f"Content-Length: {len(data)}\r\n\r\n{data}"
     )
 
     assert (
-        process.returncode == 0
+        puya_compile.returncode == 0
     ), f"expected process to end successfully: {stdout_data=} {stderr_data=}"
     assert not stderr_data, "expected no stderr output"
     logs = [converter.loads(line, Log) for line in stdout_data.splitlines()]

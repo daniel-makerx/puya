@@ -9,7 +9,6 @@ from pathlib import Path
 
 import attrs
 
-from puya._compile_stdin import compile_from_stdin
 from puya.errors import PuyaExitError
 from puya.log import LogFormat, LogLevel, configure_logging, get_logger
 from puya.main import main
@@ -28,6 +27,7 @@ class _PuyaCLIArgs:
     source_annotations: Path | None = None
     log_level: LogLevel = LogLevel.info
     log_format: LogFormat = LogFormat.default
+    single_request: bool = False
 
 
 def cli() -> None:
@@ -52,18 +52,22 @@ def cli() -> None:
     parser.add_argument("--source-annotations", type=Path)
 
     subparsers = parser.add_subparsers(dest="command", help="Commands")
-    subparsers.add_parser("serve", help="Run in service mode, for use by Puya Language Servers")
-    subparsers.add_parser("compile", help="Compile from stdin")
+    serve_parser = subparsers.add_parser(
+        "serve", help="Run in service mode, for use by Puya Language Servers"
+    )
+    serve_parser.add_argument(
+        "--single-request",
+        action=argparse.BooleanOptionalAction,
+        default=False,
+        help="exit after first request",
+    )
 
     parsed_args = _PuyaCLIArgs()
     parser.parse_args(namespace=parsed_args)
 
     if parsed_args.command == "serve":
         with _handle_puya_exit():
-            start_puya_service(parsed_args.log_level)
-    elif parsed_args.command == "compile":
-        with _handle_puya_exit():
-            compile_from_stdin(sys.stdin.buffer, sys.stdout.buffer)
+            start_puya_service(parsed_args.log_level, single_request=parsed_args.single_request)
     else:
         # Regular execution requires options and awst
         if not parsed_args.options or not parsed_args.awst:
