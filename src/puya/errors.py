@@ -38,8 +38,12 @@ class CodeError(PuyaError):
 def log_exceptions(fallback_location: SourceLocation | None = None) -> Iterator[None]:
     try:
         yield
-    except* PuyaExitError:
-        raise
+    except* PuyaExitError as ex:
+        try:
+            (exit_code,) = (e.exit_code for e in ex.exceptions)
+        except ValueError:
+            exit_code = ErrorExitCode.internal
+        raise PuyaExitError(exit_code) from None
     except* CodeError as code_errors:
         for code_error in code_errors.exceptions:
             assert isinstance(code_error, CodeError)
