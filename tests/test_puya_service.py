@@ -1,18 +1,19 @@
+import asyncio
 import shutil
-import subprocess
 import sys
+import time
 from collections.abc import AsyncGenerator
+from threading import Event
 
 import pytest
 import pytest_asyncio
 from pygls.client import JsonRPCClient
 from pygls.exceptions import JsonRpcException, PyglsError
 
-from puya._compile_stdin import CompileParams
 from puya.awst.serialize import get_converter
-from puya.log import Log, LogLevel
+from puya.log import LogLevel
 from puya.main import PuyaOptionsWithCompilationSet
-from puya.service import PuyaProtocol
+from puya.service import CompileParams, CompileResult, PuyaProtocol
 from puya.utils import unique
 from tests import EXAMPLES_DIR
 from tests.utils import get_awst_cache, narrow_sources, narrowed_parse_result
@@ -22,8 +23,19 @@ class _JsonRPCClient(JsonRPCClient):
     def report_server_error(
         self, error: Exception, source: type[PyglsError] | type[JsonRpcException]
     ) -> None:
+        _stderr(f"puya service error: {error=}, {source=}")
         self.protocol.send_request("shutdown")
-        print(f"puya service error: {error=}, {source=}", file=sys.stderr)  # noqa: T201
+
+
+def _stderr(msg: str) -> None:
+    at = time.strftime("%H:%M:%S")
+    print(f"server ({at}): {msg}", file=sys.stderr, flush=True)  # noqa: T201
+
+
+async def _read_stderr(stderr: asyncio.StreamReader, stop_event: Event) -> None:
+    while not stop_event.is_set():
+        line = await stderr.readline()
+        _stderr(line.decode("utf8"))
 
 
 @pytest_asyncio.fixture(loop_scope="module", scope="module")
@@ -34,6 +46,12 @@ async def client() -> AsyncGenerator[JsonRPCClient]:
     client = _JsonRPCClient(PuyaProtocol, get_converter)
     # start the server
     await client.start_io(puya_path, "serve")
+    stderr = client._server.stderr  # noqa: SLF001
+    stop_event = client._stop_event  # noqa: SLF001
+    task = asyncio.create_task(
+        _read_stderr(stderr, stop_event),
+    )
+    client._async_tasks.append(task)  # noqa: SLF001
 
     try:
         # yield client for test to use
@@ -41,6 +59,8 @@ async def client() -> AsyncGenerator[JsonRPCClient]:
     finally:
         # shutdown and clean up the client
         client.protocol.send_request("shutdown")
+        # stderr = await client._server.stderr.read()
+        # _stderr(stderr.decode("utf8"))
         await client.stop()  # type: ignore[no-untyped-call]
         assert client.stopped, "expected client to have stopped"
 
@@ -75,26 +95,21 @@ def hello_world_arc4_compile_params() -> CompileParams:
             path: path.read_text("utf8").splitlines() for path in unique(paths) if path is not None
         },
         base_path=EXAMPLES_DIR,
-        log_level=LogLevel.debug,
+        log_level=LogLevel.info,
     )
 
 
 async def test_puya_service_compile(
-    compile_client: JsonRPCClient,
+    client: JsonRPCClient,
     hello_world_arc4_compile_params: CompileParams,
 ) -> None:
-    converter = get_converter()
-    data = converter.dumps(hello_world_arc4_compile_params)
-    compile_client.
-    stdout_data, stderr_data = puya_compile.communicate(
-        input=f"Content-Length: {len(data)}\r\n\r\n{data}"
-    )
+    _stderr("before send_request_async")
+    response = await client.protocol.send_request_async("compile", hello_world_arc4_compile_params)
+    _stderr("after send_request_async")
+    assert isinstance(response, CompileResult)
 
-    assert (
-        puya_compile.returncode == 0
-    ), f"expected process to end successfully: {stdout_data=} {stderr_data=}"
-    assert not stderr_data, "expected no stderr output"
-    logs = [converter.loads(line, Log) for line in stdout_data.splitlines()]
+    logs = response.logs
 
     log_errors = [log for log in logs if log.level == LogLevel.error]
     assert log_errors == [], "analysis contained errors"
+    client.protocol.send_request("shutdown")

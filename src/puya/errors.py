@@ -1,6 +1,7 @@
 import contextlib
 import enum
 import traceback
+import typing
 from collections.abc import Iterator
 
 from puya import log
@@ -38,9 +39,9 @@ class CodeError(PuyaError):
 def log_exceptions(fallback_location: SourceLocation | None = None) -> Iterator[None]:
     try:
         yield
-    except* PuyaExitError as ex:
+    except* PuyaExitError as ex_exit:
         try:
-            (exit_code,) = (e.exit_code for e in ex.exceptions)
+            (exit_code,) = (typing.cast(PuyaExitError, e).exit_code for e in ex_exit.exceptions)
         except ValueError:
             exit_code = ErrorExitCode.internal
         raise PuyaExitError(exit_code) from None

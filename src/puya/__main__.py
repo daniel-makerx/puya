@@ -67,7 +67,9 @@ def cli() -> None:
 
     if parsed_args.command == "serve":
         with _handle_puya_exit():
-            start_puya_service(parsed_args.log_level, single_request=parsed_args.single_request)
+            start_puya_service(
+                log_level=parsed_args.log_level, single_request=parsed_args.single_request
+            )
     else:
         # Regular execution requires options and awst
         if not parsed_args.options or not parsed_args.awst:
