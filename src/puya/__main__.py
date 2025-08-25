@@ -1,20 +1,27 @@
 import argparse
+import contextlib
 import gzip
+import sys
+from collections.abc import Iterator
 from importlib.metadata import version
 from multiprocessing import freeze_support
 from pathlib import Path
 
 import attrs
 
-from puya.log import LogFormat, LogLevel, configure_logging
+from puya.errors import PuyaExitError
+from puya.log import LogFormat, LogLevel, configure_logging, get_logger
 from puya.main import main
+from puya.service import start_puya_service
 
 # Required to support multiprocessing in pyinstaller binaries
 freeze_support()
+logger = get_logger(__name__)
 
 
 @attrs.define(kw_only=True)
 class _PuyaCLIArgs:
+    command: str | None = None
     options: Path | None = None
     awst: Path | None = None
     source_annotations: Path | None = None
@@ -37,25 +44,48 @@ def cli() -> None:
         choices=list(LogFormat),
         default=LogFormat.default,
     )
-    parser.add_argument("--options", type=Path, required=True)
-    parser.add_argument("--awst", type=Path, required=True)
+
+    # Add main arguments to the main parser
+    parser.add_argument("--options", type=Path, required=False)
+    parser.add_argument("--awst", type=Path, required=False)
     parser.add_argument("--source-annotations", type=Path)
+
+    subparsers = parser.add_subparsers(dest="command", help="Commands")
+    subparsers.add_parser("serve", help="Run in service mode, for use by Puya Language Servers")
+
     parsed_args = _PuyaCLIArgs()
     parser.parse_args(namespace=parsed_args)
-    configure_logging(min_log_level=parsed_args.log_level, log_format=parsed_args.log_format)
 
-    assert parsed_args.options
-    options_json = parsed_args.options.read_text("utf8")
-    assert parsed_args.awst
-    awst_json = _read_text_from_maybe_compressed_file(parsed_args.awst)
-    source_annotations_json = None
-    if parsed_args.source_annotations:
-        source_annotations_json = parsed_args.source_annotations.read_text("utf8")
-    main(
-        options_json=options_json,
-        awst_json=awst_json,
-        source_annotations_json=source_annotations_json,
-    )
+    if parsed_args.command == "serve":
+        with _handle_puya_exit():
+            start_puya_service(log_level=parsed_args.log_level)
+    else:
+        # Regular execution requires options and awst
+        if not parsed_args.options or not parsed_args.awst:
+            parser.error("--options and --awst are required")
+
+        configure_logging(min_log_level=parsed_args.log_level, log_format=parsed_args.log_format)
+
+        options_json = parsed_args.options.read_text("utf8")
+        assert parsed_args.awst
+        awst_json = _read_text_from_maybe_compressed_file(parsed_args.awst)
+        source_annotations_json = None
+        if parsed_args.source_annotations:
+            source_annotations_json = parsed_args.source_annotations.read_text("utf8")
+        with _handle_puya_exit():
+            main(
+                options_json=options_json,
+                awst_json=awst_json,
+                source_annotations_json=source_annotations_json,
+            )
+
+
+@contextlib.contextmanager
+def _handle_puya_exit() -> Iterator[None]:
+    try:
+        yield
+    except PuyaExitError as ex:
+        sys.exit(ex.exit_code)
 
 
 def _read_text_from_maybe_compressed_file(path: Path) -> str:

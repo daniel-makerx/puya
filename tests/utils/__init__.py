@@ -1,6 +1,6 @@
 import functools
 import typing
-from collections.abc import Collection, Iterable, Mapping, Sequence
+from collections.abc import Iterable, Mapping, Sequence
 from pathlib import Path
 
 import attrs
@@ -9,7 +9,7 @@ from puya import log
 from puya.awst import nodes as awst_nodes
 from puya.compilation_artifacts import CompilationArtifact
 from puya.compile import awst_to_teal
-from puya.errors import CodeError
+from puya.errors import CodeError, PuyaExitError
 from puya.log import Log, LogLevel, logging_context
 from puya.parse import SourceLocation
 from puya.program_refs import ContractReference, LogicSigReference
@@ -53,7 +53,7 @@ def _get_root_dir(path: Path) -> Path:
     return path if path.is_dir() else path.parent
 
 
-class _CompileCache(typing.NamedTuple):
+class CompileCache(typing.NamedTuple):
     parse_result: ParseResult
     module_awst: awst_nodes.AWST
     compilation_set: Sequence[ContractReference | LogicSigReference]
@@ -61,7 +61,7 @@ class _CompileCache(typing.NamedTuple):
 
 
 @functools.cache
-def get_awst_cache(root_dir: Path) -> _CompileCache:
+def get_awst_cache(root_dir: Path) -> CompileCache:
     # note that this caching assumes that AWST is the same across all
     # optimisation and debug levels, which is currently true.
     # if this were to no longer be true, this test speedup strategy would need to be revisited
@@ -76,7 +76,7 @@ def get_awst_cache(root_dir: Path) -> _CompileCache:
             ordered_modules=ordered_modules,
         )
         awst, compilation_set = transform_ast(parse_result, PuyaPyOptions())
-    return _CompileCache(parse_result, awst, compilation_set, log_ctx.logs)
+    return CompileCache(parse_result, awst, compilation_set, log_ctx.logs)
 
 
 def _get_out_dirs(root_dir: Path) -> list[str]:
@@ -113,26 +113,23 @@ def narrowed_parse_result(parse_result: ParseResult, src_path: Path) -> ParseRes
     )
 
 
-def narrowed_compile_context(
-    parse_result: ParseResult,
+def narrow_sources(
+    cache: CompileCache,
     src_path: Path,
-    awst: awst_nodes.AWST,
-    compilation_set: Collection[ContractReference | LogicSigReference],
-    puyapy_options: PuyaPyOptions,
 ) -> tuple[
     Mapping[Path, Sequence[str] | None],
     Mapping[ContractReference | LogicSigReference, Path],
 ]:
     narrowed_sources_by_path = {
         sm.path: sm.lines
-        for sm in parse_result.ordered_modules.values()
+        for sm in cache.parse_result.ordered_modules.values()
         if sm.path.resolve().is_relative_to(src_path)
         and sm.discovery_mechanism != SourceDiscoveryMechanism.dependency
     }
-    awst_lookup = {n.id: n for n in awst}
+    awst_lookup = {n.id: n for n in cache.module_awst}
     compilation_set = {
-        target_id: determine_out_dir(loc.file.parent, puyapy_options)
-        for target_id, loc in ((t, awst_lookup[t].source_location) for t in compilation_set)
+        target_id: loc.file.parent
+        for target_id, loc in ((t, awst_lookup[t].source_location) for t in cache.compilation_set)
         if loc.file in narrowed_sources_by_path
     }
     return narrowed_sources_by_path, compilation_set
@@ -180,19 +177,22 @@ def compile_src_from_options(options: PuyaPyOptions) -> CompilationResult:
     (src_path,) = options.paths
     root_dir = _get_root_dir(src_path)
     src_path = src_path.resolve()
-    parse_result, awst, compilation_set, awst_logs = get_awst_cache(root_dir)
-    awst_logs = _filter_logs(awst_logs, root_dir, src_path)
+    cache = get_awst_cache(root_dir)
+    awst_logs = _filter_logs(cache.logs, root_dir, src_path)
 
     awst_errors = _get_log_errors(awst_logs)
     if awst_errors:
         raise CodeError(awst_errors)
     # create a new context from cache and specified src
     with logging_context() as log_ctx:
-        narrow_sources_by_path, narrow_compilation_set = narrowed_compile_context(
-            parse_result, src_path, awst, compilation_set, options
-        )
+        narrow_sources_by_path, narrow_compilation_set = narrow_sources(cache, src_path)
+        narrow_compilation_set = {
+            k: determine_out_dir(v, options) for k, v in narrow_compilation_set.items()
+        }
         # this should be correct and exhaustive but relies on independence of examples
-        narrowed_awst = [n for n in awst if n.source_location.file in narrow_sources_by_path]
+        narrowed_awst = [
+            n for n in cache.module_awst if n.source_location.file in narrow_sources_by_path
+        ]
 
         with pushd(root_dir):
             if options.output_awst and options.out_dir:
@@ -202,7 +202,7 @@ def compile_src_from_options(options: PuyaPyOptions) -> CompilationResult:
                 teal = awst_to_teal(
                     log_ctx, options, narrow_compilation_set, narrow_sources_by_path, narrowed_awst
                 )
-            except SystemExit as ex:
+            except PuyaExitError as ex:
                 raise CodeError(_get_log_errors(log_ctx.logs)) from ex
 
             filtered_teal = [t for t in teal if t.id in narrow_compilation_set]
